@@ -389,3 +389,5 @@ Daniel: I appreciate your flexibility. We look forward to establishing a long-te
 Supplier: I'll send you a revised quotation by tomorrow morning. 我会在明天上午之前发送修订报价。
 
 [练习](../exercises/chapter-04-quiz.md) · [答案](../answers/answer-key.md) · [上一章](chapter-03.md)
+
+[下一章](chapter-05.md)
