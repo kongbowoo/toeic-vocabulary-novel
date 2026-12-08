@@ -48,3 +48,7 @@ All chapters must contain these exact level-two headings in order. Embed complet
 - [ ] 11. TOEIC Practice
 - [ ] 12. Answer Key
 - [ ] 13. Study Checklist
+
+## Chapter illustration
+
+Place a unique 16:9 story-themed illustration immediately after the chapter title and before module 01. Store JPEG assets at `assets/images/chapter-XX.jpg` and reference them as `![Descriptive scene](../assets/images/chapter-XX.jpg)`. Maintain consistent character appearance and visual style. Verify the image exists before publishing the chapter.
