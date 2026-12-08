@@ -10,6 +10,7 @@ A bilingual workplace romance for intermediate English learners targeting TOEIC 
 - [02 — An Unexpected Partnership](chapters/chapter-02.md)
 - [03 — Coffee After Work](chapters/chapter-03.md)
 - [04 — The First Challenge](chapters/chapter-04.md)
+- [05 — Working Late Together](chapters/chapter-05.md)
 
 ## Study resources
 
