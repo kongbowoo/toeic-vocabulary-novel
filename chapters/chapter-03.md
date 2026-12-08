@@ -1,6 +1,6 @@
 # Chapter 03 — Coffee After Work
 
-## Story
+## 01. Story
 
 Friday, 6:15 p.m.
 
@@ -94,7 +94,7 @@ He was thinking about Emma.
 
 And he was already looking forward to seeing her again.
 
-## 中文翻译
+## 02. Chinese Translation
 
 星期五，下午6:15。
 
@@ -188,52 +188,67 @@ Daniel 看着她，微笑着回答：
 
 而且，他已经开始期待下一次见到她了。
 
-## 25 个新增核心词汇及双语例句
+## 03. New Vocabulary
 
-| No. | Word | IPA | POS | 中文 | Example | 例句翻译 |
-|---|---|---|---|---|---|---|
-| 51 | nearby | ˌnɪrˈbaɪ | adv./adj. | 附近 | There is a hotel nearby. | 附近有一家酒店。 |
-| 52 | interior | ɪnˈtɪriər | n. | 内部装潢 | The interior was renovated. | 内部装修已翻新。 |
-| 53 | reservation | ˌrezərˈveɪʃən | n. | 预订 | Make a reservation online. | 在线预订。 |
-| 54 | entrance | ˈentrəns | n. | 入口 | Meet me at the entrance. | 在入口处见我。 |
-| 55 | recommend | ˌrekəˈmend | v. | 推荐 | I recommend this restaurant. | 我推荐这家餐厅。 |
-| 56 | beverage | ˈbevərɪdʒ | n. | 饮料 | Choose a hot beverage. | 选择一种热饮。 |
-| 57 | popular | ˈpɑːpjələr | adj. | 受欢迎的 | This dish is popular. | 这道菜很受欢迎。 |
-| 58 | offer | ˈɔːfər | n./v. | 优惠；提供 | The special offer ends today. | 特别优惠今天结束。 |
-| 59 | homemade | ˌhoʊmˈmeɪd | adj. | 自制的 | Try our homemade bread. | 尝尝我们的自制面包。 |
-| 60 | order | ˈɔːrdər | n./v. | 订单；点餐 | I'd like to place an order. | 我想下单。 |
-| 61 | counter | ˈkaʊntər | n. | 柜台 | Pay at the counter. | 在柜台付款。 |
-| 62 | recently | ˈriːsəntli | adv. | 最近 | We recently moved offices. | 我们最近搬了办公室。 |
-| 63 | financial | faɪˈnænʃəl | adj. | 财务的 | She prepares financial reports. | 她准备财务报告。 |
-| 64 | consulting | kənˈsʌltɪŋ | n./adj. | 咨询 | He works for a consulting firm. | 他在咨询公司工作。 |
-| 65 | potential | pəˈtenʃəl | adj./n. | 潜在的；潜力 | We identified potential customers. | 我们找到了潜在客户。 |
-| 66 | client | ˈklaɪənt | n. | 客户 | The client approved the plan. | 客户批准了计划。 |
-| 67 | explore | ɪkˈsplɔːr | v. | 探索 | Let's explore the city. | 我们去探索这座城市吧。 |
-| 68 | separately | ˈsepərətli | adv. | 分别地 | We paid separately. | 我们分开付款。 |
-| 69 | bill | bɪl | n. | 账单 | Could we have the bill? | 请给我们账单好吗？ |
-| 70 | receipt | rɪˈsiːt | n. | 收据 | Keep your receipt. | 保留收据。 |
-| 71 | apply | əˈplaɪ | v. | 应用；申请 | Apply the discount at checkout. | 结账时使用折扣。 |
-| 72 | discount | ˈdɪskaʊnt | n. | 折扣 | Members receive a discount. | 会员享受折扣。 |
-| 73 | definitely | ˈdefɪnətli | adv. | 肯定地 | I'll definitely attend. | 我一定会参加。 |
-| 74 | gallery | ˈɡæləri | n. | 画廊 | The gallery opens at ten. | 画廊十点开放。 |
-| 75 | historical | hɪˈstɔːrɪkəl | adj. | 历史的 | We visited a historical site. | 我们参观了历史遗址。 |
+| No. | Word | IPA | POS | 中文 |
+|---|---|---|---|---|
+| 51 | nearby | ˌnɪrˈbaɪ | adv./adj. | 附近 |
+| 52 | interior | ɪnˈtɪriər | n. | 内部装潢 |
+| 53 | reservation | ˌrezərˈveɪʃən | n. | 预订 |
+| 54 | entrance | ˈentrəns | n. | 入口 |
+| 55 | recommend | ˌrekəˈmend | v. | 推荐 |
+| 56 | beverage | ˈbevərɪdʒ | n. | 饮料 |
+| 57 | popular | ˈpɑːpjələr | adj. | 受欢迎的 |
+| 58 | offer | ˈɔːfər | n./v. | 优惠；提供 |
+| 59 | homemade | ˌhoʊmˈmeɪd | adj. | 自制的 |
+| 60 | order | ˈɔːrdər | n./v. | 订单；点餐 |
+| 61 | counter | ˈkaʊntər | n. | 柜台 |
+| 62 | recently | ˈriːsəntli | adv. | 最近 |
+| 63 | financial | faɪˈnænʃəl | adj. | 财务的 |
+| 64 | consulting | kənˈsʌltɪŋ | n./adj. | 咨询 |
+| 65 | potential | pəˈtenʃəl | adj./n. | 潜在的；潜力 |
+| 66 | client | ˈklaɪənt | n. | 客户 |
+| 67 | explore | ɪkˈsplɔːr | v. | 探索 |
+| 68 | separately | ˈsepərətli | adv. | 分别地 |
+| 69 | bill | bɪl | n. | 账单 |
+| 70 | receipt | rɪˈsiːt | n. | 收据 |
+| 71 | apply | əˈplaɪ | v. | 应用；申请 |
+| 72 | discount | ˈdɪskaʊnt | n. | 折扣 |
+| 73 | definitely | ˈdefɪnətli | adv. | 肯定地 |
+| 74 | gallery | ˈɡæləri | n. | 画廊 |
+| 75 | historical | hɪˈstɔːrɪkəl | adj. | 历史的 |
 
-## 学习重点
+## 04. Vocabulary in Context
 
-[词汇索引](../vocabulary/vocabulary-index.md) · [练习与答案](../answers/answer-key.md)
+| No. | Word | Example | 例句翻译 |
+|---|---|---|---|
+| 51 | nearby | There is a hotel nearby. | 附近有一家酒店。 |
+| 52 | interior | The interior was renovated. | 内部装修已翻新。 |
+| 53 | reservation | Make a reservation online. | 在线预订。 |
+| 54 | entrance | Meet me at the entrance. | 在入口处见我。 |
+| 55 | recommend | I recommend this restaurant. | 我推荐这家餐厅。 |
+| 56 | beverage | Choose a hot beverage. | 选择一种热饮。 |
+| 57 | popular | This dish is popular. | 这道菜很受欢迎。 |
+| 58 | offer | The special offer ends today. | 特别优惠今天结束。 |
+| 59 | homemade | Try our homemade bread. | 尝尝我们的自制面包。 |
+| 60 | order | I'd like to place an order. | 我想下单。 |
+| 61 | counter | Pay at the counter. | 在柜台付款。 |
+| 62 | recently | We recently moved offices. | 我们最近搬了办公室。 |
+| 63 | financial | She prepares financial reports. | 她准备财务报告。 |
+| 64 | consulting | He works for a consulting firm. | 他在咨询公司工作。 |
+| 65 | potential | We identified potential customers. | 我们找到了潜在客户。 |
+| 66 | client | The client approved the plan. | 客户批准了计划。 |
+| 67 | explore | Let's explore the city. | 我们去探索这座城市吧。 |
+| 68 | separately | We paid separately. | 我们分开付款。 |
+| 69 | bill | Could we have the bill? | 请给我们账单好吗？ |
+| 70 | receipt | Keep your receipt. | 保留收据。 |
+| 71 | apply | Apply the discount at checkout. | 结账时使用折扣。 |
+| 72 | discount | Members receive a discount. | 会员享受折扣。 |
+| 73 | definitely | I'll definitely attend. | 我一定会参加。 |
+| 74 | gallery | The gallery opens at ten. | 画廊十点开放。 |
+| 75 | historical | We visited a historical site. | 我们参观了历史遗址。 |
 
-搭配：make a reservation（预订）；cancel a reservation（取消预订）；a table for two（两人桌）；place an order（下单）；take an order（接受点单）；recommend a product（推荐产品）；special offer（特别优惠）；apply a discount（应用折扣）；receive a receipt（收到收据）；pay the bill（支付账单）；pay separately（分开付款）；pay together（一起付款）；potential client（潜在客户）；financial consulting firm（金融咨询公司）；business trip（商务旅行）；recently announced（最近宣布）；be located nearby（位于附近）；look forward to（期待）。
-
-易混词：bill 是账单，receipt 是付款凭证，invoice 是列明应付款项的商业单据。reservation 常用于餐厅、酒店等预订，appointment 常用于医生或商务会面。offer 可作名词（优惠）或动词（提供）。
-
-语法：Would you like to + 动词原形？礼貌邀请。While they were waiting, Daniel noticed a photograph. 过去进行时描述背景动作。look forward to + 名词或动名词，例如 I look forward to meeting you. 不用 meet 原形。
-
-[上一章](chapter-02.md)
-
-下一章：The First Challenge（第一次挑战）。
-
-
-## 历史词汇复现
+## 05. Vocabulary Review
 
 正文：position (new position), review (reviewed documents), approach (approached his desk), deadline (deadlines), budget (budgets)。
 
@@ -241,11 +256,17 @@ Daniel 看着她，微笑着回答：
 
 Emma 和同事审阅了海外宣传活动的初步预算。他们安排与经验丰富的专员会面，讨论目标受众、预期需求和促销策略。Daniel 主动提出整理相关文件，并在截止日期前提交任务。
 
-## 词汇家族
+## 06. Collocations
+
+搭配：make a reservation（预订）；cancel a reservation（取消预订）；a table for two（两人桌）；place an order（下单）；take an order（接受点单）；recommend a product（推荐产品）；special offer（特别优惠）；apply a discount（应用折扣）；receive a receipt（收到收据）；pay the bill（支付账单）；pay separately（分开付款）；pay together（一起付款）；potential client（潜在客户）；financial consulting firm（金融咨询公司）；business trip（商务旅行）；recently announced（最近宣布）；be located nearby（位于附近）；look forward to（期待）。
+
+## 07. Word Families
 
 reserve / reservation；recommend / recommendation；consult / consulting / consultant；finance / financial；explore / exploration；separate / separately / separation；apply / application / applicant；receive / receipt；history / historical / historic；popular / popularity。
 
-## 易混词拓展
+## 08. Confusing Words
+
+易混词：bill 是账单，receipt 是付款凭证，invoice 是列明应付款项的商业单据。reservation 常用于餐厅、酒店等预订，appointment 常用于医生或商务会面。offer 可作名词（优惠）或动词（提供）。
 
 - bill 待付账单；receipt 付款凭证；invoice 商业发票。Pay the bill and keep the receipt. 支付账单并保留收据。
 - reservation 预订；appointment 预约会面。Make a restaurant reservation. 预订餐厅。
@@ -253,7 +274,9 @@ reserve / reservation；recommend / recommendation；consult / consulting / cons
 - historical 与历史有关；historic 具有历史意义。A historic agreement was signed. 签署了一项具有历史意义的协议。
 - nearby 在附近；nearly 几乎。The nearby café is nearly full. 附近的咖啡馆几乎满座。
 
-## 语法详细分析
+## 09. Grammar Focus
+
+语法：Would you like to + 动词原形？礼貌邀请。While they were waiting, Daniel noticed a photograph. 过去进行时描述背景动作。look forward to + 名词或动名词，例如 I look forward to meeting you. 不用 meet 原形。
 
 ### 礼貌邀请
 
@@ -270,7 +293,7 @@ While I was reading, the phone rang. 我正在阅读时电话响了。
 He was looking forward to seeing her again. 他期待再次见到她。to 是介词，接名词或动名词。
 We look forward to receiving your reply. 我们期待收到您的回复。
 
-## 商务对话
+## 10. Business Dialogue
 
 Waiter: Do you have a reservation? 您有预订吗？
 
@@ -284,7 +307,175 @@ Waiter: Our homemade desserts are popular. 我们的自制甜点很受欢迎。
 
 Daniel: Could we have the bill and a receipt, please? 请给我们账单和收据。
 
-## 学习清单
+## 11. TOEIC Practice
+
+建议用时：15分钟。第1–8题为词汇、语法及原文理解练习。
+
+### 基础练习
+
+1. Customers are advised to make a table ____ in advance.
+
+   - A. reservation
+   - B. receipt
+   - C. discount
+   - D. entrance
+
+2. The restaurant has a special ____ on selected beverages.
+
+   - A. invoice
+   - B. offer
+   - C. counter
+   - D. client
+
+3. Please keep your ____ after completing the payment.
+
+   - A. bill
+   - B. receipt
+   - C. reservation
+   - D. menu
+
+4. While Emma ____ for their coffee, Daniel looked at her photograph.
+
+   - A. waits
+   - B. will wait
+   - C. was waiting
+   - D. has waited
+
+5. We look forward to ____ with your company again.
+
+   - A. cooperate
+   - B. cooperated
+   - C. cooperating
+   - D. cooperates
+
+6. The company is interested in several ____ clients in Europe.
+
+   - A. potential
+   - B. recently
+   - C. separately
+   - D. homemade
+
+
+
+
+### 补充 Part 5 — Incomplete Sentences
+
+7. Would you like ____ a reservation?
+
+   - A. make
+   - B. making
+   - C. to make
+   - D. made
+
+8. Please keep your ____ as proof of payment.
+
+   - A. entrance
+   - B. receipt
+   - C. reservation
+   - D. beverage
+
+### Part 6 — Text Completion
+
+Dear Customer,
+
+Thank you for making a (9) ____ at our café. Our most popular (10) ____ is the caramel latte. We are pleased to (11) ____ a ten-percent discount to your order. We look forward to (12) ____ you.
+
+Café Manager
+
+9. Blank 9
+
+   - A. reservation
+   - B. receipt
+   - C. counter
+   - D. gallery
+
+10. Blank 10
+
+   - A. client
+   - B. beverage
+   - C. entrance
+   - D. bill
+
+11. Blank 11
+
+   - A. explore
+   - B. recommend
+   - C. apply
+   - D. pay
+
+12. Blank 12
+
+   - A. see
+   - B. saw
+   - C. seen
+   - D. seeing
+
+### Part 7 — Reading Comprehension
+
+Weekend Café Notice
+
+Saturday opening hours: 9 a.m.–6 p.m. Customers who order a homemade dessert receive a 10% discount on any hot beverage. Reservations are recommended for groups of four or more. Please pay at the counter.
+
+13. When does the café close on Saturday?
+
+   - A. 9 a.m.
+   - B. Noon
+   - C. 6 p.m.
+   - D. 8 p.m.
+
+14. What qualifies customers for a beverage discount?
+
+   - A. Ordering a homemade dessert
+   - B. Paying separately
+   - C. Visiting a gallery
+   - D. Making any reservation
+
+15. Where should customers pay?
+
+   - A. At the entrance
+   - B. At the counter
+   - C. Online
+   - D. At the gallery
+
+## 12. Answer Key
+
+1. **A** — make a reservation 预订。
+   - 详细分析：reservation 表示预订；receipt 收据，discount 折扣，entrance 入口。
+
+2. **B** — special offer 特别优惠。
+   - 详细分析：special offer 是特别优惠；invoice 发票，counter 柜台，client 客户。
+
+3. **B** — receipt 是付款凭证。
+   - 详细分析：receipt 是付款后凭证；bill 是待付账单，reservation 是预订，menu 是菜单。
+
+4. **C** — 过去进行时描述背景动作。
+   - 详细分析：while 引导过去持续动作，was waiting 与主句 looked 的过去时间一致；其余时态不符合该语境。
+
+5. **C** — to 是介词，后接动名词。
+   - 详细分析：look forward to 中 to 是介词，接 cooperating；原题 D 为 cooperation，存在歧义，现已改为 cooperates；该第三人称单数形式不能直接接在介词 to 后。
+
+6. **A** — potential clients 潜在客户。
+   - 详细分析：potential 修饰 clients，意为潜在的；recently 和 separately 是副词，homemade 意为自制的。
+
+7. **C** — would like to + 动词原形。
+
+8. **B** — receipt 是付款凭证。
+
+9. **A** — make a reservation 预订。
+
+10. **B** — latte 是饮料。
+
+11. **C** — apply a discount to an order 给订单打折。
+
+12. **D** — look forward to 接动名词。
+
+13. **C** — 营业时间至下午6点。
+
+14. **A** — 通知明确购买自制甜点可获饮料折扣。
+
+15. **B** — 最后一句要求在柜台付款。
+
+## 13. Study Checklist
 
 - [ ] 阅读双语正文两遍
 - [ ] 学习25个新词及双语例句
@@ -292,4 +483,6 @@ Daniel: Could we have the bill and a receipt, please? 请给我们账单和收�
 - [ ] 掌握词汇家族、易混词及语法
 - [ ] 朗读对话，完成练习并订正
 
-[完整练习](../exercises/chapter-03-quiz.md) · [答案解析](../answers/answer-key.md) · [下一章](chapter-04.md)
+---
+
+[上一章](chapter-02.md) · [下一章](chapter-04.md) · [独立练习](../exercises/chapter-03-quiz.md) · [全书答案](../answers/answer-key.md) · [词汇索引](../vocabulary/vocabulary-index.md)
