@@ -1,6 +1,6 @@
 # 词汇索引
 
-120 个独立重点词条（按词头去重，不等于已掌握）。章节列为首次列入重点词表，而非首次在正文出现。
+165 个独立重点词条（按词头去重，不等于已掌握）。章节列为首次列入重点词表，而非首次在正文出现。
 
 | Word | IPA | POS | 中文 | Chapter |
 |---|---|---|---|---|
@@ -131,3 +131,53 @@
 | satisfaction | ˌsætɪsˈfækʃən | n. | 满意度 | 4 |
 | commitment | kəˈmɪtmənt | n. | 承诺；既定安排 | 4 |
 | outcome | ˈaʊtkʌm | n. | 结果 | 4 |
+
+## Chapter 05
+
+| Word | IPA | POS | 中文 | Chapter |
+|---|---|---|---|---|
+| delivery | dɪˈlɪvəri | n. | 交付；配送 | 5 |
+| production | prəˈdʌkʃən | n. | 生产 | 5 |
+| capacity | kəˈpæsəti | n. | 容量；生产能力 | 5 |
+| outstanding | aʊtˈstændɪŋ | adj. | 尚未完成的；杰出的 | 5 |
+| postpone | poʊstˈpoʊn | v. | 推迟 | 5 |
+| accommodate | əˈkɑːmədeɪt | v. | 满足；容纳 | 5 |
+| consult | kənˈsʌlt | v. | 咨询；商议 | 5 |
+| response | rɪˈspɑːns | n. | 回复；响应 | 5 |
+| workload | ˈwɜːrkloʊd | n. | 工作量 | 5 |
+| assign | əˈsaɪn | v. | 分配；指派 | 5 |
+| senior | ˈsiːniər | adj. | 高级的；资深的 | 5 |
+| expertise | ˌekspɜːrˈtiːz | n. | 专业知识 | 5 |
+| distribute | dɪˈstrɪbjuːt | v. | 分发；配送 | 5 |
+| outline | ˈaʊtlaɪn | v./n. | 概述；提纲 | 5 |
+| workflow | ˈwɜːrkfloʊ | n. | 工作流程 | 5 |
+| priority | praɪˈɔːrəti | n. | 优先事项 | 5 |
+| accelerate | əkˈseləreɪt | v. | 加速 | 5 |
+| timely | ˈtaɪmli | adj. | 及时的 | 5 |
+| personnel | ˌpɜːrsəˈnel | n. | 人员；员工 | 5 |
+| efficiently | ɪˈfɪʃəntli | adv. | 高效地 | 5 |
+| minimize | ˈmɪnɪmaɪz | v. | 尽量减少 | 5 |
+| delegate | ˈdelɪɡeɪt | v. | 委派；授权 | 5 |
+| routine | ruːˈtiːn | adj./n. | 日常的；惯例 | 5 |
+| administrative | ədˈmɪnɪstreɪtɪv | adj. | 行政管理的 | 5 |
+| concentrate | ˈkɑːnsəntreɪt | v. | 集中注意力 | 5 |
+| establish | ɪˈstæblɪʃ | v. | 建立；设立 | 5 |
+| milestone | ˈmaɪlstoʊn | n. | 里程碑 | 5 |
+| monitor | ˈmɑːnɪtər | v./n. | 监控；监视器 | 5 |
+| feasible | ˈfiːzəbəl | adj. | 可行的 | 5 |
+| determine | dɪˈtɜːrmɪn | v. | 确定；查明 | 5 |
+| shift | ʃɪft | n./v. | 班次；转移 | 5 |
+| secure | sɪˈkjʊr | v./adj. | 获得；安全的 | 5 |
+| shipment | ˈʃɪpmənt | n. | 发货；装运的货物 | 5 |
+| procedure | prəˈsiːdʒər | n. | 程序；流程 | 5 |
+| productivity | ˌproʊdʌkˈtɪvəti | n. | 生产效率 | 5 |
+| streamline | ˈstriːmlaɪn | v. | 简化；优化流程 | 5 |
+| automate | ˈɔːtəmeɪt | v. | 使自动化 | 5 |
+| comprehensive | ˌkɑːmprɪˈhensɪv | adj. | 全面的；综合的 | 5 |
+| unresolved | ˌʌnrɪˈzɑːlvd | adj. | 尚未解决的 | 5 |
+| warehouse | ˈwerhaʊs | n. | 仓库 | 5 |
+| supervisor | ˈsuːpərvaɪzər | n. | 主管 | 5 |
+| logistics | ləˈdʒɪstɪks | n. | 物流 | 5 |
+| reschedule | ˌriːˈskedʒuːl | v. | 重新安排时间 | 5 |
+| collaborate | kəˈlæbəreɪt | v. | 合作；协作 | 5 |
+| reliable | rɪˈlaɪəbəl | adj. | 可靠的 | 5 |
