@@ -16,4 +16,6 @@ A bilingual workplace romance for intermediate English learners targeting TOEIC 
 - [Exercises and answers](answers/answer-key.md)
 - [Learning progress](study/progress.md)
 
-Planned: 36 chapters, 2,500+ vocabulary and expression targets. Coverage is a goal, not a verified achievement.
+Planned: 60 chapters, 2,500 distinct vocabulary headwords, with expressions tracked separately. Coverage is a goal, not a verified achievement.
+
+[60-chapter roadmap / 创作路线](ROADMAP.md)
