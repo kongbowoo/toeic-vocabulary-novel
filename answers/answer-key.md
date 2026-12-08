@@ -68,7 +68,7 @@
 2. special offer 是特别优惠；invoice 发票，counter 柜台，client 客户。
 3. receipt 是付款后凭证；bill 是待付账单，reservation 是预订，menu 是菜单。
 4. while 引导过去持续动作，was waiting 与主句 looked 的过去时间一致；其余时态不符合该语境。
-5. look forward to 中 to 是介词，接 cooperating；cooperation 虽为名词，但 cooperation with 在此选项语境中也可能成立，因此原题 D 存在歧义。建议改 D 为 cooperates。
+5. look forward to 中 to 是介词，接 cooperating；原题 D 为 cooperation，存在歧义，现已改为 cooperates；该第三人称单数形式不能直接接在介词 to 后。
 6. potential 修饰 clients，意为潜在的；recently 和 separately 是副词，homemade 意为自制的。
 
 ## Chapter 04
