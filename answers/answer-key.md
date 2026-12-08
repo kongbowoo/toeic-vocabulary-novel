@@ -89,3 +89,21 @@
 14. 第二段明确说明 complimentary market analysis report；没有承诺免费运输、培训或延长保修。
 15. 最后一段明确写明 Tuesday morning 的 video conference；其余活动均未安排。
 
+
+## [Chapter 05 — 答案与逐题分析](../exercises/chapter-05-quiz.md)
+
+1. **A** — at full capacity 表示满负荷运转。response 是回复，shipment 是装运货物，priority 是优先事项。
+2. **C** — recommend that + 主语 + 动词原形。此处使用 attend，不受第三人称单数影响。
+3. **B** — automate routine tasks 表示将日常任务自动化；using software 明确自动化语境。postpone 推迟，consult 咨询，arrive 到达（不及物）。
+4. **D** — whether 引导表示是否的宾语从句。during 和 despite 是介词，unless 表示除非。
+5. **A** — 修饰 be paid 需要副词 promptly，表示及时地。
+6. **C** — so that 后接完整从句，表示目的。in order to 后接动词原形。
+7. **B** — be 动词后需要形容词 feasible；financially 是修饰该形容词的副词。
+8. **D** — remain 可作系动词，后接形容词 unresolved，表示仍未解决。
+9. **B** — accelerate production 表示加快生产，符合提前交付的目标。
+10. **A** — 安排额外班次需要人员，因此选择 personnel。
+11. **C** — streamline our workflow 表示简化工作流程。
+12. **D** — 修饰动词 work 应使用副词 efficiently；separately 虽也是副词，但与自动化提高效率的语境不符。
+13. **A** — 邮件第一段明确说明客户要求提前两周交付。
+14. **B** — 任务表中 David 负责 review the approval process。
+15. **C** — 邮件最后一句明确说明回复截止时间为 Thursday。
