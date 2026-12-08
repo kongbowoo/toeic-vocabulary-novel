@@ -33,7 +33,7 @@
    - A. cooperate
    - B. cooperated
    - C. cooperating
-   - D. cooperation
+   - D. cooperates
 
 6. The company is interested in several ____ clients in Europe.
 
