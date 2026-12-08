@@ -1,0 +1,83 @@
+# 词汇索引
+
+75 个独立重点词条（按词头去重，不等于已掌握）。章节列为首次列入重点词表，而非首次在正文出现。
+
+| Word | IPA | POS | 中文 | Chapter |
+|---|---|---|---|---|
+| impressive | ɪmˈpresɪv | adj. | 令人印象深刻的 | 1 |
+| building | ˈbɪldɪŋ | n. | 建筑物 | 1 |
+| excited | ɪkˈsaɪtɪd | adj. | 兴奋的 | 1 |
+| nervous | ˈnɜːrvəs | adj. | 紧张的 | 1 |
+| graduate | ˈɡrædʒueɪt | v. | 毕业 | 1 |
+| agency | ˈeɪdʒənsi | n. | 代理机构 | 1 |
+| specialize | ˈspeʃəlaɪz | v. | 专门从事 | 1 |
+| import | ˈɪmpɔːrt | n. | 进口 | 1 |
+| export | ˈekspɔːrt | n. | 出口 | 1 |
+| attractive | əˈtræktɪv | adj. | 有吸引力的 | 1 |
+| employment | ɪmˈplɔɪmənt | n. | 雇佣；就业 | 1 |
+| contract | ˈkɑːntrækt | n. | 合同 | 1 |
+| review | rɪˈvjuː | v./n. | 审阅 | 1 |
+| position | pəˈzɪʃən | n. | 职位；位置 | 1 |
+| receptionist | rɪˈsepʃənɪst | n. | 接待员 | 1 |
+| appointment | əˈpɔɪntmənt | n. | 预约 | 1 |
+| department | dɪˈpɑːrtmənt | n. | 部门 | 1 |
+| registration | ˌredʒɪˈstreɪʃən | n. | 登记 | 1 |
+| complete | kəmˈpliːt | v./adj. | 完成；完整的 | 1 |
+| introduce | ˌɪntrəˈduːs | v. | 介绍 | 1 |
+| experienced | ɪkˈspɪriənst | adj. | 有经验的 | 1 |
+| specialist | ˈspeʃəlɪst | n. | 专员 | 1 |
+| organize | ˈɔːrɡənaɪz | v. | 整理；组织 | 1 |
+| colleague | ˈkɑːliːɡ | n. | 同事 | 1 |
+| genuine | ˈdʒenjuɪn | adj. | 真诚的 | 1 |
+| assignment | əˈsaɪnmənt | n. | 任务 | 2 |
+| impression | ɪmˈpreʃən | n. | 印象 | 2 |
+| approach | əˈproʊtʃ | v. | 接近；着手处理 | 2 |
+| launch | lɔːntʃ | v./n. | 推出 | 2 |
+| coordinate | koʊˈɔːrdɪneɪt | v. | 协调 | 2 |
+| campaign | kæmˈpeɪn | n. | 宣传活动 | 2 |
+| overseas | ˌoʊvərˈsiːz | adj./adv. | 海外的；在海外 | 2 |
+| partner | ˈpɑːrtnər | n. | 伙伴 | 2 |
+| extensive | ɪkˈstensɪv | adj. | 丰富的 | 2 |
+| initial | ɪˈnɪʃəl | adj. | 初步的 | 2 |
+| deadline | ˈdedlaɪn | n. | 截止日期 | 2 |
+| preliminary | prɪˈlɪmɪneri | adj. | 初步的 | 2 |
+| budget | ˈbʌdʒɪt | n. | 预算 | 2 |
+| submit | səbˈmɪt | v. | 提交 | 2 |
+| arrange | əˈreɪndʒ | v. | 安排 | 2 |
+| audience | ˈɔːdiəns | n. | 受众 | 2 |
+| demand | dɪˈmænd | n./v. | 需求；要求 | 2 |
+| promotional | prəˈmoʊʃənəl | adj. | 促销的 | 2 |
+| strategy | ˈstrætədʒi | n. | 策略 | 2 |
+| availability | əˌveɪləˈbɪləti | n. | 可用性；是否有空 | 2 |
+| responsibility | rɪˌspɑːnsəˈbɪləti | n. | 职责 | 2 |
+| divide | dɪˈvaɪd | v. | 划分 | 2 |
+| professionalism | prəˈfeʃənəlɪzəm | n. | 职业素养 | 2 |
+| suggestion | səˈdʒestʃən | n. | 建议 | 2 |
+| relevant | ˈreləvənt | adj. | 相关的 | 2 |
+| nearby | ˌnɪrˈbaɪ | adv./adj. | 附近 | 3 |
+| interior | ɪnˈtɪriər | n. | 内部装潢 | 3 |
+| reservation | ˌrezərˈveɪʃən | n. | 预订 | 3 |
+| entrance | ˈentrəns | n. | 入口 | 3 |
+| recommend | ˌrekəˈmend | v. | 推荐 | 3 |
+| beverage | ˈbevərɪdʒ | n. | 饮料 | 3 |
+| popular | ˈpɑːpjələr | adj. | 受欢迎的 | 3 |
+| offer | ˈɔːfər | n./v. | 优惠；提供 | 3 |
+| homemade | ˌhoʊmˈmeɪd | adj. | 自制的 | 3 |
+| order | ˈɔːrdər | n./v. | 订单；点餐 | 3 |
+| counter | ˈkaʊntər | n. | 柜台 | 3 |
+| recently | ˈriːsəntli | adv. | 最近 | 3 |
+| financial | faɪˈnænʃəl | adj. | 财务的 | 3 |
+| consulting | kənˈsʌltɪŋ | n./adj. | 咨询 | 3 |
+| potential | pəˈtenʃəl | adj./n. | 潜在的；潜力 | 3 |
+| client | ˈklaɪənt | n. | 客户 | 3 |
+| explore | ɪkˈsplɔːr | v. | 探索 | 3 |
+| separately | ˈsepərətli | adv. | 分别地 | 3 |
+| bill | bɪl | n. | 账单 | 3 |
+| receipt | rɪˈsiːt | n. | 收据 | 3 |
+| apply | əˈplaɪ | v. | 应用；申请 | 3 |
+| discount | ˈdɪskaʊnt | n. | 折扣 | 3 |
+| definitely | ˈdefɪnətli | adv. | 肯定地 | 3 |
+| gallery | ˈɡæləri | n. | 画廊 | 3 |
+| historical | hɪˈstɔːrɪkəl | adj. | 历史的 | 3 |
+
+复现示例：review（1–3）、position（1、3）、colleague（1、2）、approach（1–3）、offer（1、3）、deadline 和 budget（2、3）。完整复现索引待核验。
