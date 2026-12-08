@@ -1,6 +1,6 @@
 # Chapter 05 — Working Late Together
 
-## Story
+## 01. Story
 
 ### An Unexpected Requirement
 
@@ -150,7 +150,7 @@ The project was becoming increasingly complicated, and David's arrival had intro
 
 But Daniel was beginning to understand that trust, like a successful business partnership, required patience, communication, and commitment.
 
-## 中文翻译
+## 02. Chinese Translation
 
 ### 意料之外的要求
 
@@ -300,57 +300,107 @@ Emma 合上了笔记本电脑。
 
 但 Daniel 开始明白，信任就像成功的商务合作关系一样，需要耐心、沟通和承诺。
 
-## 45 new vocabulary headwords and examples
+## 03. New Vocabulary
 
-| No. | Word | IPA | POS | 中文 | Example | 翻译 |
-|---|---|---|---|---|---|---|
-| 121 | delivery | dɪˈlɪvəri | n. | 交付；配送 | We guarantee timely delivery. | 我们保证及时交付。 |
-| 122 | production | prəˈdʌkʃən | n. | 生产 | Production will begin next week. | 生产将于下周开始。 |
-| 123 | capacity | kəˈpæsəti | n. | 容量；生产能力 | The factory is operating at full capacity. | 工厂正在满负荷运转。 |
-| 124 | outstanding | aʊtˈstændɪŋ | adj. | 尚未完成的；杰出的 | Please settle all outstanding payments. | 请结清所有未付账款。 |
-| 125 | postpone | poʊstˈpoʊn | v. | 推迟 | We have postponed the meeting. | 我们已经推迟了会议。 |
-| 126 | accommodate | əˈkɑːmədeɪt | v. | 满足；容纳 | We will try to accommodate your request. | 我们将尽力满足您的要求。 |
-| 127 | consult | kənˈsʌlt | v. | 咨询；商议 | Please consult your supervisor. | 请咨询你的主管。 |
-| 128 | response | rɪˈspɑːns | n. | 回复；响应 | Thank you for your prompt response. | 感谢您的及时回复。 |
-| 129 | workload | ˈwɜːrkloʊd | n. | 工作量 | We need to reduce our workload. | 我们需要减少工作量。 |
-| 130 | assign | əˈsaɪn | v. | 分配；指派 | She assigned the task to Daniel. | 她将任务分配给 Daniel。 |
-| 131 | senior | ˈsiːniər | adj. | 高级的；资深的 | He is a senior manager. | 他是一位高级经理。 |
-| 132 | expertise | ˌekspɜːrˈtiːz | n. | 专业知识 | We need your technical expertise. | 我们需要你的技术专长。 |
-| 133 | distribute | dɪˈstrɪbjuːt | v. | 分发；配送 | Please distribute the documents. | 请分发这些文件。 |
-| 134 | outline | ˈaʊtlaɪn | v./n. | 概述；提纲 | The report outlines our strategy. | 报告概述了我们的策略。 |
-| 135 | workflow | ˈwɜːrkfloʊ | n. | 工作流程 | The software improves our workflow. | 该软件改善了我们的工作流程。 |
-| 136 | priority | praɪˈɔːrəti | n. | 优先事项 | Customer satisfaction is our top priority. | 客户满意度是我们的首要任务。 |
-| 137 | accelerate | əkˈseləreɪt | v. | 加速 | We must accelerate production. | 我们必须加快生产。 |
-| 138 | timely | ˈtaɪmli | adj. | 及时的 | We appreciate your timely assistance. | 感谢您的及时协助。 |
-| 139 | personnel | ˌpɜːrsəˈnel | n. | 人员；员工 | Additional personnel are required. | 需要额外的工作人员。 |
-| 140 | efficiently | ɪˈfɪʃəntli | adv. | 高效地 | The team works efficiently. | 团队工作效率很高。 |
-| 141 | minimize | ˈmɪnɪmaɪz | v. | 尽量减少 | We aim to minimize costs. | 我们力求尽量降低成本。 |
-| 142 | delegate | ˈdelɪɡeɪt | v. | 委派；授权 | Managers should delegate routine tasks. | 经理应该委派日常任务。 |
-| 143 | routine | ruːˈtiːn | adj./n. | 日常的；惯例 | This is a routine inspection. | 这是一次例行检查。 |
-| 144 | administrative | ədˈmɪnɪstreɪtɪv | adj. | 行政管理的 | She handles administrative duties. | 她负责行政事务。 |
-| 145 | concentrate | ˈkɑːnsəntreɪt | v. | 集中注意力 | Please concentrate on your assignment. | 请专注于你的任务。 |
-| 146 | establish | ɪˈstæblɪʃ | v. | 建立；设立 | We established a new partnership. | 我们建立了新的合作关系。 |
-| 147 | milestone | ˈmaɪlstoʊn | n. | 里程碑 | We reached an important milestone. | 我们达成了一个重要里程碑。 |
-| 148 | monitor | ˈmɑːnɪtər | v./n. | 监控；监视器 | We monitor network performance. | 我们监控网络性能。 |
-| 149 | feasible | ˈfiːzəbəl | adj. | 可行的 | The proposal is financially feasible. | 该提案在财务上是可行的。 |
-| 150 | determine | dɪˈtɜːrmɪn | v. | 确定；查明 | We need to determine the cause. | 我们需要确定原因。 |
-| 151 | shift | ʃɪft | n./v. | 班次；转移 | He works the night shift. | 他上夜班。 |
-| 152 | secure | sɪˈkjʊr | v./adj. | 获得；安全的 | We secured a new contract. | 我们成功获得了一份新合同。 |
-| 153 | shipment | ˈʃɪpmənt | n. | 发货；装运的货物 | The shipment arrived yesterday. | 这批货物昨天到达。 |
-| 154 | procedure | prəˈsiːdʒər | n. | 程序；流程 | Please follow the standard procedure. | 请遵循标准流程。 |
-| 155 | productivity | ˌproʊdʌkˈtɪvəti | n. | 生产效率 | Automation increases productivity. | 自动化提高生产效率。 |
-| 156 | streamline | ˈstriːmlaɪn | v. | 简化；优化流程 | We plan to streamline operations. | 我们计划优化运营流程。 |
-| 157 | automate | ˈɔːtəmeɪt | v. | 使自动化 | The system automates routine tasks. | 该系统使日常任务自动化。 |
-| 158 | comprehensive | ˌkɑːmprɪˈhensɪv | adj. | 全面的；综合的 | We prepared a comprehensive report. | 我们准备了一份全面的报告。 |
-| 159 | unresolved | ˌʌnrɪˈzɑːlvd | adj. | 尚未解决的 | Several issues remain unresolved. | 几个问题仍未解决。 |
-| 160 | warehouse | ˈwerhaʊs | n. | 仓库 | The goods are stored in a warehouse. | 货物存放在仓库中。 |
-| 161 | supervisor | ˈsuːpərvaɪzər | n. | 主管 | Report the issue to your supervisor. | 向你的主管报告问题。 |
-| 162 | logistics | ləˈdʒɪstɪks | n. | 物流 | She manages international logistics. | 她负责国际物流。 |
-| 163 | reschedule | ˌriːˈskedʒuːl | v. | 重新安排时间 | Could we reschedule our appointment? | 我们能重新安排预约吗？ |
-| 164 | collaborate | kəˈlæbəreɪt | v. | 合作；协作 | The two departments collaborate closely. | 两个部门密切合作。 |
-| 165 | reliable | rɪˈlaɪəbəl | adj. | 可靠的 | We need a reliable supplier. | 我们需要一家可靠的供应商。 |
+| No. | Word | IPA | POS | 中文 |
+|---|---|---|---|---|
+| 121 | delivery | dɪˈlɪvəri | n. | 交付；配送 |
+| 122 | production | prəˈdʌkʃən | n. | 生产 |
+| 123 | capacity | kəˈpæsəti | n. | 容量；生产能力 |
+| 124 | outstanding | aʊtˈstændɪŋ | adj. | 尚未完成的；杰出的 |
+| 125 | postpone | poʊstˈpoʊn | v. | 推迟 |
+| 126 | accommodate | əˈkɑːmədeɪt | v. | 满足；容纳 |
+| 127 | consult | kənˈsʌlt | v. | 咨询；商议 |
+| 128 | response | rɪˈspɑːns | n. | 回复；响应 |
+| 129 | workload | ˈwɜːrkloʊd | n. | 工作量 |
+| 130 | assign | əˈsaɪn | v. | 分配；指派 |
+| 131 | senior | ˈsiːniər | adj. | 高级的；资深的 |
+| 132 | expertise | ˌekspɜːrˈtiːz | n. | 专业知识 |
+| 133 | distribute | dɪˈstrɪbjuːt | v. | 分发；配送 |
+| 134 | outline | ˈaʊtlaɪn | v./n. | 概述；提纲 |
+| 135 | workflow | ˈwɜːrkfloʊ | n. | 工作流程 |
+| 136 | priority | praɪˈɔːrəti | n. | 优先事项 |
+| 137 | accelerate | əkˈseləreɪt | v. | 加速 |
+| 138 | timely | ˈtaɪmli | adj. | 及时的 |
+| 139 | personnel | ˌpɜːrsəˈnel | n. | 人员；员工 |
+| 140 | efficiently | ɪˈfɪʃəntli | adv. | 高效地 |
+| 141 | minimize | ˈmɪnɪmaɪz | v. | 尽量减少 |
+| 142 | delegate | ˈdelɪɡeɪt | v. | 委派；授权 |
+| 143 | routine | ruːˈtiːn | adj./n. | 日常的；惯例 |
+| 144 | administrative | ədˈmɪnɪstreɪtɪv | adj. | 行政管理的 |
+| 145 | concentrate | ˈkɑːnsəntreɪt | v. | 集中注意力 |
+| 146 | establish | ɪˈstæblɪʃ | v. | 建立；设立 |
+| 147 | milestone | ˈmaɪlstoʊn | n. | 里程碑 |
+| 148 | monitor | ˈmɑːnɪtər | v./n. | 监控；监视器 |
+| 149 | feasible | ˈfiːzəbəl | adj. | 可行的 |
+| 150 | determine | dɪˈtɜːrmɪn | v. | 确定；查明 |
+| 151 | shift | ʃɪft | n./v. | 班次；转移 |
+| 152 | secure | sɪˈkjʊr | v./adj. | 获得；安全的 |
+| 153 | shipment | ˈʃɪpmənt | n. | 发货；装运的货物 |
+| 154 | procedure | prəˈsiːdʒər | n. | 程序；流程 |
+| 155 | productivity | ˌproʊdʌkˈtɪvəti | n. | 生产效率 |
+| 156 | streamline | ˈstriːmlaɪn | v. | 简化；优化流程 |
+| 157 | automate | ˈɔːtəmeɪt | v. | 使自动化 |
+| 158 | comprehensive | ˌkɑːmprɪˈhensɪv | adj. | 全面的；综合的 |
+| 159 | unresolved | ˌʌnrɪˈzɑːlvd | adj. | 尚未解决的 |
+| 160 | warehouse | ˈwerhaʊs | n. | 仓库 |
+| 161 | supervisor | ˈsuːpərvaɪzər | n. | 主管 |
+| 162 | logistics | ləˈdʒɪstɪks | n. | 物流 |
+| 163 | reschedule | ˌriːˈskedʒuːl | v. | 重新安排时间 |
+| 164 | collaborate | kəˈlæbəreɪt | v. | 合作；协作 |
+| 165 | reliable | rɪˈlaɪəbəl | adj. | 可靠的 |
 
-## 历史词汇复现（正文24个，补充邮件1个）
+## 04. Vocabulary in Context
+
+| No. | Word | Example | 例句翻译 |
+|---|---|---|---|
+| 121 | delivery | We guarantee timely delivery. | 我们保证及时交付。 |
+| 122 | production | Production will begin next week. | 生产将于下周开始。 |
+| 123 | capacity | The factory is operating at full capacity. | 工厂正在满负荷运转。 |
+| 124 | outstanding | Please settle all outstanding payments. | 请结清所有未付账款。 |
+| 125 | postpone | We have postponed the meeting. | 我们已经推迟了会议。 |
+| 126 | accommodate | We will try to accommodate your request. | 我们将尽力满足您的要求。 |
+| 127 | consult | Please consult your supervisor. | 请咨询你的主管。 |
+| 128 | response | Thank you for your prompt response. | 感谢您的及时回复。 |
+| 129 | workload | We need to reduce our workload. | 我们需要减少工作量。 |
+| 130 | assign | She assigned the task to Daniel. | 她将任务分配给 Daniel。 |
+| 131 | senior | He is a senior manager. | 他是一位高级经理。 |
+| 132 | expertise | We need your technical expertise. | 我们需要你的技术专长。 |
+| 133 | distribute | Please distribute the documents. | 请分发这些文件。 |
+| 134 | outline | The report outlines our strategy. | 报告概述了我们的策略。 |
+| 135 | workflow | The software improves our workflow. | 该软件改善了我们的工作流程。 |
+| 136 | priority | Customer satisfaction is our top priority. | 客户满意度是我们的首要任务。 |
+| 137 | accelerate | We must accelerate production. | 我们必须加快生产。 |
+| 138 | timely | We appreciate your timely assistance. | 感谢您的及时协助。 |
+| 139 | personnel | Additional personnel are required. | 需要额外的工作人员。 |
+| 140 | efficiently | The team works efficiently. | 团队工作效率很高。 |
+| 141 | minimize | We aim to minimize costs. | 我们力求尽量降低成本。 |
+| 142 | delegate | Managers should delegate routine tasks. | 经理应该委派日常任务。 |
+| 143 | routine | This is a routine inspection. | 这是一次例行检查。 |
+| 144 | administrative | She handles administrative duties. | 她负责行政事务。 |
+| 145 | concentrate | Please concentrate on your assignment. | 请专注于你的任务。 |
+| 146 | establish | We established a new partnership. | 我们建立了新的合作关系。 |
+| 147 | milestone | We reached an important milestone. | 我们达成了一个重要里程碑。 |
+| 148 | monitor | We monitor network performance. | 我们监控网络性能。 |
+| 149 | feasible | The proposal is financially feasible. | 该提案在财务上是可行的。 |
+| 150 | determine | We need to determine the cause. | 我们需要确定原因。 |
+| 151 | shift | He works the night shift. | 他上夜班。 |
+| 152 | secure | We secured a new contract. | 我们成功获得了一份新合同。 |
+| 153 | shipment | The shipment arrived yesterday. | 这批货物昨天到达。 |
+| 154 | procedure | Please follow the standard procedure. | 请遵循标准流程。 |
+| 155 | productivity | Automation increases productivity. | 自动化提高生产效率。 |
+| 156 | streamline | We plan to streamline operations. | 我们计划优化运营流程。 |
+| 157 | automate | The system automates routine tasks. | 该系统使日常任务自动化。 |
+| 158 | comprehensive | We prepared a comprehensive report. | 我们准备了一份全面的报告。 |
+| 159 | unresolved | Several issues remain unresolved. | 几个问题仍未解决。 |
+| 160 | warehouse | The goods are stored in a warehouse. | 货物存放在仓库中。 |
+| 161 | supervisor | Report the issue to your supervisor. | 向你的主管报告问题。 |
+| 162 | logistics | She manages international logistics. | 她负责国际物流。 |
+| 163 | reschedule | Could we reschedule our appointment? | 我们能重新安排预约吗？ |
+| 164 | collaborate | The two departments collaborate closely. | 两个部门密切合作。 |
+| 165 | reliable | We need a reliable supplier. | 我们需要一家可靠的供应商。 |
+
+## 05. Vocabulary Review
 
 | Word | Chapter | Context |
 |---|---|---|
@@ -380,7 +430,7 @@ Emma 合上了笔记本电脑。
 | considerable | 4 | considerable progress |
 | commitment | 4 | communication and commitment |
 
-## 商务搭配
+## 06. Collocations
 
 | English | 中文 |
 |---|---|
@@ -412,7 +462,7 @@ Emma 合上了笔记本电脑。
 
 项目流程：Requirement（明确需求）→ Priority（确定优先级）→ Allocate & Delegate（分配资源与委派任务）→ Streamline & Automate（简化与自动化）→ Monitor Milestones（监控里程碑）→ Timely Delivery（及时交付）。
 
-## 词汇家族
+## 07. Word Families
 
 | 动词 | 名词 | 形容词 |
 |---|---|---|
@@ -429,7 +479,7 @@ Emma 合上了笔记本电脑。
 
 拓展派生词不计入本章45个重点词头。
 
-## 易混词
+## 08. Confusing Words
 
 1. efficient 高效的（少用资源）；effective 有效的（实现目标）；productive 富有成效的（产生较多成果）。The new system is more efficient. 新系统效率更高。The new strategy is effective. 新策略有效。We had a productive meeting. 我们开了一场富有成效的会议。
 2. postpone 推迟（postpone until Friday）；reschedule 重新安排，可提前或推迟（reschedule for Monday）；cancel 取消（cancel the conference）。
@@ -437,7 +487,7 @@ Emma 合上了笔记本电脑。
 4. shipment 侧重装运或一批货物；delivery 侧重交付。The shipment left the warehouse on Monday, and delivery is expected on Wednesday. 货物周一离开仓库，预计周三交付。
 5. outstanding 可表示杰出（outstanding performance, outstanding employee），也可表示尚未完成（outstanding payment, outstanding order, outstanding issue）。
 
-## 语法分析
+## 09. Grammar Focus
 
 ### Recommend / Suggest + that 从句
 
@@ -463,7 +513,7 @@ so that + 主语 + 谓语；in order to / so as to + 动词原形。
 
 We automated routine tasks so that employees could concentrate on more important work. 我们将日常任务自动化，以便员工专注于更重要的工作。
 
-## 商务对话
+## 10. Business Dialogue
 
 Daniel: Could you give me an update on the current production schedule? 您能告诉我目前生产计划的最新情况吗？
 
@@ -481,7 +531,196 @@ Daniel: Agreed. Our top priority is to ensure timely delivery. 同意。首要�
 
 Supervisor: I'll prepare a comprehensive action plan by tomorrow. 我会在明天之前准备全面的行动计划。
 
-## 学习清单
+## 11. TOEIC Practice
+
+15 questions · Suggested time: 15 minutes
+
+### Part 5 — Incomplete Sentences
+
+1. The factory is currently operating at full ____.
+
+   - A. capacity
+   - B. response
+   - C. shipment
+   - D. priority
+
+2. The manager recommended that every employee ____ the training session.
+
+   - A. attends
+   - B. attended
+   - C. attend
+   - D. attending
+
+3. We need to ____ routine tasks using software to improve productivity.
+
+   - A. postpone
+   - B. automate
+   - C. consult
+   - D. arrive
+
+4. Please determine ____ additional personnel are required.
+
+   - A. during
+   - B. despite
+   - C. unless
+   - D. whether
+
+5. All outstanding invoices must be paid ____.
+
+   - A. promptly
+   - B. prompt
+   - C. promptness
+   - D. prompting
+
+6. The company hired additional workers ____ it could meet the deadline.
+
+   - A. instead of
+   - B. because of
+   - C. so that
+   - D. in order to
+
+7. The proposed solution is financially ____.
+
+   - A. feasibility
+   - B. feasible
+   - C. feasibly
+   - D. feasibilities
+
+8. Several technical issues remain ____.
+
+   - A. resolve
+   - B. resolution
+   - C. resolving
+   - D. unresolved
+
+### Part 6 — Text Completion
+
+To: Production Department
+
+From: Daniel Carter
+
+Subject: Revised Production Schedule
+
+Dear Team,
+
+Due to our client's new requirements, we need to (9) ____ production.
+
+Additional (10) ____ will be required to cover the extra shifts. We also intend to streamline our (11) ____ by automating routine tasks.
+
+I believe these changes will help us work more (12) ____ and meet the revised deadline.
+
+Thank you for your cooperation.
+
+Daniel Carter
+
+9. Blank 9
+
+   - A. postpone
+   - B. accelerate
+   - C. cancel
+   - D. inspect
+
+10. Blank 10
+
+   - A. personnel
+   - B. receipts
+   - C. beverages
+   - D. quotations
+
+11. Blank 11
+
+   - A. reservation
+   - B. entrance
+   - C. workflow
+   - D. discount
+
+12. Blank 12
+
+   - A. separately
+   - B. efficient
+   - C. efficiency
+   - D. efficiently
+
+### Part 7 — Reading Comprehension
+
+From: Sophie Taylor
+
+To: Project Team
+
+Subject: Revised Delivery Plan
+
+Anderson Retail Group has requested delivery two weeks earlier than originally scheduled.
+
+Please complete the following assignments:
+
+| Employee | Responsibility |
+|---|---|
+| Daniel | Arrange additional production shifts |
+| Emma | Negotiate an earlier shipment |
+| David | Review the approval process |
+
+The warehouse supervisor must also confirm the availability of additional storage space.
+
+We must provide a response to the client by Thursday.
+
+Best regards,
+
+Sophie Taylor
+
+13. Why has the project schedule been revised?
+
+   - A. The client requested earlier delivery.
+   - B. The supplier increased its prices.
+   - C. The company hired a new director.
+   - D. The warehouse was closed.
+
+14. What is David responsible for?
+
+   - A. Negotiating the quotation
+   - B. Reviewing the approval process
+   - C. Confirming storage space
+   - D. Contacting the client
+
+15. When must the team respond to the client?
+
+   - A. Tuesday morning
+   - B. Wednesday afternoon
+   - C. Thursday
+   - D. Friday evening
+
+## 12. Answer Key
+
+1. **A** — at full capacity 表示满负荷运转。response 是回复，shipment 是装运货物，priority 是优先事项。
+
+2. **C** — recommend that + 主语 + 动词原形。此处使用 attend，不受第三人称单数影响。
+
+3. **B** — automate routine tasks 表示将日常任务自动化；using software 明确自动化语境。postpone 推迟，consult 咨询，arrive 到达（不及物）。
+
+4. **D** — whether 引导表示是否的宾语从句。during 和 despite 是介词，unless 表示除非。
+
+5. **A** — 修饰 be paid 需要副词 promptly，表示及时地。
+
+6. **C** — so that 后接完整从句，表示目的。in order to 后接动词原形。
+
+7. **B** — be 动词后需要形容词 feasible；financially 是修饰该形容词的副词。
+
+8. **D** — remain 可作系动词，后接形容词 unresolved，表示仍未解决。
+
+9. **B** — accelerate production 表示加快生产，符合提前交付的目标。
+
+10. **A** — 安排额外班次需要人员，因此选择 personnel。
+
+11. **C** — streamline our workflow 表示简化工作流程。
+
+12. **D** — 修饰动词 work 应使用副词 efficiently；separately 虽也是副词，但与自动化提高效率的语境不符。
+
+13. **A** — 邮件第一段明确说明客户要求提前两周交付。
+
+14. **B** — 任务表中 David 负责 review the approval process。
+
+15. **C** — 邮件最后一句明确说明回复截止时间为 Thursday。
+
+## 13. Study Checklist
 
 - [ ] 阅读双语正文两遍
 - [ ] 学习45个新词及例句
@@ -490,4 +729,6 @@ Supervisor: I'll prepare a comprehensive action plan by tomorrow. 我会在明�
 - [ ] 复习3个语法点并朗读对话
 - [ ] 完成15道练习并订正
 
-[练习](../exercises/chapter-05-quiz.md) · [答案解析](../answers/answer-key.md) · [上一章](chapter-04.md)
+---
+
+[上一章](chapter-04.md) · [独立练习](../exercises/chapter-05-quiz.md) · [全书答案](../answers/answer-key.md) · [词汇索引](../vocabulary/vocabulary-index.md)
