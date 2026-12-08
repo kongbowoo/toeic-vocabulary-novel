@@ -188,6 +188,36 @@ Daniel 看着她，微笑着回答：
 
 而且，他已经开始期待下一次见到她了。
 
+## 25 个新增核心词汇及双语例句
+
+| No. | Word | IPA | POS | 中文 | Example | 例句翻译 |
+|---|---|---|---|---|---|---|
+| 51 | nearby | ˌnɪrˈbaɪ | adv./adj. | 附近 | There is a hotel nearby. | 附近有一家酒店。 |
+| 52 | interior | ɪnˈtɪriər | n. | 内部装潢 | The interior was renovated. | 内部装修已翻新。 |
+| 53 | reservation | ˌrezərˈveɪʃən | n. | 预订 | Make a reservation online. | 在线预订。 |
+| 54 | entrance | ˈentrəns | n. | 入口 | Meet me at the entrance. | 在入口处见我。 |
+| 55 | recommend | ˌrekəˈmend | v. | 推荐 | I recommend this restaurant. | 我推荐这家餐厅。 |
+| 56 | beverage | ˈbevərɪdʒ | n. | 饮料 | Choose a hot beverage. | 选择一种热饮。 |
+| 57 | popular | ˈpɑːpjələr | adj. | 受欢迎的 | This dish is popular. | 这道菜很受欢迎。 |
+| 58 | offer | ˈɔːfər | n./v. | 优惠；提供 | The special offer ends today. | 特别优惠今天结束。 |
+| 59 | homemade | ˌhoʊmˈmeɪd | adj. | 自制的 | Try our homemade bread. | 尝尝我们的自制面包。 |
+| 60 | order | ˈɔːrdər | n./v. | 订单；点餐 | I'd like to place an order. | 我想下单。 |
+| 61 | counter | ˈkaʊntər | n. | 柜台 | Pay at the counter. | 在柜台付款。 |
+| 62 | recently | ˈriːsəntli | adv. | 最近 | We recently moved offices. | 我们最近搬了办公室。 |
+| 63 | financial | faɪˈnænʃəl | adj. | 财务的 | She prepares financial reports. | 她准备财务报告。 |
+| 64 | consulting | kənˈsʌltɪŋ | n./adj. | 咨询 | He works for a consulting firm. | 他在咨询公司工作。 |
+| 65 | potential | pəˈtenʃəl | adj./n. | 潜在的；潜力 | We identified potential customers. | 我们找到了潜在客户。 |
+| 66 | client | ˈklaɪənt | n. | 客户 | The client approved the plan. | 客户批准了计划。 |
+| 67 | explore | ɪkˈsplɔːr | v. | 探索 | Let's explore the city. | 我们去探索这座城市吧。 |
+| 68 | separately | ˈsepərətli | adv. | 分别地 | We paid separately. | 我们分开付款。 |
+| 69 | bill | bɪl | n. | 账单 | Could we have the bill? | 请给我们账单好吗？ |
+| 70 | receipt | rɪˈsiːt | n. | 收据 | Keep your receipt. | 保留收据。 |
+| 71 | apply | əˈplaɪ | v. | 应用；申请 | Apply the discount at checkout. | 结账时使用折扣。 |
+| 72 | discount | ˈdɪskaʊnt | n. | 折扣 | Members receive a discount. | 会员享受折扣。 |
+| 73 | definitely | ˈdefɪnətli | adv. | 肯定地 | I'll definitely attend. | 我一定会参加。 |
+| 74 | gallery | ˈɡæləri | n. | 画廊 | The gallery opens at ten. | 画廊十点开放。 |
+| 75 | historical | hɪˈstɔːrɪkəl | adj. | 历史的 | We visited a historical site. | 我们参观了历史遗址。 |
+
 ## 学习重点
 
 [词汇索引](../vocabulary/vocabulary-index.md) · [练习与答案](../answers/answer-key.md)
@@ -201,3 +231,65 @@ Daniel 看着她，微笑着回答：
 [上一章](chapter-02.md)
 
 下一章：The First Challenge（第一次挑战）。
+
+
+## 历史词汇复现
+
+正文：position (new position), review (reviewed documents), approach (approached his desk), deadline (deadlines), budget (budgets)。
+
+补充情景：Emma and her colleague reviewed the preliminary budget for their overseas campaign. They arranged an appointment with an experienced specialist to discuss the target audience, expected demand and promotional strategy. Daniel offered to organize the relevant documents and submit the assignment before the deadline.
+
+Emma 和同事审阅了海外宣传活动的初步预算。他们安排与经验丰富的专员会面，讨论目标受众、预期需求和促销策略。Daniel 主动提出整理相关文件，并在截止日期前提交任务。
+
+## 词汇家族
+
+reserve / reservation；recommend / recommendation；consult / consulting / consultant；finance / financial；explore / exploration；separate / separately / separation；apply / application / applicant；receive / receipt；history / historical / historic；popular / popularity。
+
+## 易混词拓展
+
+- bill 待付账单；receipt 付款凭证；invoice 商业发票。Pay the bill and keep the receipt. 支付账单并保留收据。
+- reservation 预订；appointment 预约会面。Make a restaurant reservation. 预订餐厅。
+- offer 优惠或提供；discount 折扣。The store offers a discount. 商店提供折扣。
+- historical 与历史有关；historic 具有历史意义。A historic agreement was signed. 签署了一项具有历史意义的协议。
+- nearby 在附近；nearly 几乎。The nearby café is nearly full. 附近的咖啡馆几乎满座。
+
+## 语法详细分析
+
+### 礼貌邀请
+
+Would you like to get some coffee? 想喝咖啡吗？would like to + 动词原形；would like + 名词表示想要某物。
+Would you like a receipt? 您需要收据吗？
+
+### While 与过去进行时
+
+While they were waiting, Daniel noticed a photograph. 等待时 Daniel 注意到照片。was/were + V-ing 表示过去正在进行的背景动作。
+While I was reading, the phone rang. 我正在阅读时电话响了。
+
+### Look forward to
+
+He was looking forward to seeing her again. 他期待再次见到她。to 是介词，接名词或动名词。
+We look forward to receiving your reply. 我们期待收到您的回复。
+
+## 商务对话
+
+Waiter: Do you have a reservation? 您有预订吗？
+
+Emma: No. Is a table for two available? 没有。有两人桌吗？
+
+Waiter: Certainly. Would you like a beverage? 当然。您想喝点什么？
+
+Daniel: What would you recommend? 您推荐什么？
+
+Waiter: Our homemade desserts are popular. 我们的自制甜点很受欢迎。
+
+Daniel: Could we have the bill and a receipt, please? 请给我们账单和收据。
+
+## 学习清单
+
+- [ ] 阅读双语正文两遍
+- [ ] 学习25个新词及双语例句
+- [ ] 复习历史词汇及商务搭配
+- [ ] 掌握词汇家族、易混词及语法
+- [ ] 朗读对话，完成练习并订正
+
+[完整练习](../exercises/chapter-03-quiz.md) · [答案解析](../answers/answer-key.md) · [下一章](chapter-04.md)
