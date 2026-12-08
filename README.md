@@ -9,6 +9,7 @@ A bilingual workplace romance for intermediate English learners targeting TOEIC 
 - [01 — The First Day](chapters/chapter-01.md)
 - [02 — An Unexpected Partnership](chapters/chapter-02.md)
 - [03 — Coffee After Work](chapters/chapter-03.md)
+- [04 — The First Challenge](chapters/chapter-04.md)
 
 ## Study resources
 
