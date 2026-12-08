@@ -30,3 +30,21 @@
 - [ ] 核查新增词头不重复，练习与答案数量一致
 - [ ] 交互组件转为 Markdown 静态等价内容；保留题目、数据、公式、说明，不上传个人作答记录
 - [ ] GitHub 提交成功后才报告已同步；未完成项如实记录
+
+## Mandatory standalone chapter structure
+
+All chapters must contain these exact level-two headings in order. Embed complete exercises and answers, while retaining matching standalone exercise and central answer files. Verify both copies after edits.
+
+- [ ] 01. Story
+- [ ] 02. Chinese Translation
+- [ ] 03. New Vocabulary
+- [ ] 04. Vocabulary in Context
+- [ ] 05. Vocabulary Review
+- [ ] 06. Collocations
+- [ ] 07. Word Families
+- [ ] 08. Confusing Words
+- [ ] 09. Grammar Focus
+- [ ] 10. Business Dialogue
+- [ ] 11. TOEIC Practice
+- [ ] 12. Answer Key
+- [ ] 13. Study Checklist
