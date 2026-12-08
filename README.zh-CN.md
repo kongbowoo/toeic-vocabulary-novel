@@ -1,0 +1,17 @@
+# 办公室之外的爱情
+
+[English](README.md)
+
+面向 TOEIC 750、中级英语学习者的原创双语职场爱情小说。计划36章、2500+词汇及表达目标，非官方固定词表。
+
+## 章节
+
+- [第一章：初入职场](chapters/chapter-01.md)
+- [第二章：意外的合作伙伴](chapters/chapter-02.md)
+- [第三章：下班后的咖啡时光](chapters/chapter-03.md)
+
+## 学习资源
+
+- [词汇索引](vocabulary/vocabulary-index.md)
+- [练习与答案](answers/answer-key.md)
+- [学习进度](study/progress.md)
