@@ -1,0 +1,391 @@
+# Chapter 04 — The First Challenge
+
+## Story
+
+Monday, 8:45 a.m.
+
+Daniel arrived at the office with two cups of coffee. After spending the weekend thinking about Emma, he was looking forward to working with her again.
+
+"I remembered your favorite beverage," he said, placing a caramel latte on her desk.
+
+"How thoughtful of you!" Emma replied with a smile.
+
+Before Daniel could say anything else, an urgent email appeared on his screen.
+
+The subject line read: **Urgent: Revision of Product Quotation**
+
+Their potential client in London, Anderson Retail Group, had expressed serious concerns about the preliminary quotation.
+
+Daniel opened the attached document.
+
+According to the client's estimate, the proposed price exceeded their allocated budget by nearly 15 percent. The client had requested a detailed breakdown of expenses, including transportation charges, advertising costs, and service fees.
+
+Furthermore, the client expected a significant discount for a large purchase.
+
+"This doesn't look good," Daniel said.
+
+Emma pulled a chair beside him and examined the figures.
+
+"We shouldn't panic. Let's evaluate the situation before making any decisions."
+
+They arranged an emergency meeting with the finance department.
+
+Michael, the financial director, presented a spreadsheet containing the projected revenue and operating costs.
+
+"Our profit margin is already relatively low," he explained. "If we reduce the price by 15 percent, the project may no longer be profitable."
+
+Daniel studied the figures carefully.
+
+"Is there any flexibility in our current pricing structure?"
+
+"Possibly," Michael replied. "We could negotiate with our supplier to obtain more favorable terms. However, any substantial reduction requires management approval."
+
+Emma made a suggestion.
+
+"Instead of simply lowering the price, why don't we offer an alternative package? We could adjust the scope of our services without compromising quality."
+
+Michael nodded.
+
+"That's a reasonable approach. Prepare a revised proposal, and I'll assess its financial feasibility."
+
+Back at their desks, Daniel and Emma began to analyze the client's requirements.
+
+They identified several unnecessary expenses and eliminated some optional services. Emma contacted an overseas supplier and successfully negotiated a lower transportation fee.
+
+Meanwhile, Daniel calculated the potential savings and updated the budget accordingly.
+
+By noon, they had managed to reduce the overall cost by eight percent.
+
+However, there was still a considerable gap between their quotation and the client's expectations.
+
+"We need something more attractive," Daniel said.
+
+Emma thought for a moment.
+
+"What if we provide an additional service at no extra charge? We could include a complimentary market analysis report."
+
+"That might increase the perceived value of our package," Daniel replied.
+
+"Exactly. Price isn't the only factor that influences a customer's purchasing decision."
+
+They spent the afternoon preparing a professional presentation. It included a comparison of the original and revised packages, a detailed cost analysis, and an explanation of the long-term benefits.
+
+At four o'clock, Sophie joined them to review the proposal.
+
+"I'm impressed by your progress," she said. "But remember, customer satisfaction is essential. Make sure your solution meets the client's actual needs."
+
+After receiving her approval, Daniel scheduled a video conference with the client for the following morning.
+
+By seven o'clock, most of their colleagues had left the office.
+
+Daniel leaned back in his chair and sighed.
+
+"I didn't expect my second week to be this challenging."
+
+Emma laughed softly.
+
+"Welcome to international business. Unexpected problems are part of the job."
+
+"Are you always this optimistic?"
+
+"Not always. But I believe there's usually a solution if we're willing to cooperate."
+
+Daniel looked at her.
+
+"I'm glad you're my partner."
+
+For a moment, Emma stopped typing.
+
+"I'm glad, too."
+
+There was a brief silence between them.
+
+Outside the window, the city lights were beginning to illuminate the streets.
+
+"Would you like to have dinner?" Daniel asked.
+
+Emma checked her schedule.
+
+"I have no other commitments this evening."
+
+"Is that a yes?"
+
+She smiled.
+
+"On one condition."
+
+"What's that?"
+
+"No discussion of budgets, quotations, or profit margins during dinner."
+
+Daniel laughed.
+
+"Agreed."
+
+As they left the office together, Daniel realized that the day's difficulties had brought them closer.
+
+The client had not yet accepted their proposal. The negotiation was far from over, and the outcome remained uncertain.
+
+But for the first time, Daniel felt that whatever challenges lay ahead, he would not have to face them alone.
+
+## 中文翻译
+
+星期一，上午8:45。
+
+Daniel 带着两杯咖啡来到了办公室。整个周末，他都在想着 Emma，此刻他非常期待再次与她共事。
+
+“我记得你最喜欢的饮料。”他说着，将一杯焦糖拿铁放在她的办公桌上。
+
+“你真体贴！”Emma 微笑着回答。
+
+Daniel 还没来得及说其他话，一封紧急邮件便出现在他的电脑屏幕上。
+
+邮件标题是：**紧急：产品报价修订**
+
+他们在伦敦的潜在客户 Anderson Retail Group 对初步报价表达了严重关切。
+
+Daniel 打开了邮件附件。
+
+根据客户的估算，拟议价格超出了他们分配的预算近15%。客户要求提供详细的费用明细，包括运输费用、广告成本以及服务费。
+
+此外，客户希望大批量采购能够获得较大幅度的折扣。
+
+“情况看起来不太妙。”Daniel 说道。
+
+Emma 拉过一把椅子坐在他旁边，仔细查看这些数据。
+
+“我们不应该慌张。在作出任何决定之前，先评估一下情况。”
+
+他们安排了一场与财务部门的紧急会议。
+
+财务总监 Michael 展示了一份电子表格，其中包含预计收入和运营成本。
+
+“我们的利润率已经相对较低了。”他解释道，“如果再降价15%，这个项目可能就无法盈利了。”
+
+Daniel 仔细研究了这些数据。
+
+“我们目前的定价结构还有调整空间吗？”
+
+“有可能。”Michael 回答，“我们可以与供应商谈判，争取更加有利的条款。不过，任何大幅度的降价都需要管理层批准。”
+
+Emma 提出了一个建议。
+
+“与其单纯降低价格，为什么不提供一个替代方案呢？我们可以调整服务范围，同时不牺牲服务质量。”
+
+Michael 点了点头。
+
+“这是一个合理的方法。准备一份修订后的提案，我会评估它在财务上的可行性。”
+
+回到办公桌后，Daniel 和 Emma 开始分析客户的需求。
+
+他们找出了几项不必要的费用，并取消了一些可选服务。Emma 联系了一家海外供应商，成功协商降低了运输费用。
+
+与此同时，Daniel 计算了潜在的成本节省，并相应地更新了预算。
+
+到中午时，他们已经成功将总体成本降低了8%。
+
+然而，他们的报价与客户的期望之间仍然存在相当大的差距。
+
+“我们需要一些更有吸引力的东西。”Daniel 说道。
+
+Emma 思考了一会儿。
+
+“如果我们免费提供一项额外服务呢？我们可以附赠一份市场分析报告。”
+
+“那可能会提高客户对我们服务方案的价值感知。”Daniel 回答。
+
+“没错。价格并不是影响客户购买决定的唯一因素。”
+
+整个下午，他们都在准备一份专业的演示文稿。其中包括原始方案与修订方案的比较、详细的成本分析，以及对长期收益的说明。
+
+下午四点，Sophie 加入了他们，一起审阅提案。
+
+“你们的进展让我印象深刻。”她说，“但请记住，客户满意度至关重要。确保你们的解决方案能够满足客户的实际需求。”
+
+得到她的批准后，Daniel 安排了第二天上午与客户进行视频会议。
+
+到了晚上七点，大多数同事已经离开办公室。
+
+Daniel 向后靠在椅子上，叹了口气。
+
+“我没想到工作的第二周就这么具有挑战性。”
+
+Emma 轻声笑了。
+
+“欢迎来到国际商务的世界。意想不到的问题本来就是工作的一部分。”
+
+“你总是这么乐观吗？”
+
+“也不是。但我相信，只要我们愿意合作，通常就能找到解决办法。”
+
+Daniel 看着她。
+
+“我很高兴你是我的搭档。”
+
+Emma 暂时停止了打字。
+
+“我也很高兴。”
+
+两人之间出现了短暂的沉默。
+
+窗外，城市的灯光开始照亮街道。
+
+“你愿意一起吃晚饭吗？”Daniel 问道。
+
+Emma 查看了一下自己的日程。
+
+“我今晚没有其他安排。”
+
+“那就是答应了？”
+
+她笑了。
+
+“有一个条件。”
+
+“什么条件？”
+
+“晚餐期间不许讨论预算、报价或者利润率。”
+
+Daniel 笑了起来。
+
+“一言为定。”
+
+当他们一起离开办公室时，Daniel 意识到，这一天的困难让他们更加亲近了。
+
+客户尚未接受他们的提案。谈判还远未结束，结果仍然不确定。
+
+但 Daniel 第一次感到，无论未来有什么挑战，他都不必独自面对。
+
+## 45 个新增词汇
+
+| No. | Word | IPA | POS | 中文 |
+|---|---|---|---|---|
+| 76 | urgent | ˈɜːrdʒənt | adj. | 紧急的 |
+| 77 | revision | rɪˈvɪʒən | n. | 修订 |
+| 78 | quotation | kwoʊˈteɪʃən | n. | 报价；引文 |
+| 79 | concern | kənˈsɜːrn | n./v. | 担忧；涉及 |
+| 80 | attach | əˈtætʃ | v. | 附上 |
+| 81 | estimate | ˈestɪmət | n. | 估算 |
+| 82 | exceed | ɪkˈsiːd | v. | 超过 |
+| 83 | allocate | ˈæləkeɪt | v. | 分配 |
+| 84 | breakdown | ˈbreɪkdaʊn | n. | 明细；故障 |
+| 85 | purchase | ˈpɜːrtʃəs | n./v. | 购买 |
+| 86 | expense | ɪkˈspens | n. | 费用 |
+| 87 | transportation | ˌtrænspərˈteɪʃən | n. | 运输 |
+| 88 | charge | tʃɑːrdʒ | n./v. | 费用；收费 |
+| 89 | fee | fiː | n. | 服务费 |
+| 90 | significant | sɪɡˈnɪfɪkənt | adj. | 显著的 |
+| 91 | spreadsheet | ˈspredʃiːt | n. | 电子表格 |
+| 92 | revenue | ˈrevənuː | n. | 营业收入 |
+| 93 | profit | ˈprɑːfɪt | n./v. | 利润；获利 |
+| 94 | margin | ˈmɑːrdʒɪn | n. | 利润率；边际 |
+| 95 | profitable | ˈprɑːfɪtəbəl | adj. | 盈利的 |
+| 96 | flexibility | ˌfleksəˈbɪləti | n. | 灵活性 |
+| 97 | negotiate | nɪˈɡoʊʃieɪt | v. | 谈判 |
+| 98 | supplier | səˈplaɪər | n. | 供应商 |
+| 99 | obtain | əbˈteɪn | v. | 获得 |
+| 100 | favorable | ˈfeɪvərəbəl | adj. | 有利的 |
+| 101 | substantial | səbˈstænʃəl | adj. | 重大的 |
+| 102 | reduction | rɪˈdʌkʃən | n. | 降低 |
+| 103 | approval | əˈpruːvəl | n. | 批准 |
+| 104 | alternative | ɔːlˈtɜːrnətɪv | n./adj. | 替代方案 |
+| 105 | adjust | əˈdʒʌst | v. | 调整 |
+| 106 | scope | skoʊp | n. | 范围 |
+| 107 | compromise | ˈkɑːmprəmaɪz | v./n. | 损害；妥协 |
+| 108 | assess | əˈses | v. | 评估 |
+| 109 | feasibility | ˌfiːzəˈbɪləti | n. | 可行性 |
+| 110 | requirement | rɪˈkwaɪərmənt | n. | 要求 |
+| 111 | identify | aɪˈdentɪfaɪ | v. | 识别 |
+| 112 | eliminate | ɪˈlɪməneɪt | v. | 消除 |
+| 113 | optional | ˈɑːpʃənəl | adj. | 可选的 |
+| 114 | calculate | ˈkælkjəleɪt | v. | 计算 |
+| 115 | accordingly | əˈkɔːrdɪŋli | adv. | 相应地 |
+| 116 | considerable | kənˈsɪdərəbəl | adj. | 相当大的 |
+| 117 | complimentary | ˌkɑːmplɪˈmentəri | adj. | 免费赠送的；赞美的 |
+| 118 | satisfaction | ˌsætɪsˈfækʃən | n. | 满意度 |
+| 119 | commitment | kəˈmɪtmənt | n. | 承诺；既定安排 |
+| 120 | outcome | ˈaʊtkʌm | n. | 结果 |
+
+## 历史词汇复现
+
+正文17个：review, attractive, colleague, department, approach, partner, overseas, preliminary, budget, arrange, suggestion, beverage, offer, financial, potential, client, discount.
+
+补充邮件复习8个：coordinate, assignment, submit, availability, organize, relevant, responsibility, deadline.
+
+Dear Emma,
+
+Thank you for helping me coordinate this assignment. Before we submit the revised proposal, please confirm the client's availability. We should also organize the relevant documents, clarify our responsibilities, and ensure that we meet the deadline.
+
+Best regards, Daniel
+
+亲爱的 Emma：感谢你帮助我协调这项任务。在提交修订后的提案之前，请确认客户是否有时间。我们还应该整理相关文件，明确各自的职责，并确保按时完成任务。Daniel
+
+## 商务搭配
+
+| English | 中文 |
+|---|---|
+| urgent request | 紧急请求 |
+| revise a quotation | 修订报价 |
+| express concerns | 表达担忧 |
+| attached document | 附件文档 |
+| exceed the budget | 超出预算 |
+| allocate resources | 分配资源 |
+| a breakdown of expenses | 费用明细 |
+| transportation charges | 运输费用 |
+| service fee | 服务费 |
+| make a purchase | 购买 |
+| projected revenue | 预计收入 |
+| operating costs | 运营成本 |
+| profit margin | 利润率 |
+| pricing structure | 定价结构 |
+| negotiate a contract | 谈判合同 |
+| obtain approval | 获得批准 |
+| favorable terms | 有利条款 |
+| substantial reduction | 大幅减少 |
+| alternative solution | 替代方案 |
+| adjust the scope | 调整范围 |
+| compromise quality | 损害质量 |
+| assess feasibility | 评估可行性 |
+| meet requirements | 满足要求 |
+| at no extra charge | 不额外收费 |
+| customer satisfaction | 客户满意度 |
+
+财务示例：收入 $100,000，成本 $80,000，利润 $20,000，利润率 20%。Profit = Revenue - Cost; Profit margin = Profit / Revenue.
+
+## 词汇家族
+
+revise / revision / revised；negotiate / negotiation / negotiable；approve / approval / approved；reduce / reduction / reduced；satisfy / satisfaction / satisfactory；assess / assessment / assessable；allocate / allocation / allocated；calculate / calculation / calculable；profit / profitable；identify / identification / identifiable。拓展词不计入45个新增词头。
+
+## 易混词
+
+- quotation 正式报价；estimate 初步估价。
+- cost 成本；expense 开支；fee 服务费；charge 收取的费用。
+- assess 与 evaluate 均为评估，常见搭配 assess risk, evaluate performance。
+- complimentary 免费赠送的；complementary 互补的。
+- considerable 相当大的；considerate 体贴的。
+
+## 语法
+
+1. If we reduce the price by 15 percent, the project may no longer be profitable. If + 一般现在时，主句可用 will/may + 动词原形。
+2. Instead of simply lowering the price, why don't we offer an alternative package? We could adjust the scope without compromising quality. instead of / without + 名词或动名词。
+3. By noon, they had managed to reduce the overall cost by eight percent. had + 过去分词，表示过去某时间点之前已完成。reduce by 15% 降低了15%；reduce to $85 降至85美元。
+
+## 商务对话
+
+Daniel: Could you offer us a more competitive quotation? 您能给我们提供更有竞争力的报价吗？
+
+Supplier: That depends on the quantity of your order. 这取决于订单数量。
+
+Daniel: We are planning to make a substantial purchase. 我们计划大批量采购。
+
+Supplier: In that case, we may be able to offer a discount. 那样的话，我们或许可以提供折扣。
+
+Daniel: Would it be possible to reduce the transportation charges as well? 运输费用是否也可以降低一些？
+
+Supplier: I'll need to obtain approval from my manager. 我需要获得经理批准。
+
+Daniel: I appreciate your flexibility. We look forward to establishing a long-term partnership. 感谢您的灵活处理。我们期待建立长期合作关系。
+
+Supplier: I'll send you a revised quotation by tomorrow morning. 我会在明天上午之前发送修订报价。
+
+[练习](../exercises/chapter-04-quiz.md) · [答案](../answers/answer-key.md) · [上一章](chapter-03.md)
