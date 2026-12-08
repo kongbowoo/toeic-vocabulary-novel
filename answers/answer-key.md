@@ -107,3 +107,41 @@
 13. **A** — 邮件第一段明确说明客户要求提前两周交付。
 14. **B** — 任务表中 David 负责 review the approval process。
 15. **C** — 邮件最后一句明确说明回复截止时间为 Thursday。
+
+## Chapter 01 — 补充练习答案与解析
+
+6. **A** — complete a form 填写表格。
+7. **B** — since 接起始时间。
+8. **C** — will be + 过去分词。
+9. **A** — review a contract 审阅合同。
+10. **B** — appointment 表示预约。
+11. **C** — registration form 登记表。
+12. **D** — look forward to 接动名词。
+13. **B** — 通知要求携带已签署合同。
+14. **C** — 10点由 Sophie 带领参观。
+15. **D** — 通知明确11点。
+
+## Chapter 02 — 补充练习答案与解析
+
+6. **A** — launch a product 推出产品。
+7. **B** — confirm availability 确认可用时间。
+8. **C** — 将来进行时 will be + V-ing。
+9. **A** — deadline 截止日期。
+10. **B** — arrange a meeting 安排会议。
+11. **C** — expected demand 预期需求。
+12. **D** — preliminary budget 初步预算。
+13. **A** — 通知明确 Emma 负责演示。
+14. **B** — by Friday 表示周五前。
+15. **C** — 通知最后一句明确周四开会。
+
+## Chapter 03 — 补充练习答案与解析
+
+7. **C** — would like to + 动词原形。
+8. **B** — receipt 是付款凭证。
+9. **A** — make a reservation 预订。
+10. **B** — latte 是饮料。
+11. **C** — apply a discount to an order 给订单打折。
+12. **D** — look forward to 接动名词。
+13. **C** — 营业时间至下午6点。
+14. **A** — 通知明确购买自制甜点可获饮料折扣。
+15. **B** — 最后一句要求在柜台付款。
