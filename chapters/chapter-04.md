@@ -256,55 +256,55 @@ Daniel 笑了起来。
 
 但 Daniel 第一次感到，无论未来有什么挑战，他都不必独自面对。
 
-## 45 个新增词汇
+## 45 个新增核心词汇及双语例句
 
-| No. | Word | IPA | POS | 中文 |
-|---|---|---|---|---|
-| 76 | urgent | ˈɜːrdʒənt | adj. | 紧急的 |
-| 77 | revision | rɪˈvɪʒən | n. | 修订 |
-| 78 | quotation | kwoʊˈteɪʃən | n. | 报价；引文 |
-| 79 | concern | kənˈsɜːrn | n./v. | 担忧；涉及 |
-| 80 | attach | əˈtætʃ | v. | 附上 |
-| 81 | estimate | ˈestɪmət | n. | 估算 |
-| 82 | exceed | ɪkˈsiːd | v. | 超过 |
-| 83 | allocate | ˈæləkeɪt | v. | 分配 |
-| 84 | breakdown | ˈbreɪkdaʊn | n. | 明细；故障 |
-| 85 | purchase | ˈpɜːrtʃəs | n./v. | 购买 |
-| 86 | expense | ɪkˈspens | n. | 费用 |
-| 87 | transportation | ˌtrænspərˈteɪʃən | n. | 运输 |
-| 88 | charge | tʃɑːrdʒ | n./v. | 费用；收费 |
-| 89 | fee | fiː | n. | 服务费 |
-| 90 | significant | sɪɡˈnɪfɪkənt | adj. | 显著的 |
-| 91 | spreadsheet | ˈspredʃiːt | n. | 电子表格 |
-| 92 | revenue | ˈrevənuː | n. | 营业收入 |
-| 93 | profit | ˈprɑːfɪt | n./v. | 利润；获利 |
-| 94 | margin | ˈmɑːrdʒɪn | n. | 利润率；边际 |
-| 95 | profitable | ˈprɑːfɪtəbəl | adj. | 盈利的 |
-| 96 | flexibility | ˌfleksəˈbɪləti | n. | 灵活性 |
-| 97 | negotiate | nɪˈɡoʊʃieɪt | v. | 谈判 |
-| 98 | supplier | səˈplaɪər | n. | 供应商 |
-| 99 | obtain | əbˈteɪn | v. | 获得 |
-| 100 | favorable | ˈfeɪvərəbəl | adj. | 有利的 |
-| 101 | substantial | səbˈstænʃəl | adj. | 重大的 |
-| 102 | reduction | rɪˈdʌkʃən | n. | 降低 |
-| 103 | approval | əˈpruːvəl | n. | 批准 |
-| 104 | alternative | ɔːlˈtɜːrnətɪv | n./adj. | 替代方案 |
-| 105 | adjust | əˈdʒʌst | v. | 调整 |
-| 106 | scope | skoʊp | n. | 范围 |
-| 107 | compromise | ˈkɑːmprəmaɪz | v./n. | 损害；妥协 |
-| 108 | assess | əˈses | v. | 评估 |
-| 109 | feasibility | ˌfiːzəˈbɪləti | n. | 可行性 |
-| 110 | requirement | rɪˈkwaɪərmənt | n. | 要求 |
-| 111 | identify | aɪˈdentɪfaɪ | v. | 识别 |
-| 112 | eliminate | ɪˈlɪməneɪt | v. | 消除 |
-| 113 | optional | ˈɑːpʃənəl | adj. | 可选的 |
-| 114 | calculate | ˈkælkjəleɪt | v. | 计算 |
-| 115 | accordingly | əˈkɔːrdɪŋli | adv. | 相应地 |
-| 116 | considerable | kənˈsɪdərəbəl | adj. | 相当大的 |
-| 117 | complimentary | ˌkɑːmplɪˈmentəri | adj. | 免费赠送的；赞美的 |
-| 118 | satisfaction | ˌsætɪsˈfækʃən | n. | 满意度 |
-| 119 | commitment | kəˈmɪtmənt | n. | 承诺；既定安排 |
-| 120 | outcome | ˈaʊtkʌm | n. | 结果 |
+| No. | Word | IPA | POS | 中文 | Example | 例句翻译 |
+|---|---|---|---|---|---|---|
+| 76 | urgent | ˈɜːrdʒənt | adj. | 紧急的 | This is an urgent request. | 这是紧急请求。 |
+| 77 | revision | rɪˈvɪʒən | n. | 修订 | The revision is ready. | 修订版已准备好。 |
+| 78 | quotation | kwoʊˈteɪʃən | n. | 报价；引文 | Please send a quotation. | 请发送报价。 |
+| 79 | concern | kənˈsɜːrn | n./v. | 担忧；涉及 | We understand your concern. | 我们理解您的担忧。 |
+| 80 | attach | əˈtætʃ | v. | 附上 | Attach the document to your email. | 将文档附在邮件中。 |
+| 81 | estimate | ˈestɪmət | n. | 估算 | We need a cost estimate. | 我们需要成本估算。 |
+| 82 | exceed | ɪkˈsiːd | v. | 超过 | Costs exceed the budget. | 成本超出预算。 |
+| 83 | allocate | ˈæləkeɪt | v. | 分配 | Allocate resources carefully. | 谨慎分配资源。 |
+| 84 | breakdown | ˈbreɪkdaʊn | n. | 明细；故障 | Provide a cost breakdown. | 提供成本明细。 |
+| 85 | purchase | ˈpɜːrtʃəs | n./v. | 购买 | We plan to purchase equipment. | 我们计划采购设备。 |
+| 86 | expense | ɪkˈspens | n. | 费用 | Record every expense. | 记录每笔开支。 |
+| 87 | transportation | ˌtrænspərˈteɪʃən | n. | 运输 | Transportation costs increased. | 运输成本上涨了。 |
+| 88 | charge | tʃɑːrdʒ | n./v. | 费用；收费 | There is no extra charge. | 不额外收费。 |
+| 89 | fee | fiː | n. | 服务费 | The service fee is included. | 服务费已包含。 |
+| 90 | significant | sɪɡˈnɪfɪkənt | adj. | 显著的 | Sales showed significant growth. | 销售额显著增长。 |
+| 91 | spreadsheet | ˈspredʃiːt | n. | 电子表格 | Update the spreadsheet. | 更新电子表格。 |
+| 92 | revenue | ˈrevənuː | n. | 营业收入 | Revenue increased this quarter. | 本季度收入增长。 |
+| 93 | profit | ˈprɑːfɪt | n./v. | 利润；获利 | The company made a profit. | 公司获得了利润。 |
+| 94 | margin | ˈmɑːrdʒɪn | n. | 利润率；边际 | Our profit margin is low. | 我们的利润率较低。 |
+| 95 | profitable | ˈprɑːfɪtəbəl | adj. | 盈利的 | The project is profitable. | 项目能够盈利。 |
+| 96 | flexibility | ˌfleksəˈbɪləti | n. | 灵活性 | We need greater flexibility. | 我们需要更大的灵活性。 |
+| 97 | negotiate | nɪˈɡoʊʃieɪt | v. | 谈判 | Negotiate better terms. | 协商更好的条款。 |
+| 98 | supplier | səˈplaɪər | n. | 供应商 | Contact the supplier. | 联系供应商。 |
+| 99 | obtain | əbˈteɪn | v. | 获得 | Obtain written permission. | 获得书面许可。 |
+| 100 | favorable | ˈfeɪvərəbəl | adj. | 有利的 | We secured favorable terms. | 我们获得了有利条款。 |
+| 101 | substantial | səbˈstænʃəl | adj. | 重大的 | We achieved substantial savings. | 我们实现了大幅节省。 |
+| 102 | reduction | rɪˈdʌkʃən | n. | 降低 | The reduction was significant. | 降幅很大。 |
+| 103 | approval | əˈpruːvəl | n. | 批准 | We need management approval. | 我们需要管理层批准。 |
+| 104 | alternative | ɔːlˈtɜːrnətɪv | n./adj. | 替代方案 | Consider an alternative solution. | 考虑替代方案。 |
+| 105 | adjust | əˈdʒʌst | v. | 调整 | Adjust the schedule. | 调整日程。 |
+| 106 | scope | skoʊp | n. | 范围 | Define the project scope. | 明确项目范围。 |
+| 107 | compromise | ˈkɑːmprəmaɪz | v./n. | 损害；妥协 | Do not compromise quality. | 不要牺牲质量。 |
+| 108 | assess | əˈses | v. | 评估 | Assess the risks first. | 先评估风险。 |
+| 109 | feasibility | ˌfiːzəˈbɪləti | n. | 可行性 | Study the feasibility of the plan. | 研究计划的可行性。 |
+| 110 | requirement | rɪˈkwaɪərmənt | n. | 要求 | Meet every requirement. | 满足每项要求。 |
+| 111 | identify | aɪˈdentɪfaɪ | v. | 识别 | Identify the problem. | 识别问题。 |
+| 112 | eliminate | ɪˈlɪməneɪt | v. | 消除 | Eliminate unnecessary costs. | 消除不必要的成本。 |
+| 113 | optional | ˈɑːpʃənəl | adj. | 可选的 | The service is optional. | 该服务是可选的。 |
+| 114 | calculate | ˈkælkjəleɪt | v. | 计算 | Calculate the total cost. | 计算总成本。 |
+| 115 | accordingly | əˈkɔːrdɪŋli | adv. | 相应地 | Update the plan accordingly. | 相应地更新计划。 |
+| 116 | considerable | kənˈsɪdərəbəl | adj. | 相当大的 | We made considerable progress. | 我们取得了相当大的进展。 |
+| 117 | complimentary | ˌkɑːmplɪˈmentəri | adj. | 免费赠送的；赞美的 | Breakfast is complimentary. | 早餐免费。 |
+| 118 | satisfaction | ˌsætɪsˈfækʃən | n. | 满意度 | Customer satisfaction matters. | 客户满意度很重要。 |
+| 119 | commitment | kəˈmɪtmənt | n. | 承诺；既定安排 | I have a prior commitment. | 我已有其他安排。 |
+| 120 | outcome | ˈaʊtkʌm | n. | 结果 | The outcome remains uncertain. | 结果仍不确定。 |
 
 ## 历史词汇复现
 
@@ -391,3 +391,36 @@ Supplier: I'll send you a revised quotation by tomorrow morning. 我会在明天
 [练习](../exercises/chapter-04-quiz.md) · [答案](../answers/answer-key.md) · [上一章](chapter-03.md)
 
 [下一章](chapter-05.md)
+
+## 易混词双语例句
+- The quotation is final, but the estimate may change. 报价是最终的，但估价可能变化（具体约束以合同为准）。
+- The service fee covers transportation costs. 服务费包含运输成本。
+- Assess the risks and evaluate the results. 评估风险并评价结果。
+- The hotel offers complimentary breakfast and complementary services such as transport and accommodation packages. 酒店提供免费早餐以及相互补充的交通和住宿服务组合。
+- She was considerate despite considerable pressure. 尽管压力很大，她仍然很体贴。
+
+## 语法详细分析
+
+### If 条件从句拓展
+If the client agrees, we will sign the contract. 如果客户同意，我们就签合同。If + 一般现在时，主句可用 will/may + 动词原形。
+If you need assistance, please contact us. 如需帮助请联系我们。
+
+### 介词后接动名词
+Instead of cancelling the meeting, we can reschedule it. 与其取消会议，不如重新安排。
+We can improve efficiency without increasing costs. 我们可以不增加成本而提高效率。
+
+### 过去完成时及数字表达
+By noon, they had managed to reduce the overall cost by eight percent. 到中午他们已降低总体成本8%。had + 过去分词。
+By Friday, we had completed the report. 到周五我们已完成报告。
+reduce by 15% 表示降低15%；reduce to $85 表示降至85美元。
+
+## 学习清单
+
+- [ ] 阅读英文及中文正文两遍
+- [ ] 掌握全部重点词及双语例句
+- [ ] 复习历史词汇（第一章复习本章词）
+- [ ] 掌握商务搭配、词汇家族和易混词
+- [ ] 复习语法并朗读商务对话
+- [ ] 完成练习并逐题订正
+
+[完整练习](../exercises/chapter-04-quiz.md) · [答案及解析](../answers/answer-key.md)
