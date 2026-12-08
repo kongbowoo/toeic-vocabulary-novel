@@ -116,6 +116,36 @@ Daniel 对 Emma 的职业素养印象深刻。她做事有条理、充满自信�
 
 对 Daniel 来说，这不仅仅是一次商务合作。一段意想不到的故事，正在悄然开始。
 
+## 25 个新增核心词汇及双语例句
+
+| No. | Word | IPA | POS | 中文 | Example | 例句翻译 |
+|---|---|---|---|---|---|---|
+| 26 | assignment | əˈsaɪnmənt | n. | 任务 | Finish the assignment by Friday. | 周五前完成任务。 |
+| 27 | impression | ɪmˈpreʃən | n. | 印象 | Make a good impression. | 留下好印象。 |
+| 28 | approach | əˈproʊtʃ | v. | 接近；着手处理 | We need a different approach. | 我们需要不同的方法。 |
+| 29 | launch | lɔːntʃ | v./n. | 推出 | We will launch a new product. | 我们将推出新产品。 |
+| 30 | coordinate | koʊˈɔːrdɪneɪt | v. | 协调 | Please coordinate the meeting. | 请协调会议。 |
+| 31 | campaign | kæmˈpeɪn | n. | 宣传活动 | The campaign begins tomorrow. | 宣传活动明天开始。 |
+| 32 | overseas | ˌoʊvərˈsiːz | adj./adv. | 海外的；在海外 | We have overseas offices. | 我们有海外办事处。 |
+| 33 | partner | ˈpɑːrtnər | n. | 伙伴 | Contact our business partner. | 联系商业伙伴。 |
+| 34 | extensive | ɪkˈstensɪv | adj. | 丰富的 | She has extensive experience. | 她拥有丰富经验。 |
+| 35 | initial | ɪˈnɪʃəl | adj. | 初步的 | The initial plan was approved. | 初步计划获批。 |
+| 36 | deadline | ˈdedlaɪn | n. | 截止日期 | We must meet the deadline. | 我们必须按时完成。 |
+| 37 | preliminary | prɪˈlɪmɪneri | adj. | 初步的 | This is a preliminary report. | 这是一份初步报告。 |
+| 38 | budget | ˈbʌdʒɪt | n. | 预算 | Stay within the budget. | 不要超出预算。 |
+| 39 | submit | səbˈmɪt | v. | 提交 | Submit your application today. | 今天提交申请。 |
+| 40 | arrange | əˈreɪndʒ | v. | 安排 | Please arrange a meeting. | 请安排会议。 |
+| 41 | audience | ˈɔːdiəns | n. | 受众 | Identify the target audience. | 确定目标受众。 |
+| 42 | demand | dɪˈmænd | n./v. | 需求；要求 | Demand is increasing. | 需求正在增长。 |
+| 43 | promotional | prəˈmoʊʃənəl | adj. | 促销的 | We need promotional materials. | 我们需要促销材料。 |
+| 44 | strategy | ˈstrætədʒi | n. | 策略 | Discuss the marketing strategy. | 讨论营销策略。 |
+| 45 | availability | əˌveɪləˈbɪləti | n. | 可用性；是否有空 | Confirm your availability. | 确认你是否有空。 |
+| 46 | responsibility | rɪˌspɑːnsəˈbɪləti | n. | 职责 | Safety is our responsibility. | 安全是我们的职责。 |
+| 47 | divide | dɪˈvaɪd | v. | 划分 | Divide the work equally. | 平均分配工作。 |
+| 48 | professionalism | prəˈfeʃənəlɪzəm | n. | 职业素养 | She demonstrated professionalism. | 她展现了职业素养。 |
+| 49 | suggestion | səˈdʒestʃən | n. | 建议 | Thank you for your suggestion. | 感谢你的建议。 |
+| 50 | relevant | ˈreləvənt | adj. | 相关的 | Include relevant information. | 包含相关信息。 |
+
 ## 学习重点
 
 [词汇索引](../vocabulary/vocabulary-index.md) · [练习与答案](../answers/answer-key.md)
@@ -141,3 +171,45 @@ Daniel: Thanks. Your suggestions are always helpful. 谢谢，你的建议总是
 Emma: You're welcome. That's what partners are for! 不客气，这就是合作伙伴的意义！
 
 [上一章](chapter-01.md) · [下一章](chapter-03.md)
+
+## 历史词汇复现
+正文：colleague (new colleagues), review (reviewed the document), department (sales department), organize (organize the relevant information), impressive 的词族 impressed（词族复习，不计作词头复现）。
+
+补充情景：The experienced specialist introduced Daniel to a colleague. They reviewed his position and employment contract, then organized an appointment with the department manager. The agency specializes in import and export services. Daniel felt excited, not nervous, about the attractive opportunity.
+
+经验丰富的专员将 Daniel 介绍给同事。他们审阅了他的职位和劳动合同，然后安排与部门经理会面。这家机构专门从事进出口服务。Daniel 对这个有吸引力的机会感到兴奋，而非紧张。
+
+## 词汇家族
+assign / assignment；impress / impression / impressive；coordinate / coordination / coordinator；promote / promotion / promotional；avail / availability / available；respond / responsibility / responsible（responsibility 与 responsible 直接相关，respond 为相关词源）；divide / division；suggest / suggestion；profession / professional / professionalism；relate / relevance / relevant。
+
+## 易混词拓展
+- assignment 任务；appointment 预约。Complete the assignment before your appointment. 预约前完成任务。
+- launch 推出；submit 提交。Submit the plan before launching the product. 产品上市前提交计划。
+- demand 需求；request 请求。Demand increased after the promotion. 促销后需求增加。
+- initial 最初的；preliminary 初步的、尚未最终确定的。The initial meeting produced a preliminary plan. 首次会议形成了初步计划。
+- audience 受众；client 客户。Identify your audience before contacting clients. 联系客户前确定受众。
+
+## 语法详细分析
+
+### 将来进行时
+You'll be working with Emma. 你将与 Emma 共事。will be + V-ing 表示未来安排或某时正在进行的动作。
+We'll be meeting the client tomorrow. 我们明天将与客户会面。
+
+### Would like to
+I'd like to arrange a meeting. 我想安排会议。would like to + 动词原形，礼貌表达意愿。
+Would you like to join us? 你愿意加入我们吗？
+
+### Before 时间从句
+Before we begin, I'd like to arrange a meeting. 开始之前我想安排会议。谈论未来时，时间从句通常用一般现在时。
+I'll review the report before I submit it. 提交前我会审阅报告。
+
+## 学习清单
+
+- [ ] 阅读英文及中文正文两遍
+- [ ] 掌握全部重点词及双语例句
+- [ ] 复习历史词汇（第一章复习本章词）
+- [ ] 掌握商务搭配、词汇家族和易混词
+- [ ] 复习语法并朗读商务对话
+- [ ] 完成练习并逐题订正
+
+[完整练习](../exercises/chapter-02-quiz.md) · [答案及解析](../answers/answer-key.md)
