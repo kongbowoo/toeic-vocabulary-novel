@@ -2,7 +2,7 @@
 
 [English](README.md)
 
-面向 TOEIC 750、中级英语学习者的原创双语职场爱情小说。计划36章、2500+词汇及表达目标，非官方固定词表。
+面向 TOEIC 750、中级英语学习者的原创双语职场爱情小说。计划60章、2500个独立词头，搭配另计，非官方固定词表。
 
 ## 章节
 
@@ -15,3 +15,5 @@
 - [词汇索引](vocabulary/vocabulary-index.md)
 - [练习与答案](answers/answer-key.md)
 - [学习进度](study/progress.md)
+
+[60-chapter roadmap / 创作路线](ROADMAP.md)
