@@ -92,6 +92,36 @@ Emma 转过身，微笑着说道：
 
 Daniel 完全没有想到，这次简单的介绍竟然会改变他的人生。
 
+## 25 个新增核心词汇及双语例句
+
+| No. | Word | IPA | POS | 中文 | Example | 例句翻译 |
+|---|---|---|---|---|---|---|
+| 1 | impressive | ɪmˈpresɪv | adj. | 令人印象深刻的 | The lobby is impressive. | 大厅令人印象深刻。 |
+| 2 | building | ˈbɪldɪŋ | n. | 建筑物 | The building opens at eight. | 大楼八点开放。 |
+| 3 | excited | ɪkˈsaɪtɪd | adj. | 兴奋的 | She is excited about her new job. | 她对新工作很兴奋。 |
+| 4 | nervous | ˈnɜːrvəs | adj. | 紧张的 | He felt nervous before the interview. | 面试前他很紧张。 |
+| 5 | graduate | ˈɡrædʒueɪt | v. | 毕业 | She graduated from university last year. | 她去年大学毕业。 |
+| 6 | agency | ˈeɪdʒənsi | n. | 代理机构 | We hired a marketing agency. | 我们聘请了一家营销机构。 |
+| 7 | specialize | ˈspeʃəlaɪz | v. | 专门从事 | We specialize in logistics. | 我们专门从事物流。 |
+| 8 | import | ˈɪmpɔːrt | n. | 进口 | The company handles food imports. | 公司经营食品进口。 |
+| 9 | export | ˈekspɔːrt | n. | 出口 | Exports increased last year. | 出口去年增长了。 |
+| 10 | attractive | əˈtræktɪv | adj. | 有吸引力的 | They made an attractive offer. | 他们提出了有吸引力的条件。 |
+| 11 | employment | ɪmˈplɔɪmənt | n. | 雇佣；就业 | Please provide proof of employment. | 请提供就业证明。 |
+| 12 | contract | ˈkɑːntrækt | n. | 合同 | Read the contract carefully. | 仔细阅读合同。 |
+| 13 | review | rɪˈvjuː | v./n. | 审阅 | Please review the report. | 请审阅报告。 |
+| 14 | position | pəˈzɪʃən | n. | 职位；位置 | She applied for a position. | 她申请了一个职位。 |
+| 15 | receptionist | rɪˈsepʃənɪst | n. | 接待员 | Ask the receptionist for assistance. | 向前台接待员寻求帮助。 |
+| 16 | appointment | əˈpɔɪntmənt | n. | 预约 | I have an appointment at ten. | 我十点有预约。 |
+| 17 | department | dɪˈpɑːrtmənt | n. | 部门 | Contact the sales department. | 联系销售部。 |
+| 18 | registration | ˌredʒɪˈstreɪʃən | n. | 登记 | Registration closes on Friday. | 登记周五截止。 |
+| 19 | complete | kəmˈpliːt | v./adj. | 完成；完整的 | Please complete the form. | 请填写表格。 |
+| 20 | introduce | ˌɪntrəˈduːs | v. | 介绍 | Let me introduce my colleague. | 让我介绍我的同事。 |
+| 21 | experienced | ɪkˈspɪriənst | adj. | 有经验的 | We need an experienced manager. | 我们需要经验丰富的经理。 |
+| 22 | specialist | ˈspeʃəlɪst | n. | 专员 | Consult a marketing specialist. | 咨询营销专家。 |
+| 23 | organize | ˈɔːrɡənaɪz | v. | 整理；组织 | Please organize the documents. | 请整理文件。 |
+| 24 | colleague | ˈkɑːliːɡ | n. | 同事 | My colleague helped me. | 我的同事帮助了我。 |
+| 25 | genuine | ˈdʒenjuɪn | adj. | 真诚的 | She showed genuine interest. | 她表现出真诚的兴趣。 |
+
 ## 学习重点
 
 [词汇索引](../vocabulary/vocabulary-index.md) · [练习与答案](../answers/answer-key.md)
@@ -103,3 +133,54 @@ Daniel 完全没有想到，这次简单的介绍竟然会改变他的人生。
 Welcome aboard! 欢迎加入团队。I look forward to working with you. 期待与你共事。
 
 [下一章](chapter-02.md)
+
+## 历史词汇复现
+第一章是起始章，无历史词汇；本章25词通过正文、例句、对话及练习复习。
+
+## 词汇家族
+impress / impression / impressive；excite / excitement / excited；graduate / graduation；employ / employment / employer；specialize / specialist / specialization；register / registration；introduce / introduction；organize / organization；experience / experienced；attract / attraction / attractive。
+
+## 易混词
+- job 工作；position 职位；career 职业生涯。She accepted a position. 她接受了一个职位。
+- employer 雇主；employee 员工。The employer hired ten employees. 雇主聘用了十名员工。
+- excited 感到兴奋；exciting 令人兴奋。I'm excited about the exciting project. 我对这个令人兴奋的项目感到兴奋。
+- import 进口；export 出口。We import coffee and export machinery. 我们进口咖啡并出口机械。
+- appointment 预约；assignment 任务。I have an appointment before starting my assignment. 开始任务前我有一个预约。
+
+## 商务对话
+Receptionist: Do you have an appointment? 您有预约吗？
+
+Daniel: Yes, with the HR manager. 是的，与人力资源经理有预约。
+
+Receptionist: Please complete this registration form. 请填写登记表。
+
+Daniel: Where should I sign? 我应该在哪里签字？
+
+Receptionist: At the bottom of the form. 在表格底部。
+
+Daniel: Thank you for your assistance. 感谢您的帮助。
+
+## 语法详细分析
+
+### 一般过去时与过去完成时
+Last month, he received an attractive job offer. 上个月他收到工作邀请。明确过去时间用一般过去时。
+Daniel had worked for a small agency for three years. Daniel 此前在小机构工作了三年。had + 过去分词表示过去时间点之前的动作。
+By the time I arrived, the meeting had started. 我到达时会议已经开始。
+
+### 现在完成时
+I have worked here for two years. 我在这里工作两年了。have/has + 过去分词，表示与现在相关的经历或持续状态。
+
+### 被动语态
+The documents have been submitted. 文件已经提交。be + 过去分词；完成时被动为 have/has been + 过去分词。
+The contract will be signed tomorrow. 合同明天将签署。
+
+## 学习清单
+
+- [ ] 阅读英文及中文正文两遍
+- [ ] 掌握全部重点词及双语例句
+- [ ] 复习历史词汇（第一章复习本章词）
+- [ ] 掌握商务搭配、词汇家族和易混词
+- [ ] 复习语法并朗读商务对话
+- [ ] 完成练习并逐题订正
+
+[完整练习](../exercises/chapter-01-quiz.md) · [答案及解析](../answers/answer-key.md)
