@@ -25,3 +25,21 @@
 5. **C** — to 是介词，后接动名词。
 6. **A** — potential clients 潜在客户。
 
+
+## [Chapter 04](../exercises/chapter-04-quiz.md)
+
+1. **A** — exceed the budget 超出预算。
+2. **C** — 需要名词 approval。
+3. **B** — complimentary 免费赠送的。
+4. **C** — without 后接动名词。
+5. **C** — breakdown 费用明细。
+6. **B** — 条件从句用现在时，主句用将来时。
+7. **C** — 需要名词 feasibility。
+8. **D** — 过去完成时。
+9. **A** — have + 过去分词。
+10. **C** — 形容词修饰 terms。
+11. **A** — accordingly 相应地。
+12. **D** — at no extra charge 不额外收费。
+13. **B** — 原报价超过预算。
+14. **C** — 免费市场分析报告。
+15. **A** — 周二上午视频会议。
