@@ -28,6 +28,10 @@
 
 From chapter 4: 600–900 English words, complete Chinese translation, 40–45 new headwords (except chapter 60), 20–30 review words, 15–25 collocations, word families, grammar, business dialogue, 10–15 practice questions and explanations. Review every six chapters. Track first focus chapter and actual recurrence separately. Target 5–8 appearances for high-priority words and 3–5 for others; use final review for late words. These are targets, not verified coverage.
 
-Next: Chapter 04 — The First Challenge.
+Next: Chapter 05 — Working Late Together.
 
 Pending: curated target list, full recurrence index, automated validation scripts.
+
+## Publication requirement
+
+Follow the [complete chapter publication standard](study/chapter-template.md). Preserve all exercises, reading passages, explanations and study analyses in static Markdown.
