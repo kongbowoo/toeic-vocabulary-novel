@@ -9,6 +9,7 @@
 - [第一章：初入职场](chapters/chapter-01.md)
 - [第二章：意外的合作伙伴](chapters/chapter-02.md)
 - [第三章：下班后的咖啡时光](chapters/chapter-03.md)
+- [第四章：第一次挑战](chapters/chapter-04.md)
 
 ## 学习资源
 
