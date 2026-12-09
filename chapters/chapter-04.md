@@ -1,5 +1,7 @@
 # Chapter 04 — The First Challenge
 
+![Daniel and Emma review the client quotation and budget at the office](../assets/images/chapter-04.jpg)
+
 ## 01. Story
 
 Monday, 8:45 a.m.

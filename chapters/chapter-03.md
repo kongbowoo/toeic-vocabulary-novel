@@ -1,5 +1,7 @@
 # Chapter 03 — Coffee After Work
 
+![Daniel and Emma share coffee by a café window after work](../assets/images/chapter-03.jpg)
+
 ## 01. Story
 
 Friday, 6:15 p.m.

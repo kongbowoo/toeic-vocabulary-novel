@@ -1,5 +1,7 @@
 # Chapter 02 — An Unexpected Partnership
 
+![Daniel and Emma plan a European marketing campaign in a meeting room](../assets/images/chapter-02.jpg)
+
 ## 01. Story
 
 Tuesday, 9:15 a.m.

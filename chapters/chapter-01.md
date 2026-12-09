@@ -1,5 +1,7 @@
 # Chapter 01 — The First Day
 
+![Daniel meets Emma by the office printer on his first day](../assets/images/chapter-01.jpg)
+
 ## 01. Story
 
 Monday, 8:30 a.m.

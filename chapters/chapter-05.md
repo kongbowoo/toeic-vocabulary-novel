@@ -1,5 +1,7 @@
 # Chapter 05 — Working Late Together
 
+![Daniel and Emma work side by side in the office after dark](../assets/images/chapter-05.jpg)
+
 ## 01. Story
 
 ### An Unexpected Requirement
