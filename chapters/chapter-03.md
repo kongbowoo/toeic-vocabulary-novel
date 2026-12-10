@@ -313,7 +313,7 @@ Daniel: Could we have the bill and a receipt, please? 请给我们账单和收�
 
 建议用时：15分钟。第1–8题为词汇、语法及原文理解练习。
 
-### 基础练习
+### Part 5 — Incomplete Sentences (Questions 1–6)
 
 1. Customers are advised to make a table ____ in advance.
 
@@ -360,7 +360,7 @@ Daniel: Could we have the bill and a receipt, please? 请给我们账单和收�
 
 
 
-### 补充 Part 5 — Incomplete Sentences
+### Part 5 — Additional Incomplete Sentences (Questions 7–8)
 
 7. Would you like ____ a reservation?
 
@@ -481,7 +481,7 @@ Saturday opening hours: 9 a.m.–6 p.m. Customers who order a homemade dessert r
 
 - [ ] 阅读双语正文两遍
 - [ ] 学习25个新词及双语例句
-- [ ] 复习历史词汇及商务搭配
+- [ ] 复习第1–2章词汇并完成交叉复现
 - [ ] 掌握词汇家族、易混词及语法
 - [ ] 朗读对话，完成练习并订正
 
