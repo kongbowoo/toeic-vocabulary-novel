@@ -50,7 +50,7 @@ Daniel looked at the photograph, then at Emma. "You notice details that most peo
 
 "That's because I enjoy taking my time."
 
-They continued through the exhibition and joined a photography workshop. The instructor demonstrated how to configure the camera settings and compose a balanced picture. Daniel discovered that taking a good photograph required more patience than he had expected.
+They continued through the exhibition and joined a photography workshop. The instructor demonstrated how to configure the camera settings and compose a balanced picture. Daniel discovered that taking a good photograph required more patience than he had expected. The instructor encouraged each participant to experiment with different angles and lighting conditions. Daniel took several practice shots, while Emma helped him notice small details in the background. They compared their pictures and laughed at a few amusing mistakes.
 
 Later, they listened to a local musician perform near the river. The spectators applauded enthusiastically, and Emma took several pictures.
 
@@ -128,7 +128,7 @@ Daniel 看了看照片，又看了看 Emma。“你总能注意到别人容易�
 
 “因为我喜欢慢慢欣赏。”
 
-他们继续参观展览，并参加了一场摄影工作坊。讲师演示了如何调整相机设置，以及如何构图，使画面更加平衡。Daniel 这才发现，拍出一张好照片需要的耐心比他原先想象的更多。
+他们继续参观展览，并参加了一场摄影工作坊。讲师演示了如何调整相机设置，以及如何构图，使画面更加平衡。Daniel 这才发现，拍出一张好照片需要的耐心比他原先想象的更多。讲师鼓励每位参与者尝试不同的拍摄角度和光线条件。Daniel 拍了几张练习照片，Emma 则帮他留意背景中的细节。他们比较了各自的照片，并为几处有趣的小失误笑了起来。
 
 之后，他们在河边聆听一位当地音乐家的演奏。观众热烈鼓掌，Emma 拍了几张照片。
 
