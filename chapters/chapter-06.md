@@ -1,7 +1,5 @@
 # Chapter 06 — A Weekend Invitation
 
-![Daniel and Emma share a weekend invitation at a riverside café](../assets/images/chapter-06.jpg)
-
 ## 01. Story
 
 Saturday, 10:00 a.m.
@@ -78,7 +76,7 @@ Before they said goodbye, Emma showed him one of the photographs she had taken. 
 
 "I'll send it to you tonight."
 
-Daniel walked home feeling lighter than he had in weeks. The project was still demanding, and Monday would bring another round of meetings. But he had discovered something important: the best moments were sometimes the simplest ones.
+Daniel walked home feeling lighter than he had in weeks. The project was still demanding, and Monday would bring another round of meetings. But he had discovered something important: the best moments were sometimes the simplest ones. It had been a memorable afternoon.
 
 ## 02. Chinese Translation
 
@@ -255,6 +253,7 @@ Daniel 感到心情轻松地走在回家的路上。这项项目依然繁忙，�
 | reflect | The sunlight reflected on the water. | 阳光反射在水面上。 |
 | demanding | The position is challenging and demanding. | 这个职位具有挑战性且要求很高。 |
 | discover | We discovered a useful solution. | 我们发现了一个有用的解决方案。 |
+| memorable | It was a memorable afternoon. | 那是一个令人难忘的下午。 |
 
 ## 05. Vocabulary Review
 
