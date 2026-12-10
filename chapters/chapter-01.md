@@ -176,8 +176,6 @@ impress / impression / impressive；excite / excitement / excited；graduate / g
 
 ## 09. Grammar Focus
 
-语法：Last month, he received an attractive job offer. 明确过去时间用一般过去时。Daniel had worked ... 表示入职前的经历，用过去完成时。I have worked here for two years. 表示持续至今。被动语态：be + 过去分词，例如 The meeting was postponed. / The documents have been submitted. / The shipment will be delivered tomorrow.
-
 Welcome aboard! 欢迎加入团队。I look forward to working with you. 期待与你共事。
 
 ### 一般过去时与过去完成时
