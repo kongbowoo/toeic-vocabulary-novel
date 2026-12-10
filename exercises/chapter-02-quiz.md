@@ -1,7 +1,6 @@
 # Chapter 02 Quiz
 
-## Part 5 — Incomplete Sentences (Questions 1–5)
-
+## Part 5 — Incomplete Sentences (Questions 1–8)
 
 **1. Daniel was given an important ____ by the HR manager.**
 
@@ -38,23 +37,18 @@
 - C. extensive
 - D. preliminary
 
-[答案与解析](../answers/answer-key.md)
+**6. The company will ____ the advertising campaign across three regions.**
 
+- A. coordinate
+- B. graduate
+- C. specialize
+- D. register
 
-### Additional Part 5 Questions (Questions 6–8)
+**7. The team must identify its target ____ before designing the advertisements.**
 
-**6. The company will ____ a new product.**
-
-- A. launch
-- B. divide
-- C. submit
-- D. arrange
-
-**7. Please confirm your ____ for Friday.**
-
-- A. audience
-- B. availability
-- C. demand
+- A. deadline
+- B. audience
+- C. budget
 - D. campaign
 
 **8. We'll be ____ with overseas partners tomorrow.**
@@ -68,7 +62,7 @@
 
 Dear Emma,
 
-Our initial (9) ____ is Friday. Please (10) ____ a meeting with the sales team. We need to discuss expected (11) ____ and prepare a preliminary (12) ____.
+Our deadline for submitting the preliminary budget is Friday. We must meet this (9) ____. Please (10) ____ a meeting with the sales team. We need to discuss expected (11) ____ and prepare a preliminary (12) ____.
 
 Daniel
 
@@ -127,3 +121,4 @@ The European product launch is scheduled for next month. Emma will prepare the p
 - C. Sales meeting
 - D. Business trip
 
+[答案与解析](../answers/answer-key.md#chapter-02)
