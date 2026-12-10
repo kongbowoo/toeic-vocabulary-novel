@@ -181,14 +181,17 @@ impress / impression / impressive；excite / excitement / excited；graduate / g
 Welcome aboard! 欢迎加入团队。I look forward to working with you. 期待与你共事。
 
 ### 一般过去时与过去完成时
+
 Last month, he received an attractive job offer. 上个月他收到工作邀请。明确过去时间用一般过去时。
 Daniel had worked for a small agency for three years. Daniel 此前在小机构工作了三年。had + 过去分词表示过去时间点之前的动作。
 By the time I arrived, the meeting had started. 我到达时会议已经开始。
 
 ### 现在完成时
+
 I have worked here for two years. 我在这里工作两年了。have/has + 过去分词，表示与现在相关的经历或持续状态。
 
 ### 被动语态
+
 The documents have been submitted. 文件已经提交。be + 过去分词；完成时被动为 have/has been + 过去分词。
 The contract will be signed tomorrow. 合同明天将签署。
 
@@ -210,7 +213,7 @@ Daniel: Thank you for your assistance. 感谢您的帮助。
 
 建议用时：15分钟。第1–8题为词汇、语法及原文理解练习。
 
-### 基础练习
+### Part 5 — Incomplete Sentences (Questions 1–5)
 
 1. Daniel received a job offer from Global Trade Solutions last ____.
 
@@ -250,7 +253,7 @@ Daniel: Thank you for your assistance. 感谢您的帮助。
 
 
 
-### 补充 Part 5 — Incomplete Sentences
+### Part 5 — Additional Incomplete Sentences (Questions 6–8)
 
 6. Please ____ the registration form.
 
@@ -377,7 +380,7 @@ Monday: 8:30 — HR registration; 10:00 — office tour with Sophie; 11:00 — i
 
 - [ ] 阅读英文及中文正文两遍
 - [ ] 掌握全部重点词及双语例句
-- [ ] 复习历史词汇（第一章复习本章词）
+- [ ] 复习本章核心词汇并建立个人词汇卡片
 - [ ] 掌握商务搭配、词汇家族和易混词
 - [ ] 复习语法并朗读商务对话
 - [ ] 完成练习并逐题订正
