@@ -3,40 +3,40 @@
 ## Part 5 — Incomplete Sentences (Questions 1–5)
 
 
-1. Daniel received a job offer from Global Trade Solutions last ____.
+1. The new employee will ____ the employment contract before signing it.
 
-   - A. week
-   - B. month
-   - C. year
-   - D. Monday
+   - A. reviewal
+   - B. review
+   - C. reviewing
+   - D. reviewed
 
-2. What does the company specialize in?
+2. Global Trade Solutions specializes ____ import and export services.
 
-   - A. Financial consulting
-   - B. Import and export services
-   - C. Restaurant management
-   - D. Software development
+   - A. at
+   - B. in
+   - C. on
+   - D. by
 
-3. What should Daniel do before meeting the HR manager?
+3. Visitors must ____ a registration form before meeting the HR manager.
 
-   - A. Attend a seminar
-   - B. Sign a contract
-   - C. Complete a registration form
-   - D. Call his colleague
+   - A. completion
+   - B. completed
+   - C. complete
+   - D. completely
 
-4. Which team will Daniel work closely with?
+4. The marketing department works ____ with the international sales team.
 
-   - A. Human Resources
-   - B. Accounting
-   - C. International Sales
-   - D. Customer Service
+   - A. close
+   - B. closer
+   - C. closely
+   - D. closeness
 
-5. The word 'genuine' in the passage is closest in meaning to ____.
+5. The manager expressed ____ appreciation for the team's hard work.
 
-   - A. Artificial
-   - B. Sincere
-   - C. Expensive
-   - D. Temporary
+   - A. sincerely
+   - B. sincere
+   - C. sincerity
+   - D. sincereness
 
 [答案与解析](../answers/answer-key.md)
 
