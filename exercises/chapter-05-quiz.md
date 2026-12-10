@@ -4,53 +4,61 @@
 
 ## Part 5 — Incomplete Sentences
 
-1. The factory is currently operating at full ____.
-   - A. capacity
-   - B. response
-   - C. shipment
-   - D. priority
+**1. The factory is currently operating at full ____.**
 
-2. The manager recommended that every employee ____ the training session.
-   - A. attends
-   - B. attended
-   - C. attend
-   - D. attending
+- A. capacity
+- B. response
+- C. shipment
+- D. priority
 
-3. We need to ____ routine tasks using software to improve productivity.
-   - A. postpone
-   - B. automate
-   - C. consult
-   - D. arrive
+**2. The manager recommended that every employee ____ the training session.**
 
-4. Please determine ____ additional personnel are required.
-   - A. during
-   - B. despite
-   - C. unless
-   - D. whether
+- A. attends
+- B. attended
+- C. attend
+- D. attending
 
-5. All outstanding invoices must be paid ____.
-   - A. promptly
-   - B. prompt
-   - C. promptness
-   - D. prompting
+**3. We need to ____ routine tasks using software to improve productivity.**
 
-6. The company hired additional workers ____ it could meet the deadline.
-   - A. instead of
-   - B. because of
-   - C. so that
-   - D. in order to
+- A. postpone
+- B. automate
+- C. consult
+- D. arrive
 
-7. The proposed solution is financially ____.
-   - A. feasibility
-   - B. feasible
-   - C. feasibly
-   - D. feasibilities
+**4. Please determine ____ additional personnel are required.**
 
-8. Several technical issues remain ____.
-   - A. resolve
-   - B. resolution
-   - C. resolving
-   - D. unresolved
+- A. during
+- B. despite
+- C. unless
+- D. whether
+
+**5. All outstanding invoices must be paid ____.**
+
+- A. promptly
+- B. prompt
+- C. promptness
+- D. prompting
+
+**6. The company hired additional workers ____ it could meet the deadline.**
+
+- A. instead of
+- B. because of
+- C. so that
+- D. in order to
+
+**7. The proposed solution is financially ____.**
+
+- A. feasibility
+- B. feasible
+- C. feasibly
+- D. feasibilities
+
+**8. Several technical issues remain ____.**
+
+- A. resolve
+- B. resolution
+- C. resolving
+- D. unresolved
 
 ## Part 6 — Text Completion
 
@@ -72,29 +80,33 @@ Thank you for your cooperation.
 
 Daniel Carter
 
-9. Blank 9
-   - A. postpone
-   - B. accelerate
-   - C. cancel
-   - D. inspect
+**9. Blank 9**
 
-10. Blank 10
-   - A. personnel
-   - B. receipts
-   - C. beverages
-   - D. quotations
+- A. postpone
+- B. accelerate
+- C. cancel
+- D. inspect
 
-11. Blank 11
-   - A. reservation
-   - B. entrance
-   - C. workflow
-   - D. discount
+**10. Blank 10**
 
-12. Blank 12
-   - A. separately
-   - B. efficient
-   - C. efficiency
-   - D. efficiently
+- A. personnel
+- B. receipts
+- C. beverages
+- D. quotations
+
+**11. Blank 11**
+
+- A. reservation
+- B. entrance
+- C. workflow
+- D. discount
+
+**12. Blank 12**
+
+- A. separately
+- B. efficient
+- C. efficiency
+- D. efficiently
 
 ## Part 7 — Reading Comprehension
 
@@ -122,22 +134,25 @@ Best regards,
 
 Sophie Taylor
 
-13. Why has the project schedule been revised?
-   - A. The client requested earlier delivery.
-   - B. The supplier increased its prices.
-   - C. The company hired a new director.
-   - D. The warehouse was closed.
+**13. Why has the project schedule been revised?**
 
-14. What is David responsible for?
-   - A. Negotiating the quotation
-   - B. Reviewing the approval process
-   - C. Confirming storage space
-   - D. Contacting the client
+- A. The client requested earlier delivery.
+- B. The supplier increased its prices.
+- C. The company hired a new director.
+- D. The warehouse was closed.
 
-15. When must the team respond to the client?
-   - A. Tuesday morning
-   - B. Wednesday afternoon
-   - C. Thursday
-   - D. Friday evening
+**14. What is David responsible for?**
+
+- A. Negotiating the quotation
+- B. Reviewing the approval process
+- C. Confirming storage space
+- D. Contacting the client
+
+**15. When must the team respond to the client?**
+
+- A. Tuesday morning
+- B. Wednesday afternoon
+- C. Thursday
+- D. Friday evening
 
 [答案及详细解析](../answers/answer-key.md)
