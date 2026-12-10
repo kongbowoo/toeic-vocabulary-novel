@@ -1,5 +1,8 @@
 # Chapter 01 Quiz
 
+**Part 5 — Incomplete Sentences (Questions 1–5)**
+
+
 1. Daniel received a job offer from Global Trade Solutions last ____.
 
    - A. week
@@ -38,7 +41,7 @@
 [答案与解析](../answers/answer-key.md)
 
 
-## 补充 Part 5 — Incomplete Sentences
+## Part 5 — Additional Incomplete Sentences (Questions 6–8)
 
 6. Please ____ the registration form.
 
@@ -61,7 +64,7 @@
    - C. signed
    - D. signs
 
-## Part 6 — Text Completion
+## Part 6 — Text Completion (Questions 9–12)
 
 Dear Daniel,
 
@@ -97,7 +100,7 @@ Sophie
    - C. meets
    - D. meeting
 
-## Part 7 — Reading Comprehension
+## Part 7 — Reading Comprehension (Questions 13–15)
 
 New Employee Orientation
 
