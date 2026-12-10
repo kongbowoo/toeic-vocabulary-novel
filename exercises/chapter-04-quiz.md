@@ -4,53 +4,61 @@
 
 ## Part 5
 
-1. The proposed price ____ the client's allocated budget by 15 percent.
-   - A. exceeded
-   - B. allocated
-   - C. obtained
-   - D. identified
+**1. The proposed price ____ the client's allocated budget by 15 percent.**
 
-2. All substantial changes require management ____.
-   - A. approve
-   - B. approved
-   - C. approval
-   - D. approving
+- A. exceeded
+- B. allocated
+- C. obtained
+- D. identified
 
-3. The hotel provides ____ breakfast to all guests.
-   - A. complementary
-   - B. complimentary
-   - C. considerable
-   - D. profitable
+**2. All substantial changes require management ____.**
 
-4. The company reduced its operating costs without ____ product quality.
-   - A. compromise
-   - B. compromised
-   - C. compromising
-   - D. compromises
+- A. approve
+- B. approved
+- C. approval
+- D. approving
 
-5. Please provide a detailed ____ of all transportation expenses.
-   - A. outcome
-   - B. commitment
-   - C. breakdown
-   - D. margin
+**3. The hotel provides ____ breakfast to all guests.**
 
-6. If the supplier agrees to our terms, we ____ the contract tomorrow.
-   - A. signed
-   - B. will sign
-   - C. had signed
-   - D. signing
+- A. complementary
+- B. complimentary
+- C. considerable
+- D. profitable
 
-7. The finance department will assess the ____ of the proposed project.
-   - A. feasible
-   - B. feasibly
-   - C. feasibility
-   - D. feasiblely
+**4. The company reduced its operating costs without ____ product quality.**
 
-8. By the time the manager arrived, Emma ____ the revised quotation.
-   - A. prepares
-   - B. has prepared
-   - C. will prepare
-   - D. had prepared
+- A. compromise
+- B. compromised
+- C. compromising
+- D. compromises
+
+**5. Please provide a detailed ____ of all transportation expenses.**
+
+- A. outcome
+- B. commitment
+- C. breakdown
+- D. margin
+
+**6. If the supplier agrees to our terms, we ____ the contract tomorrow.**
+
+- A. signed
+- B. will sign
+- C. had signed
+- D. signing
+
+**7. The finance department will assess the ____ of the proposed project.**
+
+- A. feasible
+- B. feasibly
+- C. feasibility
+- D. feasiblely
+
+**8. By the time the manager arrived, Emma ____ the revised quotation.**
+
+- A. prepares
+- B. has prepared
+- C. will prepare
+- D. had prepared
 
 ## Part 6
 
@@ -70,29 +78,33 @@ We look forward to your feedback.
 
 Best regards, Daniel Carter
 
-9. Blank 9
-   - A. reviewed
-   - B. reviewing
-   - C. review
-   - D. reviews
+**9. Blank 9**
 
-10. Blank 10
-   - A. favor
-   - B. favorably
-   - C. favorable
-   - D. favoring
+- A. reviewed
+- B. reviewing
+- C. review
+- D. reviews
 
-11. Blank 11
-   - A. accordingly
-   - B. accordance
-   - C. according
-   - D. accord
+**10. Blank 10**
 
-12. Blank 12
-   - A. profit
-   - B. margin
-   - C. revenue
-   - D. charge
+- A. favor
+- B. favorably
+- C. favorable
+- D. favoring
+
+**11. Blank 11**
+
+- A. accordingly
+- B. accordance
+- C. according
+- D. accord
+
+**12. Blank 12**
+
+- A. profit
+- B. margin
+- C. revenue
+- D. charge
 
 ## Part 7
 
@@ -112,22 +124,25 @@ We have scheduled a video conference with the client for Tuesday morning to disc
 
 Best regards, Emma
 
-13. Why did the client request a revised quotation?
-   - A. The delivery was late.
-   - B. The original price exceeded its budget.
-   - C. The product quality was poor.
-   - D. The supplier cancelled the contract.
+**13. Why did the client request a revised quotation?**
 
-14. What additional service is included in the revised package?
-   - A. Free transportation
-   - B. Employee training
-   - C. A market analysis report
-   - D. An extended warranty
+- A. The delivery was late.
+- B. The original price exceeded its budget.
+- C. The product quality was poor.
+- D. The supplier cancelled the contract.
 
-15. What is scheduled for Tuesday morning?
-   - A. A video conference
-   - B. A product launch
-   - C. A financial audit
-   - D. A supplier visit
+**14. What additional service is included in the revised package?**
+
+- A. Free transportation
+- B. Employee training
+- C. A market analysis report
+- D. An extended warranty
+
+**15. What is scheduled for Tuesday morning?**
+
+- A. A video conference
+- B. A product launch
+- C. A financial audit
+- D. A supplier visit
 
 [答案](../answers/answer-key.md)
