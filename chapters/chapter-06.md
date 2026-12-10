@@ -48,11 +48,11 @@ Daniel looked at the photograph, then at Emma. "You notice details that most peo
 
 "That's because I enjoy taking my time."
 
-They continued through the exhibition and joined a photography workshop. The instructor demonstrated how to adjust the camera settings and compose a balanced picture. Daniel discovered that taking a good photograph required more patience than he had expected.
+They continued through the exhibition and joined a photography workshop. The instructor demonstrated how to configure the camera settings and compose a balanced picture. Daniel discovered that taking a good photograph required more patience than he had expected.
 
-Later, they listened to a local musician perform near the river. The audience applauded enthusiastically, and Emma took several pictures.
+Later, they listened to a local musician perform near the river. The spectators applauded enthusiastically, and Emma took several pictures.
 
-When the performance ended, Daniel suggested walking along the riverbank.
+When the performance ended, Daniel proposed walking along the riverbank.
 
 "Thank you for inviting me," he said. "I needed a day away from spreadsheets and project schedules."
 
@@ -173,7 +173,7 @@ Daniel 感到心情轻松地走在回家的路上。这项项目依然繁忙，�
 | 176 | performance | pərˈfɔːrməns | n. | 表演；表现 |
 | 177 | exhibition | ˌeksɪˈbɪʃən | n. | 展览 |
 | 178 | attend | əˈtend | v. | 出席；参加 |
-| 179 | recently | ˈriːsəntli | adv. | 最近 |
+| 179 | annual | ˈænjuəl | adj. | 每年的；年度的 |
 | 180 | improve | ɪmˈpruːv | v. | 改善；提高 |
 | 181 | skill | skɪl | n. | 技能 |
 | 182 | workshop | ˈwɜːrkʃɑːp | n. | 工作坊；研讨会 |
@@ -188,15 +188,15 @@ Daniel 感到心情轻松地走在回家的路上。这项项目依然繁忙，�
 | 191 | detail | ˈdiːteɪl | n. | 细节 |
 | 192 | instructor | ɪnˈstrʌktər | n. | 指导教师；讲师 |
 | 193 | demonstrate | ˈdemənstreɪt | v. | 演示；证明 |
-| 194 | adjust | əˈdʒʌst | v. | 调整 |
+| 194 | configure | kənˈfɪɡjər | v. | 配置；设定 |
 | 195 | setting | ˈsetɪŋ | n. | 设置；环境 |
 | 196 | compose | kəmˈpoʊz | v. | 构图；组成 |
 | 197 | balanced | ˈbælənst | adj. | 平衡的 |
 | 198 | patience | ˈpeɪʃəns | n. | 耐心 |
-| 199 | audience | ˈɔːdiəns | n. | 观众；受众 |
+| 199 | spectator | ˈspekteɪtər | n. | 观众；旁观者 |
 | 200 | applaud | əˈplɔːd | v. | 鼓掌；称赞 |
 | 201 | enthusiastically | ɪnˌθuːziˈæstɪkli | adv. | 热情地 |
-| 202 | suggest | səˈdʒest | v. | 建议；提议 |
+| 202 | propose | prəˈpoʊz | v. | 提议；提出 |
 | 203 | riverside | ˈrɪvərsaɪd | n./adj. | 河边；河畔的 |
 | 204 | hesitate | ˈhezɪteɪt | v. | 犹豫 |
 | 205 | silence | ˈsaɪləns | n. | 沉默 |
@@ -222,7 +222,7 @@ Daniel 感到心情轻松地走在回家的路上。这项项目依然繁忙，�
 | performance | The performance begins at seven. | 演出七点开始。 |
 | exhibition | The art exhibition is free. | 艺术展览免费开放。 |
 | attend | More than 200 people attended the seminar. | 200多人参加了研讨会。 |
-| recently | The company recently opened a branch. | 公司最近开设了一家分部。 |
+| annual | The city holds an annual cultural festival. | 这座城市每年举办一次文化节。 |
 | improve | Practice will improve your skills. | 练习会提高你的技能。 |
 | skill | Communication is an essential skill. | 沟通是一项重要技能。 |
 | workshop | She registered for a photography workshop. | 她报名参加了摄影工作坊。 |
@@ -237,15 +237,15 @@ Daniel 感到心情轻松地走在回家的路上。这项项目依然繁忙，�
 | detail | Please check every detail. | 请检查每一个细节。 |
 | instructor | The instructor demonstrated the technique. | 讲师演示了这项技巧。 |
 | demonstrate | The engineer demonstrated the new system. | 工程师演示了新系统。 |
-| adjust | Adjust the camera settings. | 调整相机设置。 |
+| configure | Configure the camera before the workshop. | 工作坊开始前配置相机。 |
 | setting | Save the new settings. | 保存新的设置。 |
 | compose | She composed a balanced photograph. | 她构成了一幅平衡的照片。 |
 | balanced | The report presents a balanced view. | 这份报告呈现了均衡的观点。 |
 | patience | Learning a language requires patience. | 学习语言需要耐心。 |
-| audience | The audience applauded the speaker. | 观众为演讲者鼓掌。 |
+| spectator | Each spectator received an event program. | 每位观众都收到了一份活动手册。 |
 | applaud | The guests applauded enthusiastically. | 嘉宾们热情地鼓掌。 |
 | enthusiastically | The team enthusiastically supported the idea. | 团队热情地支持这个想法。 |
-| suggest | I suggest meeting after lunch. | 我建议午餐后见面。 |
+| propose | Daniel proposed a walk along the river. | Daniel 提议沿河散步。 |
 | riverside | They walked along the riverside. | 他们沿着河边散步。 |
 | hesitate | Please do not hesitate to contact us. | 如有需要，请随时联系我们。 |
 | silence | A brief silence followed the announcement. | 通知之后出现了短暂的沉默。 |
