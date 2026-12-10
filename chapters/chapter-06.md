@@ -207,6 +207,8 @@ Daniel 感到心情轻松地走在回家的路上。这项项目依然繁忙，�
 | 208 | demanding | dɪˈmændɪŋ | adj. | 要求高的；费力的 |
 | 209 | discover | dɪˈskʌvər | v. | 发现 |
 
+| 210 | memorable | ˈmemərəbəl | adj. | 难忘的 |
+
 ## 04. Vocabulary in Context
 
 | Word | Example | 例句翻译 |
