@@ -124,7 +124,7 @@ Daniel 对 Emma 的职业素养印象深刻。她做事有条理、充满自信�
 |---|---|---|---|---|
 | 26 | assignment | əˈsaɪnmənt | n. | 任务 |
 | 27 | impression | ɪmˈpreʃən | n. | 印象 |
-| 28 | approach | əˈproʊtʃ | v. | 接近；着手处理 |
+| 28 | approach | əˈproʊtʃ | v./n. | 接近；着手处理；方法 |
 | 29 | launch | lɔːntʃ | v./n. | 推出 |
 | 30 | coordinate | koʊˈɔːrdɪneɪt | v. | 协调 |
 | 31 | campaign | kæmˈpeɪn | n. | 宣传活动 |
@@ -192,11 +192,9 @@ Daniel 对 Emma 的职业素养印象深刻。她做事有条理、充满自信�
 
 ## 07. Word Families
 
-assign / assignment；impress / impression / impressive；coordinate / coordination / coordinator；promote / promotion / promotional；avail / availability / available；respond / responsibility / responsible（responsibility 与 responsible 直接相关，respond 为相关词源）；divide / division；suggest / suggestion；profession / professional / professionalism；relate / relevance / relevant。
+assign / assignment；impress / impression / impressive；coordinate / coordination / coordinator；promote / promotion / promotional；avail / availability / available；responsible / responsibility / responsibly；divide / division；suggest / suggestion；profession / professional / professionalism；relate / relevance / relevant。
 
 ## 08. Confusing Words
-
-易混词：assignment 是任务，appointment 是预约；launch a product 是推出产品，submit a report 是提交报告；demand 是需求或强烈要求，request 是请求。
 
 - assignment 任务；appointment 预约。Complete the assignment before your appointment. 预约前完成任务。
 - launch 推出；submit 提交。Submit the plan before launching the product. 产品上市前提交计划。
@@ -205,8 +203,6 @@ assign / assignment；impress / impression / impressive；coordinate / coordinat
 - audience 受众；client 客户。Identify your audience before contacting clients. 联系客户前确定受众。
 
 ## 09. Grammar Focus
-
-语法：You'll be working with Emma. 将来进行时 will + be + V-ing 可描述未来工作安排。I'd like to arrange a meeting. would like to + 动词原形，礼貌表达意愿。Before we begin, I'd like to arrange a meeting. before 引导时间从句。
 
 ### 将来进行时
 
