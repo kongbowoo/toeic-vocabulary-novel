@@ -1,5 +1,8 @@
 # Chapter 02 Quiz
 
+**Part 5 — Incomplete Sentences (Questions 1–5)**
+
+
 1. Daniel was given an important ____ by the HR manager.
 
    - A. appointment
@@ -38,7 +41,7 @@
 [答案与解析](../answers/answer-key.md)
 
 
-## 补充 Part 5 — Incomplete Sentences
+## Part 5 — Additional Incomplete Sentences (Questions 6–8)
 
 6. The company will ____ a new product.
 
@@ -61,7 +64,7 @@
    - C. meeting
    - D. meets
 
-## Part 6 — Text Completion
+## Part 6 — Text Completion (Questions 9–12)
 
 Dear Emma,
 
@@ -97,7 +100,7 @@ Daniel
    - C. audience
    - D. budget
 
-## Part 7 — Reading Comprehension
+## Part 7 — Reading Comprehension (Questions 13–15)
 
 Project Notice
 
