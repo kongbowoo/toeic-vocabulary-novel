@@ -180,3 +180,20 @@
 14. **B** — 任务表中 David 负责 review the approval process。
 
 15. **C** — 邮件最后一句明确说明回复截止时间为 Thursday。
+
+## [Chapter 06](../exercises/chapter-06-quiz.md)
+1. **A** — confirm 是动词，please 后接动词原形；confirmation 是名词，confirmed 是过去式/过去分词，confirming 是现在分词。
+2. **B** — location 表示地点；scenic location 是自然的搭配。
+3. **A** — suitable for 后接名词或动名词；beginners 是“初学者”。
+4. **C** — will 后接动词原形 demonstrate；demonstration 是名词。
+5. **C** — 修饰动词 applauded 需要副词 enthusiastically。
+6. **B** — considerable 修饰名词 patience；patient 是形容词或病人，patiently 是副词。
+7. **C** — be impressed by 表示对……印象深刻；主语 we 是感受者。
+8. **D** — suggest 后可接动名词 visiting，不用 suggest to do。
+9. **A** — confirm your attendance 表示确认出席。
+10. **B** — will 后接动词原形 demonstrate。
+11. **B** — designed for 后接复数名词 beginners，与 no previous experience 呼应。
+12. **A** — find it useful and pleasant，两个形容词并列作宾语补足语。
+13. **B** — 公告明确列出 photography exhibition。
+14. **A** — 公告说明在 main information booth 报名。
+15. **C** — 公告明确说明 volunteers 将引导游客。
