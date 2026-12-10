@@ -1,5 +1,8 @@
 # Chapter 03 Quiz
 
+**Part 5 — Incomplete Sentences (Questions 1–6)**
+
+
 1. Customers are advised to make a table ____ in advance.
 
    - A. reservation
@@ -45,7 +48,7 @@
 [答案与解析](../answers/answer-key.md)
 
 
-## 补充 Part 5 — Incomplete Sentences
+## Part 5 — Additional Incomplete Sentences (Questions 7–8)
 
 7. Would you like ____ a reservation?
 
@@ -61,7 +64,7 @@
    - C. reservation
    - D. beverage
 
-## Part 6 — Text Completion
+## Part 6 — Text Completion (Questions 9–12)
 
 Dear Customer,
 
@@ -97,7 +100,7 @@ Café Manager
    - C. seen
    - D. seeing
 
-## Part 7 — Reading Comprehension
+## Part 7 — Reading Comprehension (Questions 13–15)
 
 Weekend Café Notice
 
