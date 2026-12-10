@@ -268,8 +268,6 @@ reserve / reservation；recommend / recommendation；consult / consulting / cons
 
 ## 08. Confusing Words
 
-易混词：bill 是账单，receipt 是付款凭证，invoice 是列明应付款项的商业单据。reservation 常用于餐厅、酒店等预订，appointment 常用于医生或商务会面。offer 可作名词（优惠）或动词（提供）。
-
 - bill 待付账单；receipt 付款凭证；invoice 商业发票。Pay the bill and keep the receipt. 支付账单并保留收据。
 - reservation 预订；appointment 预约会面。Make a restaurant reservation. 预订餐厅。
 - offer 优惠或提供；discount 折扣。The store offers a discount. 商店提供折扣。
@@ -277,8 +275,6 @@ reserve / reservation；recommend / recommendation；consult / consulting / cons
 - nearby 在附近；nearly 几乎。The nearby café is nearly full. 附近的咖啡馆几乎满座。
 
 ## 09. Grammar Focus
-
-语法：Would you like to + 动词原形？礼貌邀请。While they were waiting, Daniel noticed a photograph. 过去进行时描述背景动作。look forward to + 名词或动名词，例如 I look forward to meeting you. 不用 meet 原形。
 
 ### 礼貌邀请
 
