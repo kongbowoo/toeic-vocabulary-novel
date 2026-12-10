@@ -2,7 +2,7 @@
 
 15 questions · Suggested time: 15 minutes
 
-## Part 5
+## Part 5 — Incomplete Sentences (Questions 1–8)
 
 **1. The proposed price ____ the client's allocated budget by 15 percent.**
 
@@ -60,7 +60,7 @@
 - C. will prepare
 - D. had prepared
 
-## Part 6
+## Part 6 — Text Completion (Questions 9–12)
 
 To: Anderson Retail Group
 
@@ -106,7 +106,7 @@ Best regards, Daniel Carter
 - C. revenue
 - D. charge
 
-## Part 7
+## Part 7 — Reading Comprehension (Questions 13–15)
 
 From: Emma Wilson
 
