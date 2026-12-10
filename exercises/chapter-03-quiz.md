@@ -1,7 +1,6 @@
 # Chapter 03 Quiz
 
-## Part 5 — Incomplete Sentences (Questions 1–6)
-
+## Part 5 — Incomplete Sentences (Questions 1–8)
 
 **1. Customers are advised to make a table ____ in advance.**
 
@@ -45,11 +44,6 @@
 - C. separately
 - D. homemade
 
-[答案与解析](../answers/answer-key.md)
-
-
-### Additional Part 5 Questions (Questions 7–8)
-
 **7. Would you like ____ a reservation?**
 
 - A. make
@@ -57,10 +51,10 @@
 - C. to make
 - D. made
 
-**8. Please keep your ____ as proof of payment.**
+**8. The museum is famous for its collection of ____ photographs from the nineteenth century.**
 
-- A. entrance
-- B. receipt
+- A. separately
+- B. historical
 - C. reservation
 - D. beverage
 
@@ -127,3 +121,4 @@ Saturday opening hours: 9 a.m.–6 p.m. Customers who order a homemade dessert r
 - C. Online
 - D. At the gallery
 
+[答案与解析](../answers/answer-key.md#chapter-03)
