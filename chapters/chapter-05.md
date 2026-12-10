@@ -423,7 +423,7 @@ Emma 合上了笔记本电脑。
 | definitely | 3 | Definitely. I'm starving. |
 | quotation | 4 | revised quotation |
 | requirement | 4 | additional requirement |
-| supplier | 4 | our supplier |
+| supplier | 4 | our supplier has several outstanding orders |
 | allocate | 4 | allocate our personnel |
 | urgent | 4 | urgent matters |
 | negotiate | 4 | negotiated with the supplier |
@@ -519,7 +519,7 @@ We automated routine tasks so that employees could concentrate on more important
 
 Daniel: Could you give me an update on the current production schedule? 您能告诉我目前生产计划的最新情况吗？
 
-Supervisor: We're operating at almost full capacity. 我们几乎正在满负荷运转。
+Supervisor: We're operating at almost full capacity. 我们目前接近满负荷运转。
 
 Daniel: Is it feasible to arrange additional shifts? 安排额外班次是否可行？
 
