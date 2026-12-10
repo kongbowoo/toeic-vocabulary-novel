@@ -19,3 +19,7 @@
 - [学习进度](study/progress.md)
 
 [60-chapter roadmap / 创作路线](ROADMAP.md)
+
+## 学习考核
+
+章节正文保留11个学习模块，完整测试仅存放于 [exercises/](exercises/)，答案解析仅存放于 [answers/answer-key.md](answers/answer-key.md)。
