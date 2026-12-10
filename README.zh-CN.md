@@ -11,6 +11,7 @@
 - [第三章：下班后的咖啡时光](chapters/chapter-03.md)
 - [第四章：第一次挑战](chapters/chapter-04.md)
 - [第五章：一起加班](chapters/chapter-05.md)
+- [第六章：周末邀约](chapters/chapter-06.md)
 
 ## 学习资源
 
