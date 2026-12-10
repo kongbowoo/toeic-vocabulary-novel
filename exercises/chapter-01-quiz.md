@@ -4,7 +4,7 @@
 
 **1. The new employee will ____ the employment contract before signing it.**
 
-- A. reviewal
+- A. reviewer
 - B. review
 - C. reviewing
 - D. reviewed
@@ -30,12 +30,12 @@
 - C. closely
 - D. closeness
 
-**5. The manager expressed ____ appreciation for the team's hard work.**
+**5. The manager spoke ____ about the team's hard work.**
 
-- A. sincerely
-- B. sincere
+- A. sincere
+- B. sincerely
 - C. sincerity
-- D. sincereness
+- D. sincerest
 
 **6. Please ____ the documents into separate folders.**
 
