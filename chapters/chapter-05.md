@@ -12,7 +12,7 @@ Daniel adjusted his microphone and checked his Internet connection. Emma sat bes
 
 Their video conference with Anderson Retail Group was about to begin.
 
-"Good morning," said Mr. Anderson. "We've reviewed your revised quotation and appreciate your efforts to reduce the overall cost."
+"Good morning," said Mr. Anderson. "We've reviewed your revised quotation and accept the new price. We appreciate your efforts to reduce the overall cost."
 
 Daniel smiled with relief.
 
@@ -162,7 +162,7 @@ Daniel 调整了一下麦克风，并检查了网络连接。Emma 坐在他身�
 
 他们与 Anderson Retail Group 的视频会议即将开始。
 
-“早上好。”Anderson 先生说道，“我们已经审阅了你们修订后的报价，并感谢你们为降低总体成本所付出的努力。”
+“早上好。”Anderson 先生说道，“我们已经审阅了你们修订后的报价，并接受新的价格。感谢你们为降低总体成本所付出的努力。”
 
 Daniel 如释重负地笑了。
 
@@ -270,7 +270,7 @@ Emma 看着他。
 
 她停顿了一下。
 
-“我们曾经关系很亲密，但后来没有走到一起。”
+“我们曾经关系很亲密，但后来没能继续走下去。”
 
 Daniel 不知道该如何回答。
 
