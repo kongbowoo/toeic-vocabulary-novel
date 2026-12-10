@@ -33,7 +33,7 @@
 
 ## Mandatory standalone chapter structure
 
-All chapters must contain these exact level-two headings in order. Embed complete exercises and answers, while retaining matching standalone exercise and central answer files. Verify both copies after edits.
+All chapters must contain these exact level-two headings in order. Keep complete exercises only in exercises/chapter-NN-quiz.md and answers only in answers/answer-key.md. Link both from module 11; verify links and question-answer alignment.
 
 - [ ] 01. Story
 - [ ] 02. Chinese Translation
@@ -45,9 +45,7 @@ All chapters must contain these exact level-two headings in order. Embed complet
 - [ ] 08. Confusing Words
 - [ ] 09. Grammar Focus
 - [ ] 10. Business Dialogue
-- [ ] 11. TOEIC Practice
-- [ ] 12. Answer Key
-- [ ] 13. Study Checklist
+- [ ] 11. Study Checklist
 
 ## Chapter illustration
 
@@ -63,9 +61,9 @@ Place a unique 16:9 story-themed illustration immediately after the chapter titl
 | QG-02 | 双语翻译 | 逐段核对英文与中文，检查漏译、错译及语义偏差 |
 | QG-03 | 词汇覆盖 | 按60章配额核对独立词头、连续编号、正文词形及复现证据；区分正文与补充材料；全书目标2500 |
 | QG-04 | 知识讲解 | 核对音标、词性、释义、双语例句、搭配、词族、易混词和语法分析 |
-| QG-05 | 练习质量 | 每章15题；Part 5八题、Part 6四题、Part 7三题；逐题核对选项、唯一答案、干扰项、阅读证据及解析；独立练习和内嵌版本一致 |
+| QG-05 | 练习质量 | 每章15题；Part 5八题、Part 6四题、Part 7三题；逐题核对选项、唯一答案、干扰项、阅读证据及解析；独立练习与集中答案对应，正文仅保留入口 |
 | QG-06 | 小说连贯性 | 核对前章正式版本、人物关系、时间线、场景和情节；不得擅自改写既定事实 |
-| QG-07 | 排版与插图 | 13个二级标题按序；三级标题、词汇及题目编号、表格、空行、导航正确；章首16:9插图与剧情匹配，人物和风格一致，图片文件存在 |
+| QG-07 | 排版与插图 | 11个二级标题按序；三级标题、词汇及题目编号、表格、空行、导航正确；章首16:9插图与剧情匹配，人物和风格一致，图片文件存在 |
 | QG-08 | 发布完整性 | 章节、练习、答案、CSV、索引、双语README及进度一致；提交后回读核验 |
 
 ### Severity and release decision / 分级及发布判定
