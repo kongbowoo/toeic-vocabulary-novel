@@ -11,7 +11,7 @@
 
 5. **B** — sincere 是形容词，修饰 appreciation；sincerely 是副词，sincerity 是名词，sincereness 是名词。
 
-6. **A** — complete a form 填写表格。
+6. **A** — organize documents into folders 表示将文件分类整理；graduate 表示毕业，nervous 和 genuine 为形容词。
 
 7. **B** — since 接起始时间。
 
@@ -47,9 +47,9 @@
 5. **C** — extensive experience 丰富经验。
    - 详细分析：extensive experience 是丰富经验；initial 初始的，genuine 真诚的，preliminary 初步的。
 
-6. **A** — launch a product 推出产品。
+6. **A** — coordinate a campaign 表示协调宣传活动；其他动词不适合跨区域协调的语境。
 
-7. **B** — confirm availability 确认可用时间。
+7. **B** — target audience 表示目标受众；deadline、budget 和 campaign 分别指截止日期、预算和活动。
 
 8. **C** — 将来进行时 will be + V-ing。
 
@@ -88,7 +88,7 @@
 
 7. **C** — would like to + 动词原形。
 
-8. **B** — receipt 是付款凭证。
+8. **B** — historical photographs 表示与历史有关的照片；separately 为副词，reservation 和 beverage 为名词，均不符合语境。
 
 9. **A** — make a reservation 预订。
 
