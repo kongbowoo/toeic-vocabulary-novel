@@ -215,40 +215,40 @@ Daniel: Thank you for your assistance. 感谢您的帮助。
 
 ### Part 5 — Incomplete Sentences (Questions 1–5)
 
-1. Daniel received a job offer from Global Trade Solutions last ____.
+1. The new employee will ____ the employment contract before signing it.
 
-   - A. week
-   - B. month
-   - C. year
-   - D. Monday
+   - A. reviewal
+   - B. review
+   - C. reviewing
+   - D. reviewed
 
-2. What does the company specialize in?
+2. Global Trade Solutions specializes ____ import and export services.
 
-   - A. Financial consulting
-   - B. Import and export services
-   - C. Restaurant management
-   - D. Software development
+   - A. at
+   - B. in
+   - C. on
+   - D. by
 
-3. What should Daniel do before meeting the HR manager?
+3. Visitors must ____ a registration form before meeting the HR manager.
 
-   - A. Attend a seminar
-   - B. Sign a contract
-   - C. Complete a registration form
-   - D. Call his colleague
+   - A. completion
+   - B. completed
+   - C. complete
+   - D. completely
 
-4. Which team will Daniel work closely with?
+4. The marketing department works ____ with the international sales team.
 
-   - A. Human Resources
-   - B. Accounting
-   - C. International Sales
-   - D. Customer Service
+   - A. close
+   - B. closer
+   - C. closely
+   - D. closeness
 
-5. The word 'genuine' in the passage is closest in meaning to ____.
+5. The manager expressed ____ appreciation for the team's hard work.
 
-   - A. Artificial
-   - B. Sincere
-   - C. Expensive
-   - D. Temporary
+   - A. sincerely
+   - B. sincere
+   - C. sincerity
+   - D. sincereness
 
 
 
@@ -341,20 +341,15 @@ Monday: 8:30 — HR registration; 10:00 — office tour with Sophie; 11:00 — i
 
 ## 12. Answer Key
 
-1. **B** — 原文为 last month。
-   - 详细分析：last month 指上个月；其他选项与正文时间不符。
+1. **B** — will 后接动词原形 review。其他选项不是正确的动词原形。
 
-2. **B** — 原文为 import and export services。
-   - 详细分析：specialize in 后接业务领域；正文明确为 import and export services，其他行业均未提及。
+2. **B** — specialize in 是固定搭配，表示专门从事。
 
-3. **C** — 前台要求填写登记表。
-   - 详细分析：complete a registration form 是填写登记表；签合同发生在入职前，其他行动未被要求。
+3. **C** — must 后接动词原形 complete；其他选项为名词、过去分词或副词。
 
-4. **C** — 国际销售团队。
-   - 详细分析：work closely with the international sales team 是 Sophie 的明确安排；其余部门不是该句所指团队。
+4. **C** — work closely with 是固定搭配，closely 表示密切地。
 
-5. **B** — genuine 表示真诚的。
-   - 详细分析：genuine 在描述笑容时意为 sincere；artificial 意为人造或不真诚，expensive 和 temporary 与语境无关。
+5. **B** — sincere 是形容词，修饰 appreciation；sincerely 是副词，sincerity 是名词，sincereness 是名词。
 
 6. **A** — complete a form 填写表格。
 
