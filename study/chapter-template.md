@@ -51,6 +51,40 @@ All chapters must contain these exact level-two headings in order. Keep complete
 
 Place a unique 16:9 story-themed illustration immediately after the chapter title and before module 01. Store JPEG assets at `assets/images/chapter-XX.jpg` and reference them as `![Descriptive scene](../assets/images/chapter-XX.jpg)`. Maintain consistent character appearance and visual style. Verify the image exists before publishing the chapter.
 
+
+
+## TOEIC Quiz Markdown Formatting Standard / 测试题排版规范（强制）
+
+适用于所有章节的独立测试文件 `exercises/chapter-NN-quiz.md`，并纳入 QG-07。
+
+- 题干必须使用独立的加粗段落，例如：`**9. Blank 9**`。
+- A–D 选项必须使用顶层无序列表，每个选项格式为 `- A. option text`。
+- 禁止将选项写成题目有序列表的嵌套子列表；禁止选项行前带三个或更多空格。
+- 题干与选项之间保留一个空行；选项之间不插入空行；四个选项结束后空一行再开始下一题。
+- 不使用有序列表承载题目编号，以避免选项列表嵌套或编号重排。
+- 每章15题，编号连续1–15；每题恰好四个选项A、B、C、D。
+- Part 6 的短文/邮件正文与 Blank 9–12 题目区分清楚；Part 7 阅读材料与对应问题区分清楚。
+- 发布前检查源文件：15个加粗题干、60个顶层选项、无缩进选项、无重复/缺失编号。
+- 发布后回读 GitHub 文件；如可用，检查 GitHub 实际渲染效果。源文件结构检查不得冒充浏览器视觉验收。
+
+标准示例：
+
+```markdown
+**9. Blank 9**
+
+- A. review
+- B. export
+- C. graduate
+- D. attract
+
+**10. Blank 10**
+
+- A. agency
+- B. appointment
+- C. building
+- D. specialist
+```
+
 ## Mandatory Quality Gate / 强制质量门禁
 
 适用于所有60章（含已发布章节的追溯审校）。第6章起执行发布前门禁。流程：创作 → 审校 → 修正 → 验收 → 发布 → GitHub 回读验证。
