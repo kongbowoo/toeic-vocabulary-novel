@@ -34,8 +34,10 @@ for i, path in enumerate(chapters, 1):
     check(len(re.findall(r"^\*\*\d+\. ",q,re.M))==15, f"{qpath}: bold question headings")
     a = re.search(rf"^## \[Chapter {n}\].*\n([\s\S]*?)(?=^## |\Z)",answers,re.M)
     check(bool(a) and re.findall(r"^(\d+)\. \*\*[A-D]\*\*",a.group(1),re.M)==list(map(str,range(1,16))), f"{path}: answers")
-    check((ROOT / "assets/images" / f"chapter-{n}.jpg").is_file(), f"{path}: illustration")
-    check(f"../assets/images/chapter-{n}.jpg" in s, f"{path}: illustration reference")
+    image_exts = ("jpg", "jpeg", "png", "svg", "webp")
+    existing_images = [ext for ext in image_exts if (ROOT / "assets/images" / f"chapter-{n}.{ext}").is_file()]
+    check(bool(existing_images), f"{path}: illustration")
+    check(any(f"../assets/images/chapter-{n}.{ext}" in s for ext in existing_images), f"{path}: illustration reference")
     for link in re.findall(r"\]\(([^)]+)\)",s):
         target=link.split("#")[0]
         if target and not re.match(r"https?://",target):
