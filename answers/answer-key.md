@@ -9,7 +9,7 @@
 
 4. **C** — work closely with 是固定搭配，closely 表示密切地。
 
-5. **B** — sincere 是形容词，修饰 appreciation；sincerely 是副词，sincerity 是名词，sincereness 是名词。
+5. **B** — spoke 是动词，需用副词 sincerely 修饰；sincere 和 sincerest 是形容词，sincerity 是名词。
 
 6. **A** — organize documents into folders 表示将文件分类整理；graduate 表示毕业，nervous 和 genuine 为形容词。
 
