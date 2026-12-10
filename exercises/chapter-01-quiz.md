@@ -1,7 +1,6 @@
 # Chapter 01 Quiz
 
-## Part 5 — Incomplete Sentences (Questions 1–5)
-
+## Part 5 — Incomplete Sentences (Questions 1–8)
 
 **1. The new employee will ____ the employment contract before signing it.**
 
@@ -38,14 +37,9 @@
 - C. sincerity
 - D. sincereness
 
-[答案与解析](../answers/answer-key.md)
+**6. Please ____ the documents into separate folders.**
 
-
-### Additional Part 5 Questions (Questions 6–8)
-
-**6. Please ____ the registration form.**
-
-- A. complete
+- A. organize
 - B. graduate
 - C. nervous
 - D. genuine
@@ -127,3 +121,4 @@ Monday: 8:30 — HR registration; 10:00 — office tour with Sophie; 11:00 — i
 - C. 10:00
 - D. 11:00
 
+[答案与解析](../answers/answer-key.md#chapter-01)
