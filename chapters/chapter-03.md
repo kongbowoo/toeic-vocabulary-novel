@@ -454,7 +454,7 @@ Saturday opening hours: 9 a.m.–6 p.m. Customers who order a homemade dessert r
    - 详细分析：while 引导过去持续动作，was waiting 与主句 looked 的过去时间一致；其余时态不符合该语境。
 
 5. **C** — to 是介词，后接动名词。
-   - 详细分析：look forward to 中 to 是介词，接 cooperating；原题 D 为 cooperation，存在歧义，现已改为 cooperates；该第三人称单数形式不能直接接在介词 to 后。
+   - 详细分析：look forward to 中 to 是介词，接 cooperating；D 项 cooperates 是第三人称单数形式，不能直接接在介词 to 后。
 
 6. **A** — potential clients 潜在客户。
    - 详细分析：potential 修饰 clients，意为潜在的；recently 和 separately 是副词，homemade 意为自制的。
