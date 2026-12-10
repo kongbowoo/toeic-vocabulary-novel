@@ -16,7 +16,7 @@
 ## exercises/chapter-NN-quiz.md
 
 - [ ] 全部题干与选项，不省略阅读材料
-- [ ] Part 5、6、7 模拟题（第4章起10–15题）
+- [ ] Part 5、6、7 模拟题（每章15题：8/4/3）
 - [ ] Part 6/7 完整邮件、通知、文章等材料
 
 ## answers/answer-key.md
@@ -52,3 +52,27 @@ All chapters must contain these exact level-two headings in order. Embed complet
 ## Chapter illustration
 
 Place a unique 16:9 story-themed illustration immediately after the chapter title and before module 01. Store JPEG assets at `assets/images/chapter-XX.jpg` and reference them as `![Descriptive scene](../assets/images/chapter-XX.jpg)`. Maintain consistent character appearance and visual style. Verify the image exists before publishing the chapter.
+
+## Mandatory Quality Gate / 强制质量门禁
+
+适用于所有60章（含已发布章节的追溯审校）。第6章起执行发布前门禁。流程：创作 → 审校 → 修正 → 验收 → 发布 → GitHub 回读验证。
+
+| ID | 检查项 | 通过条件 |
+|---|---|---|
+| QG-01 | 英文质量 | 语法、拼写、标点、自然表达及 TOEIC 750 难度适宜；第4章起正文600–900词 |
+| QG-02 | 双语翻译 | 逐段核对英文与中文，检查漏译、错译及语义偏差 |
+| QG-03 | 词汇覆盖 | 按60章配额核对独立词头、连续编号、正文词形及复现证据；区分正文与补充材料；全书目标2500 |
+| QG-04 | 知识讲解 | 核对音标、词性、释义、双语例句、搭配、词族、易混词和语法分析 |
+| QG-05 | 练习质量 | 每章15题；Part 5八题、Part 6四题、Part 7三题；逐题核对选项、唯一答案、干扰项、阅读证据及解析；独立练习和内嵌版本一致 |
+| QG-06 | 小说连贯性 | 核对前章正式版本、人物关系、时间线、场景和情节；不得擅自改写既定事实 |
+| QG-07 | 排版与插图 | 13个二级标题按序；三级标题、词汇及题目编号、表格、空行、导航正确；章首16:9插图与剧情匹配，人物和风格一致，图片文件存在 |
+| QG-08 | 发布完整性 | 章节、练习、答案、CSV、索引、双语README及进度一致；提交后回读核验 |
+
+### Severity and release decision / 分级及发布判定
+
+- P0：错误答案、核心事实矛盾、缺失必要模块或文件、重复核心词头等阻断性问题。
+- P1：翻译偏差、语法错误、复现证据缺失、插图不匹配、排版或链接错误等必须修复的问题。
+- P2：不影响正确性的措辞和风格优化；记录并在验收前处理，或明确记录经用户批准的例外。
+- 每项状态为 PASS / FAIL / NOT VERIFIED。未核实不得标为通过；任一门禁未通过不得标为正式完成。
+- 每章记录检查项、文件及小节、问题依据、修复内容、验证方法和最终状态。发布前检查内容，发布后回读检查实际文件；不把人工审校描述为自动化测试。
+- 前五章现有结构检查不等于全部质量门禁通过，须追溯审校。旧章正文长度例外仅限第1–3章；其他标准不豁免。
