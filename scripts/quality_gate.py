@@ -28,8 +28,10 @@ for i, path in enumerate(chapters, 1):
         words.append((word.strip(),ipa.strip(),pos.strip(),meaning.strip(),str(i)))
     qpath = ROOT / "exercises" / f"chapter-{n}-quiz.md"
     q = qpath.read_text(encoding="utf-8")
-    check(re.findall(r"^\\*\\*(\\d+)\\. ",q,re.M)==list(map(str,range(1,16))), f"{qpath}: question sequence")
-    check(len(re.findall(r"^- [A-D]\\. ",q,re.M))==60, f"{qpath}: options")\n    check(not re.search(r"^\\s{3,}- [A-D]\\. ",q,re.M), f"{qpath}: nested options")
+    check(re.findall(r"^\*\*(\d+)\. ",q,re.M)==list(map(str,range(1,16))), f"{qpath}: question sequence")
+    check(len(re.findall(r"^- [A-D]\. ",q,re.M))==60, f"{qpath}: options")
+    check(not re.search(r"^\s{3,}- [A-D]\. ",q,re.M), f"{qpath}: nested options")
+    check(len(re.findall(r"^\*\*\d+\. ",q,re.M))==15, f"{qpath}: bold question headings")
     a = re.search(rf"^## \[Chapter {n}\].*\n([\s\S]*?)(?=^## |\Z)",answers,re.M)
     check(bool(a) and re.findall(r"^(\d+)\. \*\*[A-D]\*\*",a.group(1),re.M)==list(map(str,range(1,16))), f"{path}: answers")
     check((ROOT / "assets/images" / f"chapter-{n}.jpg").is_file(), f"{path}: illustration")
