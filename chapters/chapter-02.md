@@ -209,14 +209,17 @@ assign / assignment；impress / impression / impressive；coordinate / coordinat
 语法：You'll be working with Emma. 将来进行时 will + be + V-ing 可描述未来工作安排。I'd like to arrange a meeting. would like to + 动词原形，礼貌表达意愿。Before we begin, I'd like to arrange a meeting. before 引导时间从句。
 
 ### 将来进行时
+
 You'll be working with Emma. 你将与 Emma 共事。will be + V-ing 表示未来安排或某时正在进行的动作。
 We'll be meeting the client tomorrow. 我们明天将与客户会面。
 
 ### Would like to
+
 I'd like to arrange a meeting. 我想安排会议。would like to + 动词原形，礼貌表达意愿。
 Would you like to join us? 你愿意加入我们吗？
 
 ### Before 时间从句
+
 Before we begin, I'd like to arrange a meeting. 开始之前我想安排会议。谈论未来时，时间从句通常用一般现在时。
 I'll review the report before I submit it. 提交前我会审阅报告。
 
@@ -238,7 +241,7 @@ Emma: You're welcome. That's what partners are for! 不客气，这就是合作�
 
 建议用时：15分钟。第1–8题为词汇、语法及原文理解练习。
 
-### 基础练习
+### Part 5 — Incomplete Sentences (Questions 1–5)
 
 1. Daniel was given an important ____ by the HR manager.
 
@@ -278,7 +281,7 @@ Emma: You're welcome. That's what partners are for! 不客气，这就是合作�
 
 
 
-### 补充 Part 5 — Incomplete Sentences
+### Part 5 — Additional Incomplete Sentences (Questions 6–8)
 
 6. The company will ____ a new product.
 
@@ -405,7 +408,7 @@ The European product launch is scheduled for next month. Emma will prepare the p
 
 - [ ] 阅读英文及中文正文两遍
 - [ ] 掌握全部重点词及双语例句
-- [ ] 复习历史词汇（第一章复习本章词）
+- [ ] 复习第1章词汇并完成交叉复现
 - [ ] 掌握商务搭配、词汇家族和易混词
 - [ ] 复习语法并朗读商务对话
 - [ ] 完成练习并逐题订正
