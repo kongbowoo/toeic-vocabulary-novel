@@ -199,7 +199,7 @@
 | performance | pərˈfɔːrməns | n. | 表演；表现 | 6 |
 | exhibition | ˌeksɪˈbɪʃən | n. | 展览 | 6 |
 | attend | əˈtend | v. | 出席；参加 | 6 |
-| recently | ˈriːsəntli | adv. | 最近 | 6 |
+| annual | ˈænjuəl | adj. | 每年的；年度的 | 6 |
 | improve | ɪmˈpruːv | v. | 改善；提高 | 6 |
 | skill | skɪl | n. | 技能 | 6 |
 | workshop | ˈwɜːrkʃɑːp | n. | 工作坊；研讨会 | 6 |
@@ -214,15 +214,15 @@
 | detail | ˈdiːteɪl | n. | 细节 | 6 |
 | instructor | ɪnˈstrʌktər | n. | 指导教师；讲师 | 6 |
 | demonstrate | ˈdemənstreɪt | v. | 演示；证明 | 6 |
-| adjust | əˈdʒʌst | v. | 调整 | 6 |
+| configure | kənˈfɪɡjər | v. | 配置；设定 | 6 |
 | setting | ˈsetɪŋ | n. | 设置；环境 | 6 |
 | compose | kəmˈpoʊz | v. | 构图；组成 | 6 |
 | balanced | ˈbælənst | adj. | 平衡的 | 6 |
 | patience | ˈpeɪʃəns | n. | 耐心 | 6 |
-| audience | ˈɔːdiəns | n. | 观众；受众 | 6 |
+| spectator | ˈspekteɪtər | n. | 观众；旁观者 | 6 |
 | applaud | əˈplɔːd | v. | 鼓掌；称赞 | 6 |
 | enthusiastically | ɪnˌθuːziˈæstɪkli | adv. | 热情地 | 6 |
-| suggest | səˈdʒest | v. | 建议；提议 | 6 |
+| propose | prəˈpoʊz | v. | 提议；提出 | 6 |
 | riverside | ˈrɪvərsaɪd | n./adj. | 河边；河畔的 | 6 |
 | hesitate | ˈhezɪteɪt | v. | 犹豫 | 6 |
 | silence | ˈsaɪləns | n. | 沉默 | 6 |
