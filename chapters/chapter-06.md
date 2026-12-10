@@ -206,7 +206,6 @@ Daniel 感到心情轻松地走在回家的路上。这项项目依然繁忙，�
 | 207 | reflect | rɪˈflekt | v. | 反射；反映 |
 | 208 | demanding | dɪˈmændɪŋ | adj. | 要求高的；费力的 |
 | 209 | discover | dɪˈskʌvər | v. | 发现 |
-
 | 210 | memorable | ˈmemərəbəl | adj. | 难忘的 |
 
 ## 04. Vocabulary in Context
@@ -295,6 +294,7 @@ Daniel 感到心情轻松地走在回家的路上。这项项目依然繁忙，�
 
 ## 07. Word Families
 
+- remember / memory / memorable / memorably
 - invite / invitation / inviting
 - culture / cultural / culturally
 - perform / performance / performer
