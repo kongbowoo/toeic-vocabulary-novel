@@ -424,19 +424,18 @@ revise / revision / revised；negotiate / negotiation / negotiable；approve / a
 
 ## 09. Grammar Focus
 
-1. If we reduce the price by 15 percent, the project may no longer be profitable. If + 一般现在时，主句可用 will/may + 动词原形。
-2. Instead of simply lowering the price, why don't we offer an alternative package? We could adjust the scope without compromising quality. instead of / without + 名词或动名词。
-3. By noon, they had managed to reduce the overall cost by eight percent. had + 过去分词，表示过去某时间点之前已完成。reduce by 15% 降低了15%；reduce to $85 降至85美元。
-
 ### If 条件从句拓展
+
 If the client agrees, we will sign the contract. 如果客户同意，我们就签合同。If + 一般现在时，主句可用 will/may + 动词原形。
 If you need assistance, please contact us. 如需帮助请联系我们。
 
 ### 介词后接动名词
+
 Instead of cancelling the meeting, we can reschedule it. 与其取消会议，不如重新安排。
 We can improve efficiency without increasing costs. 我们可以不增加成本而提高效率。
 
 ### 过去完成时及数字表达
+
 By noon, they had managed to reduce the overall cost by eight percent. 到中午他们已降低总体成本8%。had + 过去分词。
 By Friday, we had completed the report. 到周五我们已完成报告。
 reduce by 15% 表示降低15%；reduce to $85 表示降至85美元。
@@ -657,7 +656,7 @@ Best regards, Emma
 
 - [ ] 阅读英文及中文正文两遍
 - [ ] 掌握全部重点词及双语例句
-- [ ] 复习历史词汇（第一章复习本章词）
+- [ ] 复习第1–3章词汇并完成交叉复现
 - [ ] 掌握商务搭配、词汇家族和易混词
 - [ ] 复习语法并朗读商务对话
 - [ ] 完成练习并逐题订正
