@@ -1,6 +1,6 @@
 # Chapter 06 — A Weekend Invitation
 
-![Daniel and Emma share a weekend invitation at a riverside café](../assets/images/chapter-06.webp)
+![Daniel and Emma share a weekend invitation at a riverside café](../assets/images/chapter-06.jpg)
 
 ## 01. Story
 
