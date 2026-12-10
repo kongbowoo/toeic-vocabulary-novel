@@ -2,7 +2,7 @@
 
 15 questions · Suggested time: 15 minutes
 
-## Part 5 — Incomplete Sentences
+## Part 5 — Incomplete Sentences (Questions 1–8)
 
 **1. The factory is currently operating at full ____.**
 
@@ -60,7 +60,7 @@
 - C. resolving
 - D. unresolved
 
-## Part 6 — Text Completion
+## Part 6 — Text Completion (Questions 9–12)
 
 To: Production Department
 
@@ -108,7 +108,7 @@ Daniel Carter
 - C. efficiency
 - D. efficiently
 
-## Part 7 — Reading Comprehension
+## Part 7 — Reading Comprehension (Questions 13–15)
 
 From: Sophie Taylor
 
