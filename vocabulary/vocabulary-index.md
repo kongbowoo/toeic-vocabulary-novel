@@ -31,7 +31,7 @@
 | genuine | ˈdʒenjuɪn | adj. | 真诚的 | 1 |
 | assignment | əˈsaɪnmənt | n. | 任务 | 2 |
 | impression | ɪmˈpreʃən | n. | 印象 | 2 |
-| approach | əˈproʊtʃ | v. | 接近；着手处理 | 2 |
+| approach | əˈproʊtʃ | v./n. | 接近；着手处理；方法 | 2 |
 | launch | lɔːntʃ | v./n. | 推出 | 2 |
 | coordinate | koʊˈɔːrdɪneɪt | v. | 协调 | 2 |
 | campaign | kæmˈpeɪn | n. | 宣传活动 | 2 |
