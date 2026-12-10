@@ -416,7 +416,7 @@ revise / revision / revised；negotiate / negotiation / negotiable；approve / a
 - complimentary 免费赠送的；complementary 互补的。
 - considerable 相当大的；considerate 体贴的。
 
-- The quotation is final, but the estimate may change. 报价是最终的，但估价可能变化（具体约束以合同为准）。
+- The quotation specifies a price, while the estimate gives an approximate cost. 报价列明价格，而估价提供大致成本（报价是否具有约束力取决于具体条款）。
 - The service fee covers transportation costs. 服务费包含运输成本。
 - Assess the risks and evaluate the results. 评估风险并评价结果。
 - The hotel offers complimentary breakfast and complementary services such as transport and accommodation packages. 酒店提供免费早餐以及相互补充的交通和住宿服务组合。
