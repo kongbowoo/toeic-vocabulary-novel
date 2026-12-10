@@ -1,6 +1,6 @@
 # Chapter 03 Quiz
 
-**Part 5 — Incomplete Sentences (Questions 1–6)**
+## Part 5 — Incomplete Sentences (Questions 1–6)
 
 
 1. Customers are advised to make a table ____ in advance.
@@ -48,7 +48,7 @@
 [答案与解析](../answers/answer-key.md)
 
 
-## Part 5 — Additional Incomplete Sentences (Questions 7–8)
+### Additional Part 5 Questions (Questions 7–8)
 
 7. Would you like ____ a reservation?
 
