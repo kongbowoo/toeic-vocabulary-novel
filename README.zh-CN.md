@@ -12,6 +12,7 @@
 - [第四章：第一次挑战](chapters/chapter-04.md)
 - [第五章：一起加班](chapters/chapter-05.md)
 - [第六章：周末邀约](chapters/chapter-06.md)
+- [第七章：午夜后的消息](chapters/chapter-07.md)
 
 ## 学习资源
 

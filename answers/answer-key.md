@@ -197,3 +197,35 @@
 13. **B** — 公告明确列出 photography exhibition。
 14. **A** — 公告说明在 main information booth 报名。
 15. **C** — 公告明确说明 volunteers 将引导游客。
+
+## [Chapter 07](../exercises/chapter-07-quiz.md)
+
+1. **A** — Please 后接动词原形，forward the message to the team 表示把邮件转发给团队。其余选项在此语境中都不能充当所需动词。
+
+2. **B** — respond to 是固定搭配。虽然 apologize for 也出现在本句中，for 管辖的是 the delay，空格处应根据 responding 选 to。
+
+3. **C** — unavailable 是形容词，需要副词 temporarily 修饰，意为“暂时无法使用”。
+
+4. **D** — whether 引导间接疑问句，使用“主语 + 情态动词 + be”的陈述语序。A 是直接疑问句语序，B 和 C 缺少正确的结构。
+
+5. **B** — Could you 后接动词原形。clarify which version 表示说明该发哪个版本。A 和 C 是名词，D 是过去式或过去分词。
+
+6. **C** — opened 提供过去参照点，上传已在此之前完成，因此用过去完成时 had already uploaded。
+
+7. **A** — recipient field 是收件人栏。题干要求确认“发给正确的人”，因此检查该栏，附件和文件格式都无法确定接收者。
+
+8. **D** — Would it be all right if I copied…? 是委婉征求许可的句式。copied 在这里表达礼貌距离，实际抄送仍是未来可能发生的动作。
+
+9. **C** — 下一句的 download it 与后文的 file 都指随邮件发送的 PDF，所以选 attachment。
+
+10. **B** — 链接失效后需要联系服务台，contact the service desk 符合语义。delete、enlarge、mute 都不符合求助场景。
+
+11. **A** — sharing permission 表示共享权限，与前面“目前只有项目成员可以打开文件”形成因果关系。
+
+12. **D** — 前文解释了下载、权限与访问限制，这一句询问访问问题是否仍存在，符合邮件结尾的跟进语气。
+
+13. **B** — 留言中的 “clarify which delivery dates you need first” 直接说明通话目的。
+
+14. **C** — 留言明确给出周一 9:00 到 11:00 的可联系时间。周一中午是更新日程的发送时间。
+
+15. **D** — 留言最后一句说明，他会在通话后整理日期，并在中午前通过邮件发送更新后的时间表。

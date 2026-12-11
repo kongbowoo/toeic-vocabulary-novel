@@ -11,6 +11,8 @@ A bilingual workplace romance for intermediate English learners targeting TOEIC 
 - [03 — Coffee After Work](chapters/chapter-03.md)
 - [04 — The First Challenge](chapters/chapter-04.md)
 - [05 — Working Late Together](chapters/chapter-05.md)
+- [06 — A Weekend Invitation](chapters/chapter-06.md)
+- [07 — A Message After Midnight](chapters/chapter-07.md)
 
 ## Study resources
 
