@@ -14,6 +14,7 @@ A bilingual workplace romance for intermediate English learners targeting TOEIC 
 - [06 — A Weekend Invitation](chapters/chapter-06.md)
 - [07 — A Message After Midnight](chapters/chapter-07.md)
 - [08 — The Long Way to the Bridge](chapters/chapter-08.md)
+- [09 — The Sample on the Table](chapters/chapter-09.md)
 
 ## Study resources
 

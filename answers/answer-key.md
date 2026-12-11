@@ -261,3 +261,35 @@
 14. **A** — 第二句说明西侧步道因维修关闭，紧接着说明经 Maple Street 绕行。
 
 15. **D** — 末句直接说明，如果需要借相机，应在周五下午五点前发邮件。
+
+## [Chapter 09](../exercises/chapter-09-quiz.md)
+
+1. **D** — Please 后接动词原形 verify，verify A against B 表示以 B 为依据核实 A。其余为名词、过去式或过去分词、第三人称单数。
+
+2. **B** — a batch of cartons 表示一批纸箱。条形码、抽屉和相框均不能表示待发运的纸箱批次。
+
+3. **A** — a discrepancy between A and B 表示两项记录不一致。B 是形容词，C 是动词，D 即使作名词也指黏合剂。
+
+4. **C** — ask + 人 + to do，因此用 asked us to send。其余形式缺少正确的不定式结构。
+
+5. **B** — arrived 是过去参照点，封箱先发生，且纸箱是动作承受者，因此用过去完成时的被动结构 had already been sealed。
+
+6. **D** — get written confirmation 表示取得书面确认。written 在这里修饰名词 confirmation，其他选项都是动词词形。
+
+7. **A** — 形容词 defective 修饰 cartons。because 从句解释了具体缺陷。B、C 是名词，D 是副词。
+
+8. **C** — once 引导表示未来的时间从句，此处用一般现在时。主语 the client 为单数，用 approves。
+
+9. **B** — 下一句说明样品标签写十二件而订单要求十件，因此是数量不符。
+
+10. **C** — verify the barcode against the order 指按照订单核实条形码。其他动词表示装箱、发运或揭下。
+
+11. **D** — written approval 意为书面批准，和前文要求暂缓印刷相照应。
+
+12. **A** — 前文要求发送修正校样，补充文件命名要求有助于区分版本。其余三句与邮件任务无关。
+
+13. **C** — 记录开头说明标签写十二件，而订单要求十件。暂停放行的原因是标签数量有误。
+
+14. **A** — 记录明确写 Nina approved the corrected proof at 3:15 p.m.，核对和发运由其他环节或人员完成。
+
+15. **D** — 9:20 是抽查时间，9:45 才是仓库主管放行时间。周一 3:15 与 4:30 分别是校样批准和收到标签的时间。
