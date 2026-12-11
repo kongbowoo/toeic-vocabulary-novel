@@ -13,6 +13,7 @@
 - [第五章：一起加班](chapters/chapter-05.md)
 - [第六章：周末邀约](chapters/chapter-06.md)
 - [第七章：午夜后的消息](chapters/chapter-07.md)
+- [第八章：绕路去桥边](chapters/chapter-08.md)
 
 ## 学习资源
 
