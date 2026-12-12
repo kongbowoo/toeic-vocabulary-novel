@@ -17,12 +17,14 @@ A bilingual workplace romance for intermediate English learners targeting TOEIC 
 - [09 — The Sample on the Table](chapters/chapter-09.md)
 - [10 — A Place for the Photograph](chapters/chapter-10.md)
 - [11 — Bread for Two](chapters/chapter-11.md)
+- [12 — The Space Between Two Pictures](chapters/chapter-12.md)
 
 ## Study resources
 
 - [Vocabulary index](vocabulary/vocabulary-index.md)
 - [Exercises and answers](answers/answer-key.md)
 - [Learning progress](study/progress.md)
+- [Chapters 7–12 review / 第 7–12 章综合复习](study/review-07-12.md)
 
 Planned: 60 chapters, 2,500 distinct vocabulary headwords, with expressions tracked separately. Coverage is a goal, not a verified achievement.
 

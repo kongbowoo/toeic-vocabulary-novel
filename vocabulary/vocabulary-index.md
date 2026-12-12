@@ -1,6 +1,6 @@
 # 词汇索引
 
-435 个独立重点词条（按词头去重，不等于已掌握）。章节列为首次列入重点词表，而非首次在正文出现。
+480 个独立重点词条（按词头去重，不等于已掌握）。章节列为首次列入重点词表，而非首次在正文出现。
 
 | Word | IPA | POS | 中文 | Chapter |
 |---|---|---|---|---|
@@ -456,3 +456,48 @@
 | complaint | kəmˈpleɪnt | n. | 投诉；抱怨 | 11 |
 | perishable | ˈperɪʃəbəl | adj. | 易腐坏的 | 11 |
 | refrigerate | rɪˈfrɪdʒəreɪt | v. | 冷藏 | 11 |
+| badge | bædʒ | n. | 名牌；徽章 | 12 |
+| remark | rɪˈmɑːrk | n. | 讲话；评论 | 12 |
+| directory | dəˈrektəri | n. | 指示牌；名录 | 12 |
+| occupy | ˈɑːkjəpaɪ | v. | 占用；占据 | 12 |
+| folding | ˈfoʊldɪŋ | adj. | 可折叠的 | 12 |
+| stack | stæk | n. | 一摞；一叠 | 12 |
+| panel | ˈpænəl | n. | 展板；面板 | 12 |
+| curator | kjʊˈreɪtər | n. | 策展人；馆藏负责人 | 12 |
+| spotlight | ˈspɑːtlaɪt | n. | 聚光灯 | 12 |
+| caption | ˈkæpʃən | n. | 图片说明；图注 | 12 |
+| surname | ˈsɜːrneɪm | n. | 姓 | 12 |
+| spelling | ˈspelɪŋ | n. | 拼写 | 12 |
+| crop | krɑːp | v. | 裁切图像 | 12 |
+| tape | teɪp | n. | 胶带 | 12 |
+| mount | maʊnt | v. | 固定；安装 | 12 |
+| brief | briːf | adj. | 简短的；简要的 | 12 |
+| blank | blæŋk | adj. | 空白的 | 12 |
+| feedback | ˈfiːdbæk | n. | 反馈 | 12 |
+| cane | keɪn | n. | 手杖；拐杖 | 12 |
+| producer | prəˈduːsər | n. | 制作人；项目制作负责人 | 12 |
+| studio | ˈstuːdioʊ | n. | 工作室；摄影棚 | 12 |
+| paid | peɪd | adj. | 有报酬的；已付款的 | 12 |
+| portfolio | pɔːrtˈfoʊlioʊ | n. | 作品集；投资组合 | 12 |
+| involve | ɪnˈvɑːlv | v. | 涉及；需要 | 12 |
+| shoot | ʃuːt | n. | 拍摄活动 | 12 |
+| closing | ˈkloʊzɪŋ | adj. | 结束时的；闭馆前的 | 12 |
+| admission | ədˈmɪʃən | n. | 入场；入场费 | 12 |
+| restriction | rɪˈstrɪkʃən | n. | 限制；约束 | 12 |
+| exhibitor | ɪɡˈzɪbɪtər | n. | 参展者 | 12 |
+| installer | ɪnˈstɔːlər | n. | 安装人员 | 12 |
+| orientation | ˌɔːriənˈteɪʃən | n. | 方向；情况介绍 | 12 |
+| portrait | ˈpɔːrtrət | n. | 肖像 | 12 |
+| landscape | ˈlændskeɪp | n. | 风景；风景作品 | 12 |
+| resolution | ˌrezəˈluːʃən | n. | 分辨率 | 12 |
+| reproduction | ˌriːprəˈdʌkʃən | n. | 复制；复制品 | 12 |
+| consent | kənˈsent | n. | 同意；许可 | 12 |
+| publicity | pʌbˈlɪsəti | n. | 宣传；公众关注 | 12 |
+| brochure | broʊˈʃʊr | n. | 宣传册；小册子 | 12 |
+| layout | ˈleɪaʊt | n. | 布局；版式 | 12 |
+| aisle | aɪl | n. | 通道；过道 | 12 |
+| teardown | ˈterdaʊn | n. | 撤展；拆除工作 | 12 |
+| oversee | ˌoʊvərˈsiː | v. | 监督；负责 | 12 |
+| participate | pɑːrˈtɪsəpeɪt | v. | 参加；参与 | 12 |
+| endorse | ɪnˈdɔːrs | v. | 公开支持；认可 | 12 |
+| commission | kəˈmɪʃən | v. | 委托制作；委任 | 12 |

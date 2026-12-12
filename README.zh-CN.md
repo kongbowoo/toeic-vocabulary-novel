@@ -17,12 +17,14 @@
 - [第九章：桌上的样品](chapters/chapter-09.md)
 - [第十章：给照片找个位置](chapters/chapter-10.md)
 - [第十一章：两个人的面包](chapters/chapter-11.md)
+- [第十二章：两张照片之间](chapters/chapter-12.md)
 
 ## 学习资源
 
 - [词汇索引](vocabulary/vocabulary-index.md)
 - [练习与答案](answers/answer-key.md)
 - [学习进度](study/progress.md)
+- [Chapters 7–12 review / 第 7–12 章综合复习](study/review-07-12.md)
 
 [60-chapter roadmap / 创作路线](ROADMAP.md)
 
