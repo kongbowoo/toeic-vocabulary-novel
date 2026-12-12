@@ -1,6 +1,6 @@
 # 词汇索引
 
-345 个独立重点词条（按词头去重，不等于已掌握）。章节列为首次列入重点词表，而非首次在正文出现。
+390 个独立重点词条（按词头去重，不等于已掌握）。章节列为首次列入重点词表，而非首次在正文出现。
 
 | Word | IPA | POS | 中文 | Chapter |
 |---|---|---|---|---|
@@ -366,3 +366,48 @@
 | compliance | kəmˈplaɪəns | n. | 合规；遵守 | 9 |
 | release | rɪˈliːs | v. | 放行；发布 | 9 |
 | shipper | ˈʃɪpər | n. | 托运人；发货方 | 9 |
+| shopkeeper | ˈʃɑːpkiːpər | n. | 店主 | 10 |
+| standard | ˈstændərd | adj. | 标准的；常规的 | 10 |
+| shelf | ʃelf | n. | 货架；架子 | 10 |
+| countertop | ˈkaʊntərtɑːp | n. | 柜台台面；操作台面 | 10 |
+| ruler | ˈruːlər | n. | 尺子 | 10 |
+| measure | ˈmeʒər | v. | 测量；尺寸为 | 10 |
+| centimeter | ˈsentəmiːtər | n. | 厘米 | 10 |
+| trim | trɪm | v. | 裁去；修剪 | 10 |
+| oak | oʊk | n. | 橡木；橡树 | 10 |
+| ivory | ˈaɪvəri | adj. | 象牙白色的 | 10 |
+| mat | mæt | n. | 相框卡纸；垫子 | 10 |
+| scratch | skrætʃ | n. | 划痕 | 10 |
+| unopened | ʌnˈoʊpənd | adj. | 未开封的 | 10 |
+| stockroom | ˈstɑːkruːm | n. | 库房；储藏室 | 10 |
+| unwrap | ʌnˈræp | v. | 拆开包装 | 10 |
+| assemble | əˈsembəl | v. | 组装 | 10 |
+| register | ˈredʒɪstər | n. | 收银机；收银台 | 10 |
+| unused | ʌnˈjuːzd | adj. | 未使用的 | 10 |
+| reader | ˈriːdər | n. | 读取器；读者 | 10 |
+| custom | ˈkʌstəm | adj. | 定制的 | 10 |
+| nonrefundable | ˌnɑːnrɪˈfʌndəbəl | adj. | 不退款的 | 10 |
+| faulty | ˈfɔːlti | adj. | 有故障的；有缺陷的 | 10 |
+| wrap | ræp | v. | 包裹 | 10 |
+| layer | ˈleɪər | n. | 层 | 10 |
+| shutter | ˈʃʌtər | n. | 卷帘门；百叶窗；快门 | 10 |
+| level | ˈlevəl | n. | 水平尺；水平 | 10 |
+| retail | ˈriːteɪl | adj. | 零售的 | 10 |
+| retailer | ˈriːteɪlər | n. | 零售商 | 10 |
+| refund | ˈriːfʌnd | n. | 退款 | 10 |
+| exchange | ɪksˈtʃeɪndʒ | n. | 换货；交换 | 10 |
+| policy | ˈpɑːləsi | n. | 政策；规则 | 10 |
+| warranty | ˈwɔːrənti | n. | 保修 | 10 |
+| deposit | dɪˈpɑːzɪt | n. | 订金；押金 | 10 |
+| balance | ˈbæləns | n. | 余款；余额 | 10 |
+| payment | ˈpeɪmənt | n. | 付款；款项 | 10 |
+| merchandise | ˈmɜːrtʃəndaɪs | n. | 商品 | 10 |
+| eligible | ˈelɪdʒəbəl | adj. | 符合条件的 | 10 |
+| qualify | ˈkwɑːləfaɪ | v. | 符合条件 | 10 |
+| restock | ˌriːˈstɑːk | v. | 补货 | 10 |
+| backorder | ˈbækɔːrdər | n. | 缺货待交订单 | 10 |
+| clearance | ˈklɪrəns | n. | 清仓处理 | 10 |
+| voucher | ˈvaʊtʃər | n. | 代金券；凭证 | 10 |
+| reimburse | ˌriːɪmˈbɜːrs | v. | 报销；偿付 | 10 |
+| customize | ˈkʌstəmaɪz | v. | 定制；按需调整 | 10 |
+| cashier | kæˈʃɪr | n. | 收银员 | 10 |

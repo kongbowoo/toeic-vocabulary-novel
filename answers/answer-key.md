@@ -293,3 +293,35 @@
 14. **A** — 记录明确写 Nina approved the corrected proof at 3:15 p.m.，核对和发运由其他环节或人员完成。
 
 15. **D** — 9:20 是抽查时间，9:45 才是仓库主管放行时间。周一 3:15 与 4:30 分别是校样批准和收到标签的时间。
+
+## [Chapter 10](../exercises/chapter-10-quiz.md)
+
+1. **C** — Please 后面接动词原形 measure。measurement 是名词，measured 是过去式或过去分词，measurable 是形容词。
+
+2. **A** — eligible for 后接名词，表示符合某事项的条件。eligible to 后应接动词原形，from 和 with 也不适用于此处。
+
+3. **D** — 按顾客的具体尺寸制作属于定制，所以选 custom。其余选项分别描述缺陷、规格统一或销售方式。
+
+4. **B** — remaining balance 指扣除订金后仍须支付的余款。代金券、保修和收据都不是欠付的款项。
+
+5. **C** — without 是介词，后接动名词 trimming。其余三项不能在此处作介词宾语。
+
+6. **A** — unless 表示“除非”，说明提供购买凭证是店铺办理退款的必要条件。其余连词分别表示原因、让步或时间。
+
+7. **D** — whether 后的间接疑问句使用陈述语序 we have。A 和 B 采用倒装或疑问句形式，C 缺少限定动词。
+
+8. **B** — will 后接动词原形。restock the oak frames 意为给橡木相框补货，与新货到达相呼应。
+
+9. **B** — paid a deposit 表示已预付订金，下一句的 remaining balance 指取货时要付的余款。
+
+10. **D** — remaining balance 表示余款，前文已说明下单时支付了二十美元订金。
+
+11. **A** — eligible for a refund 是“符合退款条件”。unused 和 assembled 描述商品状态，nonrefundable 与后面的 for a refund 无法构成正确搭配。
+
+12. **C** — 邮件确认定制订单的取货和付款事项，结尾补充取货时需要出示的凭证最连贯。其他三句没有回应这笔订单。
+
+13. **A** — 周二第一条消息说明 Lena 请店方把一件标准款橡木相框留到周四。象牙白卡纸是她后来问到的配件。
+
+14. **C** — 店方最后一条消息明确说 the mat can be ready Thursday afternoon。周四 6:00 p.m. 是相框保留的截止时间，指的是另一项安排。
+
+15. **B** — 店方要求如果要加卡纸，请在周三中午前回复。材料中没有在线付款或周五携带照片的要求。
