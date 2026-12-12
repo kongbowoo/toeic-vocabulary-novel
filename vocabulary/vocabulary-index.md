@@ -1,6 +1,6 @@
 # 词汇索引
 
-390 个独立重点词条（按词头去重，不等于已掌握）。章节列为首次列入重点词表，而非首次在正文出现。
+435 个独立重点词条（按词头去重，不等于已掌握）。章节列为首次列入重点词表，而非首次在正文出现。
 
 | Word | IPA | POS | 中文 | Chapter |
 |---|---|---|---|---|
@@ -411,3 +411,48 @@
 | reimburse | ˌriːɪmˈbɜːrs | v. | 报销；偿付 | 10 |
 | customize | ˈkʌstəmaɪz | v. | 定制；按需调整 | 10 |
 | cashier | kæˈʃɪr | n. | 收银员 | 10 |
+| bakery | ˈbeɪkəri | n. | 面包店；烘焙店 | 11 |
+| baker | ˈbeɪkər | n. | 面包师；烘焙师 | 11 |
+| tray | treɪ | n. | 托盘；烤盘 | 11 |
+| roll | roʊl | n. | 小圆面包 | 11 |
+| pastry | ˈpeɪstri | n. | 酥皮点心；糕点 | 11 |
+| apricot | ˈeɪprɪkɑːt | n. | 杏；杏子 | 11 |
+| jam | dʒæm | n. | 果酱 | 11 |
+| loaf | loʊf | n. | 一条面包；一个整面包 | 11 |
+| sourdough | ˈsaʊərdoʊ | n. | 酸种面包；酸面团 | 11 |
+| crisp | krɪsp | adj. | 酥脆的；脆的 | 11 |
+| slice | slaɪs | v. | 切成片 | 11 |
+| serve | sɜːrv | v. | 端上；供应 | 11 |
+| doorbell | ˈdɔːrbel | n. | 门铃 | 11 |
+| brew | bruː | v. | 冲煮咖啡；泡茶 | 11 |
+| filter | ˈfɪltər | n. | 滤纸；滤器 | 11 |
+| jar | dʒɑːr | n. | 罐；广口瓶 | 11 |
+| crooked | ˈkrʊkɪd | adj. | 歪的；不直的 | 11 |
+| refill | ˈriːfɪl | n. | 续杯；补充装 | 11 |
+| submission | səbˈmɪʃən | n. | 提交的材料；投稿 | 11 |
+| sleeve | sliːv | n. | 袖子；套筒 | 11 |
+| embarrassed | ɪmˈbærəst | adj. | 尴尬的；难为情的 | 11 |
+| reception | rɪˈsepʃən | n. | 招待会；接待 | 11 |
+| catering | ˈkeɪtərɪŋ | n. | 餐饮供应；餐饮服务 | 11 |
+| leaflet | ˈliːflət | n. | 传单；宣传单 | 11 |
+| minimum | ˈmɪnɪməm | adj. | 最低的；最少的 | 11 |
+| portion | ˈpɔːrʃən | n. | 一份食物；一部分 | 11 |
+| buffet | bəˈfeɪ | n. | 自助餐 | 11 |
+| refreshment | rɪˈfreʃmənt | n. | 茶点；饮料和点心 | 11 |
+| appetizer | ˈæpətaɪzər | n. | 开胃菜；前菜 | 11 |
+| dessert | dɪˈzɜːrt | n. | 甜点 | 11 |
+| ingredient | ɪnˈɡriːdiənt | n. | 配料；成分 | 11 |
+| dietary | ˈdaɪəteri | adj. | 饮食的；膳食的 | 11 |
+| vegetarian | ˌvedʒəˈteriən | adj. | 素食的 | 11 |
+| allergen | ˈælɚdʒən | n. | 过敏原 | 11 |
+| caterer | ˈkeɪtərər | n. | 餐饮供应商 | 11 |
+| tableware | ˈteɪbəlwer | n. | 餐具 | 11 |
+| napkin | ˈnæpkɪn | n. | 餐巾；餐巾纸 | 11 |
+| utensil | juːˈtensəl | n. | 器具；用具 | 11 |
+| preorder | ˌpriːˈɔːrdər | v. | 预订；提前下单 | 11 |
+| headcount | ˈhedkaʊnt | n. | 人数；人数统计 | 11 |
+| venue | ˈvenjuː | n. | 举办场地 | 11 |
+| host | hoʊst | v. | 主办；招待 | 11 |
+| complaint | kəmˈpleɪnt | n. | 投诉；抱怨 | 11 |
+| perishable | ˈperɪʃəbəl | adj. | 易腐坏的 | 11 |
+| refrigerate | rɪˈfrɪdʒəreɪt | v. | 冷藏 | 11 |

@@ -16,6 +16,7 @@
 - [第八章：绕路去桥边](chapters/chapter-08.md)
 - [第九章：桌上的样品](chapters/chapter-09.md)
 - [第十章：给照片找个位置](chapters/chapter-10.md)
+- [第十一章：两个人的面包](chapters/chapter-11.md)
 
 ## 学习资源
 

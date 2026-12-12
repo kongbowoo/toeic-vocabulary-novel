@@ -16,6 +16,7 @@ A bilingual workplace romance for intermediate English learners targeting TOEIC 
 - [08 — The Long Way to the Bridge](chapters/chapter-08.md)
 - [09 — The Sample on the Table](chapters/chapter-09.md)
 - [10 — A Place for the Photograph](chapters/chapter-10.md)
+- [11 — Bread for Two](chapters/chapter-11.md)
 
 ## Study resources
 
