@@ -517,3 +517,35 @@
 14. **A** — 广播明确说 replacement bus leaves from the west exit。四号站台是列车抵达处。
 
 15. **B** — 广播要求需要无台阶通道的旅客向四号站台工作人员求助。其他情况没有列入该指示。
+
+## [Chapter 17](../exercises/chapter-17-quiz.md)
+
+1. **B** — mock-up 指广告样稿，可在团队继续制作前审阅。其他选项分别指邮资、收件人和一勺的量。
+
+2. **D** — suffix 指附加在文件名尾部的标记。slot 和 parcel 分别是可用位置与包裹，folder 指文件夹。
+
+3. **A** — want someone to do something 表示希望某人做某事，故用 to keep。
+
+4. **C** — postage 指邮寄费用，与 mails the photograph 呼应。其他选项是放置位置、叠加层和键盘。
+
+5. **B** — could have 后接过去分词，buy 的过去分词是 bought。
+
+6. **D** — distinguish A from B 指区分 A 与 B。其余三个动词不能表达该含义。
+
+7. **A** — mailing address 是邮寄地址，与信封语境一致。
+
+8. **C** — slot 可以指可预订的版位，hold a slot until Wednesday 即保留至周三。
+
+9. **B** — _approved 是加在文件名末尾的后缀，用来标识获批版本，故选 suffix。
+
+10. **D** — sort the files by town 指按镇分类，与后面 place them in the matching folders 一致。
+
+11. **C** — permission 是许可。后文列出网站和宣传册两项已获准的用途。
+
+12. **A** — 前文在安排文件上传，确认上传完成是最贴切的收尾。其他选项与邮件无关。
+
+13. **D** — 销售团队首封邮件提出把肖像用于 paid advertisement。网站与宣传册是已有用途。
+
+14. **A** — 摄影师明确请团队暂停广告用途，等拍摄对象看过具体版式并另行同意。
+
+15. **C** — 制作人最后指出十二张获批图片仍在周三中午交付，广告审批不会推迟原定交付。

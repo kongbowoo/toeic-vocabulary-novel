@@ -1,6 +1,6 @@
 # 词汇索引
 
-660 个独立重点词条（按词头去重，不等于已掌握）。章节列为首次列入重点词表，而非首次在正文出现。
+705 个独立重点词条（按词头去重，不等于已掌握）。章节列为首次列入重点词表，而非首次在正文出现。
 
 | Word | IPA | POS | 中文 | Chapter |
 |---|---|---|---|---|
@@ -681,3 +681,48 @@
 | no-show | ˈnoʊ ʃoʊ | n. | 未到场者；预订后未入住 | 16 |
 | itemized | ˈaɪtəmaɪzd | adj. | 逐项列明的 | 16 |
 | reimbursement | ˌriːɪmˈbɜːrsmənt | n. | 报销；偿付 | 16 |
+| honey | ˈhʌni | n. | 蜂蜜 | 17 |
+| grill | ɡrɪl | n. | 烤架；上火烤炉 | 17 |
+| advertisement | ˌædvərˈtaɪzmənt | n. | 广告 | 17 |
+| scan | skæn | n. | 扫描件；扫描 | 17 |
+| mock-up | ˈmɑːk ʌp | n. | 样稿；模型 | 17 |
+| bottom | ˈbɑːtəm | n. | 底部 | 17 |
+| finger | ˈfɪŋɡər | n. | 手指 | 17 |
+| plate | pleɪt | n. | 盘子 | 17 |
+| supplement | ˈsʌpləmənt | n. | 额外费用；补充物 | 17 |
+| rent | rent | v. | 租用；出租 | 17 |
+| space | speɪs | n. | 空间；版面或广告位置 | 17 |
+| slot | slɑːt | n. | 时段；可用位置 | 17 |
+| decide | dɪˈsaɪd | v. | 决定 | 17 |
+| click | klɪk | n. | 咔嗒声；点击 | 17 |
+| keyboard | ˈkiːbɔːrd | n. | 键盘 | 17 |
+| folder | ˈfoʊldər | n. | 文件夹 | 17 |
+| postage | ˈpoʊstɪdʒ | n. | 邮资；邮寄费用 | 17 |
+| sort | sɔːrt | v. | 整理；分类 | 17 |
+| suffix | ˈsʌfɪks | n. | 后缀 | 17 |
+| distinguish | dɪˈstɪŋɡwɪʃ | v. | 区分；辨别 | 17 |
+| amount | əˈmaʊnt | n. | 金额；数量 | 17 |
+| thin | θɪn | adj. | 薄的；瘦的 | 17 |
+| lid | lɪd | n. | 盖子；上盖 | 17 |
+| spoonful | ˈspuːnfʊl | n. | 一勺 | 17 |
+| sweetness | ˈswiːtnəs | n. | 甜味；甜度 | 17 |
+| strip | strɪp | n. | 狭长的一条 | 17 |
+| placement | ˈpleɪsmənt | n. | 版位；放置位置 | 17 |
+| creative | kriˈeɪtɪv | n. | 广告创意素材 | 17 |
+| banner | ˈbænər | n. | 横幅；横幅广告 | 17 |
+| overlay | ˈoʊvərleɪ | n. | 叠加图层 | 17 |
+| extend | ɪkˈstend | v. | 扩大；延长 | 17 |
+| edition | ɪˈdɪʃən | n. | 版次；版本 | 17 |
+| proofread | ˈpruːfriːd | v. | 校对 | 17 |
+| proofing | ˈpruːfɪŋ | n. | 校样检查；打样 | 17 |
+| deliver | dɪˈlɪvər | v. | 交付；递送 | 17 |
+| finalize | ˈfaɪnəlaɪz | v. | 确定最终版本 | 17 |
+| versioning | ˈvɜːrʒənɪŋ | n. | 版本管理 | 17 |
+| naming | ˈneɪmɪŋ | n. | 命名 | 17 |
+| convention | kənˈvenʃən | n. | 惯例；约定 | 17 |
+| hardcopy | ˈhɑːrdkɑːpi | n. | 纸质副本 | 17 |
+| printable | ˈprɪntəbəl | adj. | 可打印的 | 17 |
+| mailing | ˈmeɪlɪŋ | n. | 邮寄；邮寄件 | 17 |
+| addressee | ˌædreˈsiː | n. | 收件人 | 17 |
+| parcel | ˈpɑːrsəl | n. | 包裹 | 17 |
+| courier | ˈkʊriər | n. | 快递员；快递服务 | 17 |

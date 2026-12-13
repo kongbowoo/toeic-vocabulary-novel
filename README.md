@@ -22,6 +22,7 @@ A bilingual workplace romance for intermediate English learners targeting TOEIC 
 - [14 — The Second Run](chapters/chapter-14.md)
 - [15 — Hands in the Frame](chapters/chapter-15.md)
 - [16 — A Seat by the Window](chapters/chapter-16.md)
+- [17 — The Thirteenth Photograph](chapters/chapter-17.md)
 
 ## Study resources
 
