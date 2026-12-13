@@ -19,6 +19,7 @@
 - [第十一章：两个人的面包](chapters/chapter-11.md)
 - [第十二章：两张照片之间](chapters/chapter-12.md)
 - [第十三章：用铅笔写下的日子](chapters/chapter-13.md)
+- [第十四章：第二遍试讲](chapters/chapter-14.md)
 
 ## 学习资源
 
