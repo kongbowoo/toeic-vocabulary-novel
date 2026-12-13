@@ -20,6 +20,7 @@
 - [第十二章：两张照片之间](chapters/chapter-12.md)
 - [第十三章：用铅笔写下的日子](chapters/chapter-13.md)
 - [第十四章：第二遍试讲](chapters/chapter-14.md)
+- [第十五章：画面里的双手](chapters/chapter-15.md)
 
 ## 学习资源
 

@@ -20,6 +20,7 @@ A bilingual workplace romance for intermediate English learners targeting TOEIC 
 - [12 — The Space Between Two Pictures](chapters/chapter-12.md)
 - [13 — The Days in Pencil](chapters/chapter-13.md)
 - [14 — The Second Run](chapters/chapter-14.md)
+- [15 — Hands in the Frame](chapters/chapter-15.md)
 
 ## Study resources
 

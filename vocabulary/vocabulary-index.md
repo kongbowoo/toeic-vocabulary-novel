@@ -1,6 +1,6 @@
 # 词汇索引
 
-570 个独立重点词条（按词头去重，不等于已掌握）。章节列为首次列入重点词表，而非首次在正文出现。
+615 个独立重点词条（按词头去重，不等于已掌握）。章节列为首次列入重点词表，而非首次在正文出现。
 
 | Word | IPA | POS | 中文 | Chapter |
 |---|---|---|---|---|
@@ -591,3 +591,48 @@
 | escalate | ˈeskəleɪt | v. | 上报；提请上级处理 | 14 |
 | designated | ˈdezɪɡneɪtɪd | adj. | 指定的 | 14 |
 | acknowledge | əkˈnɑːlɪdʒ | v. | 确认收到；承认 | 14 |
+| pottery | ˈpɑːtəri | n. | 陶艺；陶器 | 15 |
+| silent | ˈsaɪlənt | adj. | 静音的；无声的 | 15 |
+| backdrop | ˈbækdrɑːp | n. | 背景布；背景 | 15 |
+| stool | stuːl | n. | 凳子 | 15 |
+| assistant | əˈsɪstənt | n. | 助手；助理 | 15 |
+| potter | ˈpɑːtər | n. | 陶艺师 | 15 |
+| wheel | wiːl | n. | 轮子；拉坯机 | 15 |
+| pose | poʊz | n. | 姿势 | 15 |
+| apron | ˈeɪprən | n. | 围裙 | 15 |
+| streak | striːk | v. | 在表面留下条纹或痕迹 | 15 |
+| clay | kleɪ | n. | 黏土；陶土 | 15 |
+| tripod | ˈtraɪpɑːd | n. | 三脚架 | 15 |
+| daylight | ˈdeɪlaɪt | n. | 日光 | 15 |
+| steady | ˈstedi | v. | 使稳住 | 15 |
+| rim | rɪm | n. | 边缘；口沿 | 15 |
+| exposure | ɪkˈspoʊʒər | n. | 曝光；接触 | 15 |
+| crouch | kraʊtʃ | v. | 蹲下 | 15 |
+| fleck | flek | n. | 小斑点；碎屑 | 15 |
+| sharp | ʃɑːrp | adj. | 清晰的；锋利的 | 15 |
+| preview | ˈpriːvjuː | n. | 预览 | 15 |
+| kiln | kɪln | n. | 窑；窑炉 | 15 |
+| clipboard | ˈklɪpbɔːrd | n. | 有夹写字板 | 15 |
+| sitting | ˈsɪtɪŋ | n. | 一次坐拍；一次会议 | 15 |
+| lens | lenz | n. | 镜头；透镜 | 15 |
+| aperture | ˈæpərtʃər | n. | 光圈；孔径 | 15 |
+| diffuser | dɪˈfjuːzər | n. | 柔光器；扩散器 | 15 |
+| focus | ˈfoʊkəs | n. | 焦点；对焦状态 | 15 |
+| angle | ˈæŋɡəl | n. | 角度 | 15 |
+| equipment | ɪˈkwɪpmənt | n. | 设备；器材 | 15 |
+| portable | ˈpɔːrtəbəl | adj. | 便携的 | 15 |
+| adapter | əˈdæptər | n. | 适配器；转接器 | 15 |
+| charger | ˈtʃɑːrdʒər | n. | 充电器 | 15 |
+| storage | ˈstɔːrɪdʒ | n. | 存储；储存空间 | 15 |
+| archive | ˈɑːrkaɪv | v. | 归档；存档 | 15 |
+| thumbnail | ˈθʌmneɪl | n. | 缩略图 | 15 |
+| retouch | ˌriːˈtʌtʃ | v. | 润饰；修图 | 15 |
+| aspect | ˈæspekt | n. | 方面；外观 | 15 |
+| preset | ˈpriːset | n. | 预设；预置设置 | 15 |
+| metadata | ˈmetədeɪtə | n. | 元数据 | 15 |
+| watermark | ˈwɔːtərmɑːrk | n. | 水印 | 15 |
+| publication | ˌpʌblɪˈkeɪʃən | n. | 发布；出版物 | 15 |
+| restrict | rɪˈstrɪkt | v. | 限制 | 15 |
+| retain | rɪˈteɪn | v. | 保留 | 15 |
+| distribution | ˌdɪstrɪˈbjuːʃən | n. | 分发；发行 | 15 |
+| attribution | ˌætrɪˈbjuːʃən | n. | 署名；归属 | 15 |
