@@ -23,6 +23,7 @@ A bilingual workplace romance for intermediate English learners targeting TOEIC 
 - [15 — Hands in the Frame](chapters/chapter-15.md)
 - [16 — A Seat by the Window](chapters/chapter-16.md)
 - [17 — The Thirteenth Photograph](chapters/chapter-17.md)
+- [18 — The Return Address](chapters/chapter-18.md)
 
 ## Study resources
 
@@ -30,6 +31,7 @@ A bilingual workplace romance for intermediate English learners targeting TOEIC 
 - [Exercises and answers](answers/answer-key.md)
 - [Learning progress](study/progress.md)
 - [Chapters 7–12 review / 第 7–12 章综合复习](study/review-07-12.md)
+- [Chapters 13–18 review](study/review-13-18.md)
 
 Planned: 60 chapters, 2,500 distinct vocabulary headwords, with expressions tracked separately. Coverage is a goal, not a verified achievement.
 

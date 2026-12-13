@@ -23,6 +23,7 @@
 - [第十五章：画面里的双手](chapters/chapter-15.md)
 - [第十六章：靠窗的座位](chapters/chapter-16.md)
 - [第十七章：第十三张照片](chapters/chapter-17.md)
+- [第十八章：寄件地址](chapters/chapter-18.md)
 
 ## 学习资源
 
@@ -30,6 +31,7 @@
 - [练习与答案](answers/answer-key.md)
 - [学习进度](study/progress.md)
 - [Chapters 7–12 review / 第 7–12 章综合复习](study/review-07-12.md)
+- [第 13–18 章综合复习](study/review-13-18.md)
 
 [60-chapter roadmap / 创作路线](ROADMAP.md)
 
