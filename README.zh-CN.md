@@ -24,6 +24,7 @@
 - [第十六章：靠窗的座位](chapters/chapter-16.md)
 - [第十七章：第十三张照片](chapters/chapter-17.md)
 - [第十八章：寄件地址](chapters/chapter-18.md)
+- [第十九章：空白的一栏](chapters/chapter-19.md)
 
 ## 学习资源
 

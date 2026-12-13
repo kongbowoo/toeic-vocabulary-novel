@@ -24,6 +24,7 @@ A bilingual workplace romance for intermediate English learners targeting TOEIC 
 - [16 — A Seat by the Window](chapters/chapter-16.md)
 - [17 — The Thirteenth Photograph](chapters/chapter-17.md)
 - [18 — The Return Address](chapters/chapter-18.md)
+- [19 — The Empty Column](chapters/chapter-19.md)
 
 ## Study resources
 

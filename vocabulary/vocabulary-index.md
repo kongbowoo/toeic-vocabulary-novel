@@ -1,6 +1,6 @@
 # 词汇索引
 
-750 个独立重点词条（按词头去重，不等于已掌握）。章节列为首次列入重点词表，而非首次在正文出现。
+795 个独立重点词条（按词头去重，不等于已掌握）。章节列为首次列入重点词表，而非首次在正文出现。
 
 | Word | IPA | POS | 中文 | Chapter |
 |---|---|---|---|---|
@@ -771,3 +771,48 @@
 | forwarding | ˈfɔːrwərdɪŋ | n. | 转寄；转发 | 18 |
 | undeliverable | ˌʌndɪˈlɪvərəbəl | adj. | 无法投递的 | 18 |
 | trace | treɪs | v. | 追查；追踪 | 18 |
+| director | dəˈrektər | n. | 总监；主管 | 19 |
+| freeze | friːz | v. | 冻结；暂停 | 19 |
+| spending | ˈspendɪŋ | n. | 支出；开支 | 19 |
+| quarter | ˈkwɔːrtər | n. | 季度；四分之一 | 19 |
+| management | ˈmænɪdʒmənt | n. | 管理层；管理 | 19 |
+| merger | ˈmɜːrdʒər | n. | 合并 | 19 |
+| regional | ˈriːdʒənəl | adj. | 区域的；地区的 | 19 |
+| reporting | rɪˈpɔːrtɪŋ | n. | 汇报；报告工作 | 19 |
+| column | ˈkɑːləm | n. | 列；栏 | 19 |
+| individual | ˌɪndɪˈvɪdʒuəl | adj. | 个别的；个人的 | 19 |
+| role | roʊl | n. | 角色；岗位 | 19 |
+| willing | ˈwɪlɪŋ | adj. | 愿意的 | 19 |
+| local | ˈloʊkəl | adj. | 本地的 | 19 |
+| application | ˌæplɪˈkeɪʃən | n. | 申请；申请表 | 19 |
+| temporary | ˈtempəreri | adj. | 临时的 | 19 |
+| allowance | əˈlaʊəns | n. | 补贴；津贴 | 19 |
+| expected | ɪkˈspektɪd | adj. | 预期的 | 19 |
+| opportunity | ˌɑːpərˈtuːnəti | n. | 机会 | 19 |
+| remove | rɪˈmuːv | v. | 移去；删去 | 19 |
+| record | ˈrekərd | n. | 记录 | 19 |
+| sorting | ˈsɔːrtɪŋ | n. | 分拣；排序 | 19 |
+| restructure | ˌriːˈstrʌktʃər | v. | 重组；改组 | 19 |
+| reorganization | riːˌɔːrɡənəˈzeɪʃən | n. | 重组；重新组织 | 19 |
+| redeploy | ˌriːdɪˈplɔɪ | v. | 重新调配；调岗 | 19 |
+| relocation | ˌriːloʊˈkeɪʃən | n. | 搬迁；异地调动 | 19 |
+| permanent | ˈpɜːrmənənt | adj. | 长期的；永久的 | 19 |
+| interim | ˈɪntərɪm | adj. | 过渡期的；临时的 | 19 |
+| consultation | ˌkɑːnsəlˈteɪʃən | n. | 磋商；征询意见 | 19 |
+| eligibility | ˌelɪdʒəˈbɪləti | n. | 资格；符合条件 | 19 |
+| candidate | ˈkændɪdət | n. | 候选人 | 19 |
+| shortlist | ˈʃɔːrtlɪst | n. | 候选名单；入围名单 | 19 |
+| interview | ˈɪntərvjuː | n. | 面试；访谈 | 19 |
+| preference | ˈprefərəns | n. | 偏好；意向 | 19 |
+| provisionally | prəˈvɪʒənəli | adv. | 暂定地 | 19 |
+| criteria | kraɪˈtɪriə | n. | 标准（criterion 的复数） | 19 |
+| stipend | ˈstaɪpend | n. | 定额津贴 | 19 |
+| subsidize | ˈsʌbsɪdaɪz | v. | 补贴 | 19 |
+| commuting | kəˈmjuːtɪŋ | n. | 通勤 | 19 |
+| applicant | ˈæplɪkənt | n. | 申请人 | 19 |
+| allocation | ˌæləˈkeɪʃən | n. | 分配；划拨的份额 | 19 |
+| duty | ˈduːti | n. | 职责；任务 | 19 |
+| transferable | trænsˈfɜːrəbəl | adj. | 可迁移的；可转移的 | 19 |
+| seniority | ˌsiːniˈɔːrəti | n. | 资历；职级 | 19 |
+| incumbent | ɪnˈkʌmbənt | n. | 现任人员 | 19 |
+| secondment | sɪˈkɑːndmənt | n. | 借调；临时外派 | 19 |

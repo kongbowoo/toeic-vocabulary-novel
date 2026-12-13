@@ -581,3 +581,35 @@
 14. **C** — Nadia 写的是 send June's print by tracked mail。其余方式没有列出。
 
 15. **D** — 财务说明工作室已直接支付酒店费用，因此发票和报销申请都不应再列该项。项目费与火车票上发票，邮寄费用另走报销。
+
+## [Chapter 19](../exercises/chapter-19-quiz.md)
+
+1. **C** — reduce 后需要名词或名词性成分。spending 表示开支，符合客户冻结预算的语境。
+
+2. **A** — merger 指合并，与 combine two teams 相呼应。其他选项分别是邮编、津贴、面试。
+
+3. **B** — 间接疑问采用陈述语序 you would be。would be willing to consider 表示愿意考虑。
+
+4. **D** — 六个月的明确期限支持 temporary。permanent 指长期，eligible 指符合条件，indefinite 表示没有确定的截止时间。
+
+5. **B** — by Friday 表示最迟在周五提交。until 通常表示状态或活动持续至某时点。
+
+6. **C** — requires relocation 表示需要搬迁。此处需要表示搬迁这一事项的名词，复数不符合单次派驻语境，后两项为动词形式。
+
+7. **A** — vacancies 是空缺岗位，与 two positions are open 一致。另三项指合并、季度或记录。
+
+8. **D** — travel allowance 表示用于差旅支出的补贴。其余三项不表示款项。
+
+9. **A** — 下文说两个团队将合成一组，故提出的是 merger。
+
+10. **C** — state your preference 表示说明自己的意向。其他动词不符合句中搭配。
+
+11. **D** — by next Friday 说明最迟提交时间。其余词不能在此处引出截止日期。
+
+12. **B** — 该邮件说明团队合并和员工填报意向，后续确认面谈时间承接流程。
+
+13. **C** — 通知明确说区域派驻含差旅补贴，本地规划岗不含补贴。
+
+14. **A** — 通知要求附至少两项现有职责的例子。其余材料未被要求。
+
+15. **D** — 通知明确写入围申请人将于下周二收到联系。周五中午是申请截止时间。
