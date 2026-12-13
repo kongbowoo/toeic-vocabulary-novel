@@ -1,6 +1,6 @@
 # 词汇索引
 
-615 个独立重点词条（按词头去重，不等于已掌握）。章节列为首次列入重点词表，而非首次在正文出现。
+660 个独立重点词条（按词头去重，不等于已掌握）。章节列为首次列入重点词表，而非首次在正文出现。
 
 | Word | IPA | POS | 中文 | Chapter |
 |---|---|---|---|---|
@@ -636,3 +636,48 @@
 | retain | rɪˈteɪn | v. | 保留 | 15 |
 | distribution | ˌdɪstrɪˈbjuːʃən | n. | 分发；发行 | 15 |
 | attribution | ˌætrɪˈbjuːʃən | n. | 署名；归属 | 15 |
+| carriage | ˈkærɪdʒ | n. | 火车车厢 | 16 |
+| reference | ˈrefərəns | n. | 编号；参考信息 | 16 |
+| check-in | ˈtʃek ɪn | n. | 入住登记；登机手续 | 16 |
+| announcement | əˈnaʊnsmənt | n. | 公告；广播通知 | 16 |
+| terminate | ˈtɜːrməneɪt | v. | 终止；结束运行 | 16 |
+| signal | ˈsɪɡnəl | n. | 信号；信号装置 | 16 |
+| fault | fɔːlt | n. | 故障；过失 | 16 |
+| stretch | stretʃ | n. | 一段；一片 | 16 |
+| onward | ˈɑːnwərd | adj. | 继续向前的；后续的 | 16 |
+| lobby | ˈlɑːbi | n. | 大堂；大厅 | 16 |
+| clerk | klɜːrk | n. | 柜员；办事员 | 16 |
+| exactly | ɪɡˈzæktli | adv. | 完全一致地；恰好 | 16 |
+| attendant | əˈtendənt | n. | 服务员；值勤人员 | 16 |
+| footbridge | ˈfʊtbrɪdʒ | n. | 人行桥；天桥 | 16 |
+| connection | kəˈnekʃən | n. | 接驳班次；连接 | 16 |
+| exit | ˈeɡzɪt | n. | 出口 | 16 |
+| stair | ster | n. | 一级台阶（楼梯通常用复数） | 16 |
+| settle | ˈsetəl | v. | 结清；解决 | 16 |
+| incidental | ˌɪnsɪˈdentəl | adj. | 附带的；额外产生的 | 16 |
+| checkout | ˈtʃekaʊt | n. | 退房；结账 | 16 |
+| reflection | rɪˈflekʃən | n. | 倒影；映像 | 16 |
+| petrol | ˈpetrəl | n. | 汽油（英式） | 16 |
+| walkway | ˈwɔːkweɪ | n. | 人行走道 | 16 |
+| freezer | ˈfriːzər | n. | 冷冻柜；冷冻室 | 16 |
+| frozen | ˈfroʊzən | adj. | 冰冻的；冷冻的 | 16 |
+| delay | dɪˈleɪ | n. | 延误；延迟 | 16 |
+| diversion | daɪˈvɜːrʒən | n. | 改道；绕行 | 16 |
+| disembark | ˌdɪsɪmˈbɑːrk | v. | 下车；下船 | 16 |
+| ticketing | ˈtɪkətɪŋ | n. | 售票；票务 | 16 |
+| conductor | kənˈdʌktər | n. | 列车乘务员；指挥 | 16 |
+| luggage | ˈlʌɡɪdʒ | n. | 行李（不可数） | 16 |
+| overhead | ˌoʊvərˈhed | adj. | 头顶上方的 | 16 |
+| compartment | kəmˈpɑːrtmənt | n. | 隔间；分隔空间 | 16 |
+| vacancy | ˈveɪkənsi | n. | 空房；空缺 | 16 |
+| occupant | ˈɑːkjəpənt | n. | 住客；使用者 | 16 |
+| prepay | ˌpriːˈpeɪ | v. | 预付 | 16 |
+| surcharge | ˈsɜːrtʃɑːrdʒ | n. | 附加费 | 16 |
+| linen | ˈlɪnɪn | n. | 床单、毛巾等布制用品 | 16 |
+| amenity | əˈmenəti | n. | 便利设施；配套服务 | 16 |
+| keycard | ˈkiːkɑːrd | n. | 房卡；门禁卡 | 16 |
+| concierge | ˌkɑːnsiˈerʒ | n. | 礼宾员；礼宾服务台 | 16 |
+| refundable | rɪˈfʌndəbəl | adj. | 可退款的 | 16 |
+| no-show | ˈnoʊ ʃoʊ | n. | 未到场者；预订后未入住 | 16 |
+| itemized | ˈaɪtəmaɪzd | adj. | 逐项列明的 | 16 |
+| reimbursement | ˌriːɪmˈbɜːrsmənt | n. | 报销；偿付 | 16 |
