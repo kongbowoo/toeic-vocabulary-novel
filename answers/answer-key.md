@@ -389,3 +389,35 @@
 14. **A** — 策展人明确写到想在访客入场前与 Emma 一起核对说明卡。发宣传册和调整灯光都未分派给 Emma。
 
 15. **D** — 邮件写明 Doors open at 3:45 p.m.。2:30 是预计结束布置的时间，3:15 是核对说明卡的时间，4:00 是开幕致辞。
+
+## [Chapter 13](../exercises/chapter-13-quiz.md)
+
+1. **C** — be 动词后用形容词 tentative，表示暂定。A 是副词，B 和 D 都表示安排已经明确，与 may change 矛盾。
+
+2. **A** — Please 后接动词原形 specify，表示明确说明日期。B 是形容词，C 是名词，D 是过去式或过去分词。
+
+3. **D** — reimburse someone for an expense 表示报销已垫付的费用。其他动词分别表示预订、排练和选择。
+
+4. **B** — provided that 表明确认出行安排是接下项目的前提。A、C 后不能这样接完整从句，D 表让步，不符合 first 指出的先决关系。
+
+5. **D** — ask someone to do something 表示请某人做某事，因此用 to submit。
+
+6. **A** — scheduling conflict 是日程冲突。credit、invoice 和 receipt 都与这里的档期问题无关。
+
+7. **C** — flat rate 表示按约定范围收固定费用。hourly 以小时计价，tentative 表暂定，billable 表可计费。
+
+8. **D** — due 表示须在某时间前交付，与 by noon 搭配。其余三个词都不能表示到期。
+
+9. **B** — 下文涉及列车和住宿，因此添附的资料是出行行程表 itinerary。calendar 指一般日历，另外两项分别指选片和彩排。
+
+10. **C** — reimburse someone for the fare 表示为对方报销票款。其他动词均不表达报销。
+
+11. **A** — one round of edits 表示一轮修改，是费用包含的工作量。
+
+12. **D** — 邮件在确认出行和工作安排，结尾询问周日档期有助于落实项目。其余句子与这封邮件的目的无关。
+
+13. **C** — Nadia 在首封邮件中明确询问能否加交三张肖像。最后一封才解释追加工作没有获批。
+
+14. **A** — 摄影师说 it would cost an extra $90，表明费用会增加。
+
+15. **B** — Nadia 最后要求保留原定十二张，交付仍按原方案在周三中午。周四是追加三张时的备选时间。

@@ -18,6 +18,7 @@
 - [第十章：给照片找个位置](chapters/chapter-10.md)
 - [第十一章：两个人的面包](chapters/chapter-11.md)
 - [第十二章：两张照片之间](chapters/chapter-12.md)
+- [第十三章：用铅笔写下的日子](chapters/chapter-13.md)
 
 ## 学习资源
 

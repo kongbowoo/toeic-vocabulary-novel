@@ -1,6 +1,6 @@
 # 词汇索引
 
-480 个独立重点词条（按词头去重，不等于已掌握）。章节列为首次列入重点词表，而非首次在正文出现。
+525 个独立重点词条（按词头去重，不等于已掌握）。章节列为首次列入重点词表，而非首次在正文出现。
 
 | Word | IPA | POS | 中文 | Chapter |
 |---|---|---|---|---|
@@ -501,3 +501,48 @@
 | participate | pɑːrˈtɪsəpeɪt | v. | 参加；参与 | 12 |
 | endorse | ɪnˈdɔːrs | v. | 公开支持；认可 | 12 |
 | commission | kəˈmɪʃən | v. | 委托制作；委任 | 12 |
+| proposal | prəˈpoʊzəl | n. | 方案；提案 | 13 |
+| booking | ˈbʊkɪŋ | n. | 预订 | 13 |
+| editing | ˈedɪtɪŋ | n. | 编辑；修图 | 13 |
+| responsible | rɪˈspɑːnsəbəl | adj. | 负责的 | 13 |
+| weekday | ˈwiːkdeɪ | n. | 工作日 | 13 |
+| leave | liːv | n. | 休假；假期 | 13 |
+| cover | ˈkʌvər | v. | 代班；接手工作 | 13 |
+| itinerary | aɪˈtɪnəreri | n. | 行程表 | 13 |
+| tentative | ˈtentətɪv | adj. | 暂定的 | 13 |
+| reserve | rɪˈzɜːrv | v. | 预订；保留 | 13 |
+| accommodation | əˌkɑːməˈdeɪʃən | n. | 住宿 | 13 |
+| presentation | ˌprezənˈteɪʃən | n. | 演示；汇报 | 13 |
+| rehearsal | rɪˈhɜːrsəl | n. | 彩排；排练 | 13 |
+| accept | əkˈsept | v. | 接受 | 13 |
+| flat | flæt | adj. | 固定的；统一的 | 13 |
+| rate | reɪt | n. | 费率；收费标准 | 13 |
+| extra | ˈekstrə | adv. | 额外地；另行 | 13 |
+| round | raʊnd | n. | 一轮；一回合 | 13 |
+| hotel | hoʊˈtel | n. | 酒店 | 13 |
+| due | duː | adj. | 到期的；预定应交的 | 13 |
+| selection | sɪˈlekʃən | n. | 选择；选出的一组作品 | 13 |
+| provided | prəˈvaɪdɪd | conj. | 前提是；只要 | 13 |
+| arrangement | əˈreɪndʒmənt | n. | 安排 | 13 |
+| specify | ˈspesəfaɪ | v. | 明确说明；指定 | 13 |
+| aloud | əˈlaʊd | adv. | 出声地 | 13 |
+| calendar | ˈkælɪndər | n. | 日历；日程表 | 13 |
+| freelance | ˈfriːlæns | adj. | 自由职业的 | 13 |
+| contractor | ˈkɑːntræktər | n. | 承包方；独立服务提供者 | 13 |
+| unavailable | ˌʌnəˈveɪləbəl | adj. | 没空的；无法获得的 | 13 |
+| conflict | ˈkɑːnflɪkt | n. | 冲突 | 13 |
+| respective | rɪˈspektɪv | adj. | 各自的；分别的 | 13 |
+| deliverable | dɪˈlɪvərəbəl | n. | 交付成果 | 13 |
+| amendment | əˈmendmənt | n. | 修订；修订条款 | 13 |
+| usage | ˈjuːsɪdʒ | n. | 使用；用法 | 13 |
+| license | ˈlaɪsəns | n. | 许可证；使用授权 | 13 |
+| credit | ˈkredɪt | n. | 署名；认可 | 13 |
+| invoice | ˈɪnvɔɪs | n. | 发票；付款账单 | 13 |
+| billable | ˈbɪləbəl | adj. | 可计费的 | 13 |
+| installment | ɪnˈstɔːlmənt | n. | 分期付款中的一期 | 13 |
+| cancellation | ˌkænsəˈleɪʃən | n. | 取消 | 13 |
+| incur | ɪnˈkɜːr | v. | 产生费用；招致 | 13 |
+| contingency | kənˈtɪndʒənsi | n. | 意外情况；应急安排 | 13 |
+| itemize | ˈaɪtəmaɪz | v. | 逐项列出 | 13 |
+| overlap | ˌoʊvərˈlæp | v. | 重叠；部分同时发生 | 13 |
+| authorize | ˈɔːθəraɪz | v. | 授权；批准 | 13 |
