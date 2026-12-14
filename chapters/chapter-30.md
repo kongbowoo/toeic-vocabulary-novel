@@ -294,4 +294,4 @@ Daniel 看着她，等她把话说完。她没有要补充的。下午仍由她�
 - 完成[本章练习](../exercises/chapter-30-quiz.md)，再核对[答案与逐题解析](../answers/answer-key.md#chapter-30)。
 - 完成[第25～30章综合复习](../study/review-25-30.md)。
 
-[← Chapter 29](chapter-29.md) · [学习进度](../study/progress.md)
+[← Chapter 29](chapter-29.md) · [学习进度](../study/progress.md) · [Chapter 31 →](chapter-31.md)

@@ -36,6 +36,7 @@ A bilingual workplace romance for intermediate English learners targeting TOEIC 
 - [Chapter 28 — A Place in the Window](chapters/chapter-28.md)
 - [Chapter 29 — The Temporary Stop](chapters/chapter-29.md)
 - [Chapter 30 — What We Can Confirm](chapters/chapter-30.md)
+- [Chapter 31 — Through the Doorway](chapters/chapter-31.md)
 
 ## Study resources
 
