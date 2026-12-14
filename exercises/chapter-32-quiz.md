@@ -13,7 +13,7 @@
 
 **2. The parts are in stock now, ___ we still need to inspect the bicycle before giving a collection time.**
 
-- A. although
+- A. despite
 - B. while to
 - C. but
 - D. because of

@@ -38,6 +38,7 @@ A bilingual workplace romance for intermediate English learners targeting TOEIC 
 - [Chapter 30 — What We Can Confirm](chapters/chapter-30.md)
 - [Chapter 31 — Through the Doorway](chapters/chapter-31.md)
 - [Chapter 32 — What the Notice Said](chapters/chapter-32.md)
+- [Chapter 33 — An Extra Pair of Hands](chapters/chapter-33.md)
 
 ## Study resources
 

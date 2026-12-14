@@ -284,4 +284,4 @@ Emma 回家后看了眼手机。店主发来了最终文案，另有一条修改
 - 用 **as far as** 指明一段步道的开放范围。
 - 完成[本章练习](../exercises/chapter-32-quiz.md)，再核对[答案与逐题解析](../answers/answer-key.md#chapter-32)。
 
-[← Chapter 31](chapter-31.md) · [学习进度](../study/progress.md)
+[← Chapter 31](chapter-31.md) · [学习进度](../study/progress.md) · [Chapter 33 →](chapter-33.md)

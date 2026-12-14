@@ -1,6 +1,6 @@
 # 词汇索引
 
-1380 个独立重点词条（按词头去重，不等于已掌握）。章节列为首次列入重点词表，而非首次在正文出现。
+1425 个独立重点词条（按词头去重，不等于已掌握）。章节列为首次列入重点词表，而非首次在正文出现。
 
 | Word | IPA | POS | 中文 | Chapter |
 |---|---|---|---|---|
@@ -1401,3 +1401,48 @@
 | stock replenishment | ˈstɑːk rɪˌplenɪʃmənt | n. | 库存补充 | 32 |
 | sales inquiry | ˈseɪlz ˌɪnkwəri | n. | 销售咨询 | 32 |
 | stairway | ˈsterweɪ | n. | 楼梯；阶梯通道 | 32 |
+| delivery note | dɪˈlɪvəri noʊt | n. | 交付说明；送货单 | 33 |
+| peel back | ˌpiːl ˈbæk | phr. v. | 揭开；撕开一角 | 33 |
+| digit | ˈdɪdʒɪt | n. | 数字；数位 | 33 |
+| holder | ˈhoʊldər | n. | 支架；托架 | 33 |
+| intake form | ˈɪnteɪk fɔːrm | n. | 接收登记表 | 33 |
+| tag | tæɡ | n. | 标签；吊牌 | 33 |
+| series | ˈsɪriːz | n. | 一系列；一组 | 33 |
+| extra pair of hands | ˌekstrə per əv ˈhændz | n. phr. | 额外的帮手 | 33 |
+| take on | ˌteɪk ˈɑːn | phr. v. | 接下；承担 | 33 |
+| sign off on | ˌsaɪn ˈɔːf ɑːn | phr. v. | 正式确认；签核 | 33 |
+| order confirmation | ˈɔːrdər ˌkɑːnfərˈmeɪʃən | n. | 订单确认 | 33 |
+| task breakdown | ˈtæsk ˌbreɪkdaʊn | n. | 任务分解；任务明细 | 33 |
+| tape over | ˌteɪp ˈoʊvər | v. phr. | 用胶带盖住 | 33 |
+| proofing copy | ˈpruːfɪŋ ˌkɑːpi | n. | 审校副本 | 33 |
+| delivery package | dɪˈlɪvəri ˌpækɪdʒ | n. | 交付文件包 | 33 |
+| phone-friendly | ˈfoʊn ˌfrendli | adj. | 适合手机查看的 | 33 |
+| print specifications | ˈprɪnt ˌspesəfəˈkeɪʃənz | n. pl. | 印刷规格 | 33 |
+| proofreading | ˈpruːfˌriːdɪŋ | n. | 校对 | 33 |
+| export preset | ˈekspɔːrt ˌpriːset | n. | 导出预设 | 33 |
+| distribution channel | ˌdɪstrəˈbjuːʃən ˌtʃænəl | n. | 分发渠道 | 33 |
+| visual brief | ˈvɪʒuəl briːf | n. | 视觉需求简报 | 33 |
+| service list | ˈsɜːrvɪs lɪst | n. | 服务清单 | 33 |
+| project proposal | ˈprɑːdʒekt prəˌpoʊzəl | n. | 项目提案 | 33 |
+| shoot list | ˈʃuːt lɪst | n. | 拍摄清单 | 33 |
+| production schedule | prəˈdʌkʃən ˌskedʒuːl | n. | 制作进度表 | 33 |
+| work allocation | ˈwɜːrk ˌæləˈkeɪʃən | n. | 工作分配 | 33 |
+| workload estimate | ˈwɜːrkloʊd ˌestəmət | n. | 工作量估计 | 33 |
+| on-location | ˌɑːn loʊˈkeɪʃən | adj. | 在外景地的；实地的 | 33 |
+| branch visit | ˈbræntʃ ˌvɪzɪt | n. | 分部到访；到访分部 | 33 |
+| staff coverage | ˈstæf ˌkʌvərɪdʒ | n. | 人员值守安排 | 33 |
+| remote participation | rɪˈmoʊt pɑːrˌtɪsəˈpeɪʃən | n. | 远程参与 | 33 |
+| proposed arrangement | prəˈpoʊzd əˌreɪndʒmənt | n. | 拟议安排 | 33 |
+| review brief | rɪˈvjuː briːf | n. | 评审简报 | 33 |
+| customer intake | ˈkʌstəmər ˌɪnteɪk | n. | 接待登记；收件登记 | 33 |
+| claim ticket | ˈkleɪm ˌtɪkɪt | n. | 领取凭证 | 33 |
+| job reference | dʒɑːb ˈrefərəns | n. | 工单编号 | 33 |
+| estimated cost | ˈestəmeɪtɪd kɔːst | n. | 预计费用 | 33 |
+| customer copy | ˈkʌstəmər ˌkɑːpi | n. | 客户联 | 33 |
+| replacement component | rɪˈpleɪsmənt kəmˌpoʊnənt | n. | 替换部件 | 33 |
+| repair approval | rɪˈper əˌpruːvəl | n. | 维修批准 | 33 |
+| call-back | ˈkɔːl bæk | n. | 回电 | 33 |
+| completion notice | kəmˈpliːʃən ˌnoʊtɪs | n. | 完工通知 | 33 |
+| property tag | ˈprɑːpərti tæɡ | n. | 物品识别标签 | 33 |
+| site survey | ˈsaɪt ˌsɜːrveɪ | n. | 现场勘察 | 33 |
+| assist on a shoot | əˈsɪst ɑːn ə ʃuːt | v. phr. | 协助拍摄 | 33 |
