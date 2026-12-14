@@ -1,6 +1,6 @@
 # Chapter 25 — The Empty Stool
 
-![Emma waits at her kitchen table beside Daniel's empty stool](../assets/images/chapter-25.jpg)
+![Emma stands beside two bowls of soup and an empty stool](../assets/images/chapter-25.jpg)
 
 ## 01. Story
 

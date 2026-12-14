@@ -1,6 +1,6 @@
 # Chapter 15 — Hands in the Frame
 
-![Emma talks with a potter before taking her portrait in the ceramics studio](../assets/images/chapter-15.jpg)
+![Emma crouches with her camera as June shapes a bowl on the pottery wheel](../assets/images/chapter-15.jpg)
 
 ## 01. Story
 

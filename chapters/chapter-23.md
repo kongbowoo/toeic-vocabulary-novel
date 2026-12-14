@@ -1,6 +1,6 @@
 # Chapter 23 — In Writing
 
-![Emma and Priya talk in the agency break room after the decisions arrive](../assets/images/chapter-23.jpg)
+![Emma pauses in the break room doorway while Priya fills a cup](../assets/images/chapter-23.jpg)
 
 ## 01. Story
 

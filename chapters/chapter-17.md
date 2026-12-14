@@ -1,6 +1,6 @@
 # Chapter 17 — The Thirteenth Photograph
 
-![Emma reviews the final selection while Daniel prepares toast and honey](../assets/images/chapter-17.jpg)
+![Daniel prepares toast at the kitchen counter while Emma reviews photographs at the table](../assets/images/chapter-17.jpg)
 
 ## 01. Story
 

@@ -1,6 +1,6 @@
 # Chapter 24 — Seven Twelve
 
-![Emma hands Daniel a bakery bag on the platform before his first commute](../assets/images/chapter-24.jpg)
+![Emma hands Daniel a bakery bag as he boards the morning train](../assets/images/chapter-24.jpg)
 
 ## 01. Story
 

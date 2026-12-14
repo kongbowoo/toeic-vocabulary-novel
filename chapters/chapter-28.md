@@ -1,6 +1,6 @@
 # Chapter 28 — A Place in the Window
 
-![Emma and the shop owner examine a photograph beside the bicycle shop window](../assets/images/chapter-28.jpg)
+![A cyclist pauses at the bicycle shop window while Emma looks on from the pavement](../assets/images/chapter-28.jpg)
 
 ## 01. Story
 

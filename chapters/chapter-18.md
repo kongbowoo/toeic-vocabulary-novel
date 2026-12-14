@@ -1,6 +1,6 @@
 # Chapter 18 — The Return Address
 
-![Emma addresses the envelope while Daniel holds June's photograph](../assets/images/chapter-18.jpg)
+![A postal clerk weighs Emma’s envelope while Daniel waits by the door](../assets/images/chapter-18.jpg)
 
 ## 01. Story
 

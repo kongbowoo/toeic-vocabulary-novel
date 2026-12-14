@@ -1,6 +1,6 @@
 # Chapter 16 — A Seat by the Window
 
-![Emma sits by a train window on her way to the Sunday shoot](../assets/images/chapter-16.jpg)
+![Emma checks her phone in a nearly empty train carriage, with her camera case beside her](../assets/images/chapter-16.jpg)
 
 ## 01. Story
 

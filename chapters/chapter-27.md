@@ -1,6 +1,6 @@
 # Chapter 27 — Until Closing
 
-![Emma and Daniel share bread at a bakery table before closing](../assets/images/chapter-27.jpg)
+![Emma slides a bag of bread toward Daniel while the baker moves sacks of flour](../assets/images/chapter-27.jpg)
 
 ## 01. Story
 

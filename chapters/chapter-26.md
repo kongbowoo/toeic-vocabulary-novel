@@ -1,6 +1,6 @@
 # Chapter 26 — Through the Shop Window
 
-![Emma checks a photographic proof at the bicycle shop window](../assets/images/chapter-26.jpg)
+![Emma checks the proof from the pavement while the shop owner tapes it to the window](../assets/images/chapter-26.jpg)
 
 ## 01. Story
 
