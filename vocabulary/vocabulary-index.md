@@ -1,6 +1,6 @@
 # 词汇索引
 
-1155 个独立重点词条（按词头去重，不等于已掌握）。章节列为首次列入重点词表，而非首次在正文出现。
+1200 个独立重点词条（按词头去重，不等于已掌握）。章节列为首次列入重点词表，而非首次在正文出现。
 
 | Word | IPA | POS | 中文 | Chapter |
 |---|---|---|---|---|
@@ -1176,3 +1176,48 @@
 | food storage | ˈfuːd ˌstɔːrɪdʒ | n. | 食品储存 | 27 |
 | lot traceability | ˈlɑːt ˌtreɪsəˈbɪləti | n. | 批次可追溯性 | 27 |
 | proof of delivery | ˌpruːf əv dɪˈlɪvəri | n. | 交付凭证；签收证明 | 27 |
+| dust rag | ˈdʌst ræɡ | n. | 抹布 | 28 |
+| neighborhood association | ˈneɪbərhʊd əˌsoʊsiˈeɪʃən | n. | 社区协会 | 28 |
+| street fair | ˈstriːt fer | n. | 街头集市 | 28 |
+| reproduce | ˌriːprəˈduːs | v. | 复制；翻印 | 28 |
+| full-size | ˈfʊl saɪz | adj. | 原尺寸的；足尺寸的 | 28 |
+| pedal | ˈpedl | n. | 踏板 | 28 |
+| digital version | ˈdɪdʒɪtl ˈvɜːrʒən | n. | 电子版 | 28 |
+| license fee | ˈlaɪsəns fiː | n. | 许可费 | 28 |
+| licensor | ˈlaɪsənsər | n. | 许可方 | 28 |
+| licensee | ˌlaɪsənˈsiː | n. | 被许可方 | 28 |
+| nonexclusive | ˌnɑːnɪkˈskluːsɪv | adj. | 非独占的 | 28 |
+| copyright holder | ˈkɑːpiraɪt ˌhoʊldər | n. | 著作权人 | 28 |
+| rights clearance | ˈraɪts ˌklɪrəns | n. | 权利核清与许可办理 | 28 |
+| promotional use | prəˈmoʊʃənəl juːs | n. | 宣传用途 | 28 |
+| intended use | ɪnˈtendɪd juːs | n. | 预定用途 | 28 |
+| print edition | ˈprɪnt ɪˌdɪʃən | n. | 印刷版 | 28 |
+| reproduction rights | ˌriːprəˈdʌkʃən raɪts | n. pl. | 复制权 | 28 |
+| image library | ˈɪmɪdʒ ˌlaɪbreri | n. | 图库 | 28 |
+| source file | ˈsɔːrs faɪl | n. | 源文件 | 28 |
+| file transfer | ˈfaɪl ˌtrænsfɜːr | n. | 文件传输 | 28 |
+| download link | ˈdaʊnloʊd lɪŋk | n. | 下载链接 | 28 |
+| reusable | ˌriːˈjuːzəbəl | adj. | 可重复使用的 | 28 |
+| outreach | ˈaʊtriːtʃ | n. | 对外联络；公共推广 | 28 |
+| neighborhood-wide | ˈneɪbərhʊd waɪd | adj. | 覆盖整个社区的 | 28 |
+| organizing committee | ˈɔːrɡənaɪzɪŋ kəˌmɪti | n. | 组织委员会 | 28 |
+| publicity material | pʌbˈlɪsəti məˌtɪriəl | n. | 宣传材料 | 28 |
+| handout | ˈhændaʊt | n. | 分发的印刷资料 | 28 |
+| giveaway | ˈɡɪvəweɪ | n. | 赠品 | 28 |
+| prospectus | prəˈspektəs | n. | 活动或项目说明书；简章 | 28 |
+| flat fee | ˈflæt fiː | n. | 固定费用 | 28 |
+| itemized quote | ˈaɪtəmaɪzd kwoʊt | n. | 分项报价 | 28 |
+| time limit | ˈtaɪm ˌlɪmɪt | n. | 时限 | 28 |
+| territory | ˈterətɔːri | n. | 地区；适用地域 | 28 |
+| withdrawal | wɪðˈdrɔːəl | n. | 撤回 | 28 |
+| adjacent | əˈdʒeɪsənt | adj. | 邻近的；紧挨的 | 28 |
+| overprint | ˌoʊvərˈprɪnt | v. | 套印；在既有印迹上加印 | 28 |
+| mailer | ˈmeɪlər | n. | 邮寄宣传品 | 28 |
+| lookbook | ˈlʊkbʊk | n. | 风格图册 | 28 |
+| file naming | ˈfaɪl ˌneɪmɪŋ | n. | 文件命名 | 28 |
+| contact sheet | ˈkɑːntækt ʃiːt | n. | 照片小样总览 | 28 |
+| media kit | ˈmiːdiə kɪt | n. | 媒体资料包 | 28 |
+| cover art | ˈkʌvər ɑːrt | n. | 封面图 | 28 |
+| visual asset | ˈvɪʒuəl ˈæset | n. | 视觉素材 | 28 |
+| limited circulation | ˈlɪmɪtɪd ˌsɜːrkjəˈleɪʃən | n. | 限量发行；有限范围传阅 | 28 |
+| permission form | pərˈmɪʃən fɔːrm | n. | 许可表；同意书 | 28 |

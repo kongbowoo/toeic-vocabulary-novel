@@ -33,6 +33,7 @@ A bilingual workplace romance for intermediate English learners targeting TOEIC 
 - [25 — The Empty Stool](chapters/chapter-25.md)
 - [Chapter 26 — Through the Shop Window](chapters/chapter-26.md)
 - [Chapter 27 — Until Closing](chapters/chapter-27.md)
+- [Chapter 28 — A Place in the Window](chapters/chapter-28.md)
 
 ## Study resources
 

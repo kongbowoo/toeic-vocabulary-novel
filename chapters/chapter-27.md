@@ -293,4 +293,4 @@ Daniel 拿出手机。她以为他要往日历里记些什么。他看了眼屏�
 - 分别用 **Could you...** 和 **Please confirm when...** 向供应商询问补送时间。
 - 完成[本章练习](../exercises/chapter-27-quiz.md)，再核对[答案与逐题解析](../answers/answer-key.md#chapter-27)。
 
-[← Chapter 26](chapter-26.md) · [学习进度](../study/progress.md)
+[← Chapter 26](chapter-26.md) · [学习进度](../study/progress.md) · [Chapter 28 →](chapter-28.md)
