@@ -30,6 +30,7 @@
 - [第二十二章：第二个问题](chapters/chapter-22.md)
 - [第二十三章：写下来](chapters/chapter-23.md)
 - [第二十四章：七点十二分](chapters/chapter-24.md)
+- [第二十五章：空着的凳子](chapters/chapter-25.md)
 
 ## 学习资源
 
