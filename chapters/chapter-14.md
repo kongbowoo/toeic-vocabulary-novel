@@ -54,37 +54,37 @@ Emma sat down in the client's chair. “Go ahead.”
 
 ## 02. Chinese Translation
 
-周一上午十一点，Nadia 确认工作室会承担住宿费用。最后一场拍摄仍安排在周日，十二张修好的肖像要在拍摄后的周三交付。最终选片由 Nadia 本人确认。邮件末尾，她请 Emma 安排好休假后，确认两个工作日的拍摄档期。
+周一上午十一点，娜迪娅确认工作室会承担住宿费用。最后一场拍摄仍安排在周日，十二张修好的肖像要在拍摄后的周三交付。最终选片由娜迪娅本人确认。邮件末尾，她请艾玛安排好休假后，确认两个工作日的拍摄档期。
 
-Emma 打印出日期，带进会议室。Daniel 已经提前到了，正把电脑接上投影仪。白板上，客户名称下面有人写了“第一次试讲”。离正式演示还有几周。今天他们会用初版幻灯片练习回答客户可能在 Emma 休假期间提出的问题。她希望接电话的人能给出更具体的答复，而不是只说“等 Emma 回来，我问问她”。
+艾玛打印出日期，带进会议室。丹尼尔已经提前到了，正把电脑接上投影仪。白板上，客户名称下面有人写了“第一次试讲”。离正式演示还有几周。今天他们会用初版幻灯片练习回答客户可能在艾玛休假期间提出的问题。她希望接电话的人能给出更具体的答复，而不是只说“等艾玛回来，我问问她”。
 
-“正式演示我会在。”她对 Daniel 说，“我需要的是那两个上午有人接手。如果客户在我不在的时候提出修改，得有人清楚哪些数字能动。”
+“正式演示我会在。”她对丹尼尔说，“我需要的是那两个上午有人接手。如果客户在我不在的时候提出修改，得有人清楚哪些数字能动。”
 
-第一页幻灯片是新品上市的预测。Emma 根据三个镇的订单做出了预测，但页面上只显示了总数。Daniel 在演讲者备注里拟了一段说明。他读出声来，读到一半停住了。
+第一页幻灯片是新品上市的预测。艾玛根据三个镇的订单做出了预测，但页面上只显示了总数。丹尼尔在演讲者备注里拟了一段说明。他读出声来，读到一半停住了。
 
 “数字我能照着念，”他说，“但我解释不了为什么这次的总数比上一次低。”
 
-Emma 拿起记号笔画了三个框。第一笔订单缩减了，另外两笔没变。她把新数量写进第一个框，然后把笔递给 Daniel。
+艾玛拿起记号笔画了三个框。第一笔订单缩减了，另外两笔没变。她把新数量写进第一个框，然后把笔递给丹尼尔。
 
 “客户要是问起来，你会怎么说？”
 
-Daniel 在新数量旁写下原来的数量。“我会从这里讲起。”
+丹尼尔在新数量旁写下原来的数量。“我会从这里讲起。”
 
-他们又试讲了一遍开场。这回 Emma 坐在椅子上没动。Daniel 点过标题页，在预测那页停住。他简短解释了一下，随后指错了纸质表格上的行。Emma 像客户那样举了举手。Daniel 低头找到正确的一行，接着讲了下去。
+他们又试讲了一遍开场。这回艾玛坐在椅子上没动。丹尼尔点过标题页，在预测那页停住。他简短解释了一下，随后指错了纸质表格上的行。艾玛像客户那样举了举手。丹尼尔低头找到正确的一行，接着讲了下去。
 
-到了六点，团队其他人都回家了。投影仪旁放着两只纸杯，其中一杯还是满的。Daniel 主动说那两个上午的客户电话都可以由他来接。Emma 看了眼日程表，用手盖住第一个日期。
+到了六点，团队其他人都回家了。投影仪旁放着两只纸杯，其中一杯还是满的。丹尼尔主动说那两个上午的客户电话都可以由他来接。艾玛看了眼日程表，用手盖住第一个日期。
 
 “那天上午你自己也有评审会。”她说。
 
 “我可以改时间。”
 
-“可以。也可以问问 Priya 能不能接第一个上午。她本来就在核对订单。”
+“可以。也可以问问普丽娅能不能接第一个上午。她本来就在核对订单。”
 
 他看着自己的日历。她话还没说完，他刚才就差点打开日历改时间。“第二个上午我来。”他说。
 
-他们做了张交接单，写上两个上午各自的联系人、修订后的预测链接，还注明价格如有变动，必须由客户经理批准。Emma 打算第二天一早问 Priya。然后，她把纸翻过来，在一角画了个小方框。
+他们做了张交接单，写上两个上午各自的联系人、修订后的预测链接，还注明价格如有变动，必须由客户经理批准。艾玛打算第二天一早问普丽娅。然后，她把纸翻过来，在一角画了个小方框。
 
-“那是什么？”Daniel 问。
+“那是什么？”丹尼尔问。
 
 “周日早餐。这个不上办公室的日历。”
 
@@ -92,7 +92,7 @@ Daniel 在新数量旁写下原来的数量。“我会从这里讲起。”
 
 “是啊。我说的是回来之后那个。”
 
-Daniel 把空杯拿去扔掉。他回来时，Emma 正站在白板旁看那三个框，像是第一次见到它们。
+丹尼尔把空杯拿去扔掉。他回来时，艾玛正站在白板旁看那三个框，像是第一次见到它们。
 
 “再讲一遍开场吧。”她说，“我来问第一笔订单的事。”
 
@@ -100,7 +100,7 @@ Daniel 把空杯拿去扔掉。他回来时，Emma 正站在白板旁看那三�
 
 “准备好了吗？”他问。
 
-Emma 在给客户留的椅子上坐下。“开始吧。”
+艾玛在给客户留的椅子上坐下。“开始吧。”
 
 ## 03. New Vocabulary
 
@@ -165,7 +165,7 @@ Emma 在给客户留的椅子上坐下。“开始吧。”
 | figure | Check the figures before the meeting. | 会前核对数据。 |
 | slide | The first slide shows the forecast. | 第一页幻灯片展示预测。 |
 | total | The new total is lower. | 新总数更低。 |
-| explanation | Daniel prepared a short explanation. | Daniel 准备了一段简短说明。 |
+| explanation | Daniel prepared a short explanation. | 丹尼尔准备了一段简短说明。 |
 | speaker | Give the speaker five minutes for questions. | 给发言人留五分钟回答问题。 |
 | halfway | She paused halfway through the rehearsal. | 她排练到一半停住了。 |
 | marker | Use a marker to circle the total. | 用记号笔圈出总数。 |
@@ -174,15 +174,15 @@ Emma 在给客户留的椅子上坐下。“开始吧。”
 | title | The title appears on the first slide. | 标题出现在第一页幻灯片上。 |
 | row | Point to the first row of the table. | 指出表格的第一行。 |
 | handover | The handover takes place on Thursday. | 交接安排在周四。 |
-| account | Priya looks after the account when Emma is away. | Emma 不在时，Priya 负责这个客户。 |
+| account | Priya looks after the account when Emma is away. | 艾玛不在时，普丽娅负责这个客户。 |
 | bin | Put the empty cup in the bin. | 把空杯扔进垃圾桶。 |
 | fold | Fold the sheet along the dotted line. | 沿虚线折叠纸张。 |
-| backup | Daniel is the backup for client calls. | Daniel 是接听客户电话的后备人员。 |
+| backup | Daniel is the backup for client calls. | 丹尼尔是接听客户电话的后备人员。 |
 | handoff | We need a clear handoff between teams. | 团队之间需要明确交接。 |
 | transition | Add a transition between the two slides. | 在两页幻灯片之间加一句过渡。 |
 | agenda | The forecast is first on the agenda. | 预测是议程的第一项。 |
 | briefing | There will be a short briefing before the meeting. | 会议开始前会有一场简短的情况通报。 |
-| facilitate | Priya will facilitate the discussion. | Priya 将主持讨论。 |
+| facilitate | Priya will facilitate the discussion. | 普丽娅将主持讨论。 |
 | coordinator | Ask the coordinator to confirm the schedule. | 请协调员确认日程。 |
 | participant | Each participant received a copy of the agenda. | 每位参与者都收到一份议程。 |
 | attendee | Send the slides to all attendees. | 把幻灯片发给所有出席者。 |
@@ -297,7 +297,7 @@ Emma 在给客户留的椅子上坐下。“开始吧。”
 
 ### had been about to 表示刚要采取的动作
 
-*He had been about to open it and make the change before she finished speaking.* **be about to + 动词原形** 表示马上要做某事。这里用 **had been** 回顾 Daniel 刚才差点开始的动作。拓展：*I had been about to send the old file when Priya called.*（Priya 打来电话时，我刚要发出旧文件。）
+*He had been about to open it and make the change before she finished speaking.* **be about to + 动词原形** 表示马上要做某事。这里用 **had been** 回顾丹尼尔刚才差点开始的动作。拓展：*I had been about to send the old file when Priya called.*（普丽娅打来电话时，我刚要发出旧文件。）
 
 ### so 表示预期结果
 
@@ -316,7 +316,7 @@ Emma 在给客户留的椅子上坐下。“开始吧。”
 
 ## 11. Study Checklist
 
-- 不看译文，复述 Emma 要交接哪些工作，Daniel 最后答应接手哪个上午。
+- 不看译文，复述艾玛要交接哪些工作，丹尼尔最后答应接手哪个上午。
 - 用 **coverage**、**handover sheet** 和 **approval** 写一段三句交接消息。
 - 用 **which** 改写 *Which figures can we change?*，句首用 *Could you explain …?*
 - 完成[本章练习](../exercises/chapter-14-quiz.md)，再核对[答案与逐题解析](../answers/answer-key.md#chapter-14)。

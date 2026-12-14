@@ -46,53 +46,57 @@ Emma turned around and smiled.
 
 There was something warm and genuine about her smile.
 
-Daniel had no idea that this simple introduction would change his life.
+Daniel reached for the extra sheet in the printer tray. Emma took it first and folded it so only the heading showed. It was an exhibition entry form, with the submission deadline circled twice.
+
+“First day?” she asked. “I'll show you which printer sends your work to the right floor. I only just learned which tray sends mine downstairs.”
 
 ## 02. Chinese Translation
 
 星期一，上午8:30。
 
-Daniel Carter 站在 Global Trade Solutions 公司那座气派的玻璃大楼前。
+丹尼尔·卡特站在环球贸易解决方案公司公司那座气派的玻璃大楼前。
 
 这是他在这家公司工作的第一天，他既兴奋又紧张。
 
-大学毕业后，Daniel 曾在一家小型营销机构工作了三年。上个月，他收到 Global Trade Solutions 发来的一份很有吸引力的工作邀请。这是一家专门从事进出口服务的国际公司。
+大学毕业后，丹尼尔曾在一家小型营销机构工作了三年。上个月，他收到环球贸易解决方案公司发来的一份很有吸引力的工作邀请。这是一家专门从事进出口服务的国际公司。
 
 在接受这个职位之前，他仔细审阅了劳动合同。
 
 “早上好，请问有什么可以帮您？”一位面带友好笑容的前台接待员问道。
 
-“早上好。我叫 Daniel Carter。我和人力资源部的 Taylor 女士有一个预约。”
+“早上好。我叫丹尼尔·卡特。我和人力资源部的泰勒女士有一个预约。”
 
 “当然可以。请填写这份登记表，然后在等候区就座。她马上就来。”
 
-Daniel 填好了表格，并将它交给前台接待员。
+丹尼尔填好了表格，并将它交给前台接待员。
 
 几分钟后，一位女士向他走来。
 
-“你好，Daniel。我是 Sophie Taylor，人力资源经理。欢迎加入 Global Trade Solutions。”
+“你好，丹尼尔。我是索菲·泰勒，人力资源经理。欢迎加入环球贸易解决方案公司。”
 
 “谢谢。我很高兴来到这里。”
 
-Sophie 带他参观办公室，并向他介绍了几位同事。
+索菲带他参观办公室，并向他介绍了几位同事。
 
 “这里是我们的市场营销部。你将与国际销售团队密切合作。”
 
-Daniel 点了点头，环顾四周。
+丹尼尔点了点头，环顾四周。
 
 走廊尽头，一位年轻女士正在打印机旁整理文件。
 
-“Daniel，我想向你介绍 Emma Wilson。她是我们经验最丰富的市场营销专员之一。”
+“丹尼尔，我想向你介绍艾玛·威尔逊。她是我们经验最丰富的市场营销专员之一。”
 
-Emma 转过身，微笑着说道：
+艾玛转过身，微笑着说道：
 
-“很高兴认识你，Daniel。欢迎加入我们！”
+“很高兴认识你，丹尼尔。欢迎加入我们！”
 
 “我也很高兴认识你。”
 
 她的笑容有一种温暖而真诚的感觉。
 
-Daniel 完全没有想到，这次简单的介绍竟然会改变他的人生。
+丹尼尔伸手去拿打印机托盘里多出来的那张纸。艾玛先一步拿起来，折得只露出标题。那是一张摄影展报名表，截止日期被圈了两遍。
+
+“第一天上班？”她问，“我带你认认哪台打印机能把你的文件送到对的楼层。我也是刚知道，自己的文件为什么总跑到楼下。”
 
 ## 03. New Vocabulary
 
@@ -181,7 +185,7 @@ Welcome aboard! 欢迎加入团队。I look forward to working with you. 期待�
 ### 一般过去时与过去完成时
 
 Last month, he received an attractive job offer. 上个月他收到工作邀请。明确过去时间用一般过去时。
-Daniel had worked for a small agency for three years. Daniel 此前在小机构工作了三年。had + 过去分词表示过去时间点之前的动作。
+丹尼尔 had worked for a small agency for three years. 丹尼尔此前在小机构工作了三年。had + 过去分词表示过去时间点之前的动作。
 By the time I arrived, the meeting had started. 我到达时会议已经开始。
 
 ### 现在完成时
@@ -197,15 +201,15 @@ The contract will be signed tomorrow. 合同明天将签署。
 
 Receptionist: Do you have an appointment? 您有预约吗？
 
-Daniel: Yes, with the HR manager. 是的，与人力资源经理有预约。
+丹尼尔: Yes, with the HR manager. 是的，与人力资源经理有预约。
 
 Receptionist: Please complete this registration form. 请填写登记表。
 
-Daniel: Where should I sign? 我应该在哪里签字？
+丹尼尔: Where should I sign? 我应该在哪里签字？
 
 Receptionist: At the bottom of the form. 在表格底部。
 
-Daniel: Thank you for your assistance. 感谢您的帮助。
+丹尼尔: Thank you for your assistance. 感谢您的帮助。
 
 ## 11. Study Checklist
 

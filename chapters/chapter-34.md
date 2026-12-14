@@ -20,27 +20,35 @@ He sent Emma a message at five, asking if she still needed an extra pair of hand
 
 He replied that he would know by lunch on Tuesday. He would tell her then, so she could ask the shop assistant if necessary. Emma wrote the assistant’s name in the margin of her notes and went back to the fee. She wanted a clear price for the three images, and a clear place to stop if the owner decided he did not need more.
 
-At seven, she sent the proposal. The owner replied that the scope looked right but asked if the appointment could be moved forward by half an hour. Emma checked the first bus and the time it took the shop to open the roller door. Then she wrote back that she could arrive at eight thirty on Thursday if the work area was clear. She put the phone on the table beside her pencil. The proposal was still waiting for approval, but the evening was hers.
+At seven, she sent the proposal. The owner replied that the scope looked right but asked if the appointment could be moved forward by half an hour. Emma checked the first bus and the time it took the shop to open the roller door. Then she wrote back that she could arrive at eight thirty on Thursday if the work area was clear. She put the phone on the table beside her pencil. The proposal was still waiting for approval when another message arrived. This one was from the mechanic. It contained a screenshot of a sponsored post advertising free repairs, with a photograph of his hand on the wheel. The cut on his thumb was visible even in the small image.
+
+*Is this the one I said you could print?* he had written.
+
+Emma zoomed in on the logo. Anderson Retail Group. She set the phone beside the proposal and reached for the folder with the written approval.
 
 ## 02. Chinese Translation
 
-周一临近中午，自行车店老板把答应发来的清单发给了 Emma。清单上列了六项服务，他希望把照片用在三个地方：橱窗、纸质价目表和店铺网站。Emma 周末拟过方案，数量和费用留了空。现在她才意识到，自己一直按一次短时间到店来估算。六项服务分别拍摄会更久，尤其是师傅需要在两单维修之间停下来配合时。
+周一临近中午，自行车店老板把答应发来的清单发给了艾玛。清单上列了六项服务，他希望把照片用在三个地方：橱窗、纸质价目表和店铺网站。艾玛周末拟过方案，数量和费用留了空。现在她才意识到，自己一直按一次短时间到店来估算。六项服务分别拍摄会更久，尤其是师傅需要在两单维修之间停下来配合时。
 
-她打电话问店里最先需要哪几张照片。老板选了三个题材：检查刹车、补胎，以及一辆待领取的自行车。其余三个等店里看过第一批照片再定。Emma 建议把它们列为可选的第二阶段。老板请她午饭后带几张参考照片来店里，一起确定每张图要表现什么。
+她打电话问店里最先需要哪几张照片。老板选了三个题材：检查刹车、补胎，以及一辆待领取的自行车。其余三个等店里看过第一批照片再定。艾玛建议把它们列为可选的第二阶段。老板请她午饭后带几张参考照片来店里，一起确定每张图要表现什么。
 
-在店里，老板腾出了柜台的一端。Emma 把三张照片排成一行。第一张里，一块抹布贴着链条。第二张里，师傅把车轮举到与工作台齐平，指向刹车。第三张拍的是工具托盘旁的轴承。店主点了点中间那张。他喜欢这种近景，但问拍待取车的那张照片能不能留出位置加一句简短说明。他说顾客常问修好的自行车在哪儿取。这张图除了可以宣传服务，还能指路。
+在店里，老板腾出了柜台的一端。艾玛把三张照片排成一行。第一张里，一块抹布贴着链条。第二张里，师傅把车轮举到与工作台齐平，指向刹车。第三张拍的是工具托盘旁的轴承。店主点了点中间那张。他喜欢这种近景，但问拍待取车的那张照片能不能留出位置加一句简短说明。他说顾客常问修好的自行车在哪儿取。这张图除了可以宣传服务，还能指路。
 
-Emma 拿出铅笔，记下通知要放的位置、照片的尺寸，以及哪些文字由老板提供。网站需要更宽的裁切比例，但可以用同一张原图。她会交付三张成品，每张另附一个网站版本。费用包含一轮审阅。如果店里要再拍一次，或者增加某项可选服务，她会在开始额外工作前先报价。
+艾玛拿出铅笔，记下通知要放的位置、照片的尺寸，以及哪些文字由老板提供。网站需要更宽的裁切比例，但可以用同一张原图。她会交付三张成品，每张另附一个网站版本。费用包含一轮审阅。如果店里要再拍一次，或者增加某项可选服务，她会在开始额外工作前先报价。
 
-在公司，Daniel 带着提纲参加了人员安排会议。他把接下来的两次评审拆成两类事项：数据问题可以开视频会解决，产品演示则需要实物样品和一位现场人员。经理同意让区域负责人主持现场演示，Daniel 远程参会负责数据。他请区域负责人确认有没有时间准备。等她答复时，他没有订车票。
+在公司，丹尼尔带着提纲参加了人员安排会议。他把接下来的两次评审拆成两类事项：数据问题可以开视频会解决，产品演示则需要实物样品和一位现场人员。经理同意让区域负责人主持现场演示，丹尼尔远程参会负责数据。他请区域负责人确认有没有时间准备。等她答复时，他没有订车票。
 
-五点，Daniel 发消息问 Emma 店里那边还缺不缺人搭把手。她正坐在厨房的凳子上，拿下午的笔记核对方案。第一次拍摄，她和修车师傅两个人就能做。但拍待领取的自行车时，可以请人在画面外扶住门。
+五点，丹尼尔发消息问艾玛店里那边还缺不缺人搭把手。她正坐在厨房的凳子上，拿下午的笔记核对方案。第一次拍摄，她和修车师傅两个人就能做。但拍待领取的自行车时，可以请人在画面外扶住门。
 
 “周四早上能来二十分钟吗？”她写道，“前提是你那边的评审已经定了。”
 
-他回说周二午饭前就能知道，到时会告诉她。这样万一来不了，她还来得及请店员帮忙。Emma 把店员的名字写在笔记页边，继续算费用。她想把三张照片的价格写清楚，也想让老板如果决定不再继续，知道做到哪一步就可以结束。
+他回说周二午饭前就能知道，到时会告诉她。这样万一来不了，她还来得及请店员帮忙。艾玛把店员的名字写在笔记页边，继续算费用。她想把三张照片的价格写清楚，也想让老板如果决定不再继续，知道做到哪一步就可以结束。
 
-七点，她发出了方案。老板回说范围合适，但问能不能把预约提前半小时。Emma 查了头班车，也想了想店里拉开卷帘门要多久。随后她回复，只要工作区清空，她周四八点半可以到。她把手机放在桌上，搁在铅笔旁。方案还在等确认，但这个晚上归她自己。
+七点，她发出了方案。老板回说范围合适，但问能不能把预约提前半小时。艾玛查了头班车，也想了想店里拉开卷帘门要多久。随后她回复，只要工作区清空，她周四八点半可以到。她把手机放在桌上，搁在铅笔旁。方案还在等确认，又来了一条消息，这次是修车师傅发的。截图里，一条赞助推广帖正宣传免费维修，配图就是他扶着车轮的那张。图虽然小，拇指上那道口子仍看得清。
+
+“这是我说可以印的那张吗？”师傅问。
+
+艾玛把标志放大。安德森零售集团。她把手机放到方案旁边，伸手去拿存着书面许可的文件夹。
 
 ## 03. New Vocabulary
 

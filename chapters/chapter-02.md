@@ -64,59 +64,59 @@ For Daniel, it was more than just a business partnership. It was the beginning o
 
 星期二，上午9:15。
 
-Daniel 比平时更早来到办公室。他希望给新同事们留下一个好印象。
+丹尼尔比平时更早来到办公室。他希望给新同事们留下一个好印象。
 
-当他正在查看电子邮件时，Sophie Taylor 来到了他的办公桌旁。
+当他正在查看电子邮件时，索菲·泰勒来到了他的办公桌旁。
 
-“早上好，Daniel。你昨天的第一天工作怎么样？”
+“早上好，丹尼尔。你昨天的第一天工作怎么样？”
 
 “非常棒，谢谢。大家都非常热情。”
 
 “那就好。我有一项重要任务要交给你。”
 
-Daniel 感兴趣地抬起头。
+丹尼尔感兴趣地抬起头。
 
 “公司正计划在欧洲市场推出一款新产品。我们需要有人协调营销活动，并与海外合作伙伴沟通。”
 
 “听起来很令人兴奋。我很乐意帮忙。”
 
-“太好了。你将和 Emma 一起负责这个项目。她在国际市场营销方面拥有丰富的经验。”
+“太好了。你将和艾玛一起负责这个项目。她在国际市场营销方面拥有丰富的经验。”
 
-就在这时，Emma 拿着一台笔记本电脑和几份文件走进办公室。
+就在这时，艾玛拿着一台笔记本电脑和几份文件走进办公室。
 
 “早上好！我听说我们将成为项目搭档了。”
 
-Daniel 笑了笑。
+丹尼尔笑了笑。
 
 “是的。希望我不会犯太多错误。”
 
-Emma 笑了起来。
+艾玛笑了起来。
 
 “别担心。我们一起解决所有问题。”
 
-Sophie 将一份项目提案递给他们。
+索菲将一份项目提案递给他们。
 
 “初步截止日期是下个月底。不过，我们需要制定一份详细的时间表，并在星期五之前提交一份初步预算。”
 
-Emma 仔细审阅了文件。
+艾玛仔细审阅了文件。
 
 “开始之前，我想安排一次与销售部的会议。我们应该讨论目标受众、预期需求和促销策略。”
 
-Daniel 回答道：“同意。我会联系销售经理，并确认每个人是否有时间参加。”
+丹尼尔回答道：“同意。我会联系销售经理，并确认每个人是否有时间参加。”
 
 “很好。我来准备演示文稿，并整理相关信息。”
 
 接下来一个小时，他们讨论了各自的职责，并分配了任务。
 
-Daniel 对 Emma 的职业素养印象深刻。她做事有条理、充满自信，而且总是愿意倾听别人的建议。
+丹尼尔对艾玛的职业素养印象深刻。她做事有条理、充满自信，而且总是愿意倾听别人的建议。
 
 会议结束后，他们一起走回办公桌。
 
-“你愿意和我一起吃午饭吗？”Daniel 问道。
+“你愿意和我一起吃午饭吗？”丹尼尔问道。
 
 “当然可以。街对面有一家不错的咖啡馆。”
 
-对 Daniel 来说，这不仅仅是一次商务合作。一段意想不到的故事，正在悄然开始。
+对丹尼尔来说，这不仅仅是一次商务合作。一段意想不到的故事，正在悄然开始。
 
 ## 03. New Vocabulary
 
@@ -182,9 +182,9 @@ Daniel 对 Emma 的职业素养印象深刻。她做事有条理、充满自信�
 
 正文：colleague (new colleagues), review (reviewed the document), department (sales department), organize (organize the relevant information), impressive 的词族 impressed（词族复习，不计作词头复现）。
 
-补充情景：The experienced specialist introduced Daniel to a colleague. They reviewed his position and employment contract, then organized an appointment with the department manager. The agency specializes in import and export services. Daniel felt excited, not nervous, about the attractive opportunity.
+补充情景：The experienced specialist introduced 丹尼尔 to a colleague. They reviewed his position and employment contract, then organized an appointment with the department manager. The agency specializes in import and export services. 丹尼尔 felt excited, not nervous, about the attractive opportunity.
 
-经验丰富的专员将 Daniel 介绍给同事。他们审阅了他的职位和劳动合同，然后安排与部门经理会面。这家机构专门从事进出口服务。Daniel 对这个有吸引力的机会感到兴奋，而非紧张。
+经验丰富的专员将丹尼尔介绍给同事。他们审阅了他的职位和劳动合同，然后安排与部门经理会面。这家机构专门从事进出口服务。丹尼尔对这个有吸引力的机会感到兴奋，而非紧张。
 
 ## 06. Collocations
 
@@ -206,7 +206,7 @@ assign / assignment；impress / impression / impressive；coordinate / coordinat
 
 ### 将来进行时
 
-You'll be working with Emma. 你将与 Emma 共事。will be + V-ing 表示未来安排或某时正在进行的动作。
+You'll be working with 艾玛. 你将与艾玛共事。will be + V-ing 表示未来安排或某时正在进行的动作。
 We'll be meeting the client tomorrow. 我们明天将与客户会面。
 
 ### Would like to
@@ -221,17 +221,17 @@ I'll review the report before I submit it. 提交前我会审阅报告。
 
 ## 10. Business Dialogue
 
-Daniel: Have you prepared the preliminary budget? 你准备好初步预算了吗？
+丹尼尔: Have you prepared the preliminary budget? 你准备好初步预算了吗？
 
-Emma: Yes. I've divided the expenses into three categories. 是的，我把费用分成了三个类别。
+艾玛: Yes. I've divided the expenses into three categories. 是的，我把费用分成了三个类别。
 
-Daniel: Excellent. We need to submit the proposal by Friday. 太好了，我们需要在星期五之前提交提案。
+丹尼尔: Excellent. We need to submit the proposal by Friday. 太好了，我们需要在星期五之前提交提案。
 
-Emma: I'll review the figures once more before sending it. 发送之前我会再核对一遍数据。
+艾玛: I'll review the figures once more before sending it. 发送之前我会再核对一遍数据。
 
-Daniel: Thanks. Your suggestions are always helpful. 谢谢，你的建议总是很有帮助。
+丹尼尔: Thanks. Your suggestions are always helpful. 谢谢，你的建议总是很有帮助。
 
-Emma: You're welcome. That's what partners are for! 不客气，这就是合作伙伴的意义！
+艾玛: You're welcome. That's what partners are for! 不客气，这就是合作伙伴的意义！
 
 ## 11. Study Checklist
 

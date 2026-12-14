@@ -22,7 +22,7 @@ Emma had her own reply to send before lunch. The mechanic had looked at the mock
 
 The association had corrected the route map. It showed Bridge Street and gave directions from the usual stop. Emma checked the attachment against the notice once more. She then sent a quotation for three hundred printed copies, with the scope written on a separate line. The digital version could use the drawing the organizer had mentioned on Saturday. She attached a small preview and said she would send the print file once the association confirmed the terms.
 
-At lunchtime, the organizer replied. They could use the drawing online and would keep the photograph on the cover of the printed leaflet. Emma saved the written consent beside the mock-up and sent the print file. Then she closed the folder. This was the first time someone had agreed to pay to use a photograph she had taken for a different job. She sat for a moment with both feet flat on the floor, listening to the printer at the other end of the room.
+At lunchtime, the organizer replied. They could use the drawing online and would keep the photograph on the cover of the printed leaflet. Emma saved the written consent beside the mock-up. On the delivery email she wrote *Print only — 300 copies*, even though the organizer had already agreed to the terms. Then she sent the print file. Then she closed the folder. This was the first time someone had agreed to pay to use a photograph she had taken for a different job. She sat for a moment with both feet flat on the floor, listening to the printer at the other end of the room.
 
 Daniel walked over holding two cups. One was empty. “I was going to ask if you wanted coffee,” he said, “but I realized I hadn’t asked whether you were leaving for lunch.”
 
@@ -36,7 +36,7 @@ Daniel looked at her, waiting for the rest of the sentence. She had nothing to a
 
 ## 02. Chinese Translation
 
-周一十一点四十分，Daniel 站在公司窗前，把手机贴在耳边。团队会议提前结束了。他看得见办公室另一头的 Emma，她正俯身用铅笔在打印稿上做标记。他答应过给她一个答复，想在提交出差申请前亲口告诉她。
+周一十一点四十分，丹尼尔站在公司窗前，把手机贴在耳边。团队会议提前结束了。他看得见办公室另一头的艾玛，她正俯身用铅笔在打印稿上做标记。他答应过给她一个答复，想在提交出差申请前亲口告诉她。
 
 “我明天一早去。”他说，“有一段简短的现场讲解，需要有人到场。结束后我会交给区域负责人。”
 
@@ -44,27 +44,27 @@ Daniel looked at her, waiting for the rest of the sentence. She had nothing to a
 
 “我订了四点十分的车。如果会议超时，我会改签，离开那边办公室前就告诉你。”
 
-Emma 在传单上把临时公交站圈了出来。换作周日，她大概已经在盘算四点十分以后去哪儿吃晚饭。现在她放下铅笔，说：“我会在修图。你到家要是还早，就打给我。”
+艾玛在传单上把临时公交站圈了出来。换作周日，她大概已经在盘算四点十分以后去哪儿吃晚饭。现在她放下铅笔，说：“我会在修图。你到家要是还早，就打给我。”
 
-Daniel 转身背对窗户。他想告诉她，只要她开口，他可以坐更早的车。他已经看过时刻表了。最后他只说了自己能确定的事：返程票可以改签，他会打电话。
+丹尼尔转身背对窗户。他想告诉她，只要她开口，他可以坐更早的车。他已经看过时刻表了。最后他只说了自己能确定的事：返程票可以改签，他会打电话。
 
-团队决定把评审分成两部分。Daniel 会给客户讲解订单合计，并核对那项需要看实物样品的内容。区域负责人会记下后续问题。Daniel 离开前会发一份交接说明，谁要查最新的数据，都不用等他回到家。
+团队决定把评审分成两部分。丹尼尔会给客户讲解订单合计，并核对那项需要看实物样品的内容。区域负责人会记下后续问题。丹尼尔离开前会发一份交接说明，谁要查最新的数据，都不用等他回到家。
 
-Emma 午饭前也有一封邮件要回。修车师傅看过样稿，回邮件同意把照片印在传单封面上，只要不在页面写他的名字。他只同意印刷版。他不介意举办集市，却不愿把照片放到网上，因为不知道会被谁复制。
+艾玛午饭前也有一封邮件要回。修车师傅看过样稿，回邮件同意把照片印在传单封面上，只要不在页面写他的名字。他只同意印刷版。他不介意举办集市，却不愿把照片放到网上，因为不知道会被谁复制。
 
-协会已经改好了路线图。图上标着桥街，还说明了从原公交站怎么走。Emma 又把附件和公告核对了一遍，随后报了三百份印刷品的用图价格，另起一行说明使用范围。电子版可以用主办方周六提到的那幅画。她附上一张小尺寸预览图，表示协会确认约定后，她就发印刷文件。
+协会已经改好了路线图。图上标着桥街，还说明了从原公交站怎么走。艾玛又把附件和公告核对了一遍，随后报了三百份印刷品的用图价格，另起一行说明使用范围。电子版可以用主办方周六提到的那幅画。她附上一张小尺寸预览图，表示协会确认约定后，她就发印刷文件。
 
-午饭时，主办方回复了。网上可以用画，印刷传单的封面仍用照片。Emma 把书面同意和样稿放在一起，发出了印刷文件，然后关上文件夹。这是第一次有人答应付费用她为另一份工作拍的照片。她双脚平放在地上，坐了一会儿，听着办公室另一头的打印机响。
+午饭时，主办方回复了。网上可以用画，印刷传单的封面仍用照片。艾玛把书面同意和样稿放在一起。尽管主办方已经接受条款，她还是在交付邮件里写了一行：“仅供印刷，限三百份。”发出印刷文件后，她关上了文件夹。这是第一次有人同意付费使用她为另一个项目拍的照片。她双脚平放在地上，坐了一会儿，听着办公室另一头的打印机响。
 
-Daniel 拿着两个杯子走过来，其中一个是空的。“我本来想问你喝不喝咖啡，”他说，“后来想起来，我还没问你是不是要出去吃午饭。”
+丹尼尔拿着两个杯子走过来，其中一个是空的。“我本来想问你喝不喝咖啡，”他说，“后来想起来，我还没问你是不是要出去吃午饭。”
 
 “我有十分钟。”
 
 他把空杯拿回茶水台，倒上咖啡。两人站在窗边喝咖啡。楼下，一辆送货车停在入口旁。司机从车里取出一个箱子，其他的仍留在原处。
 
-“明天什么时候能见，就什么时候见。”Emma 说。
+“明天什么时候能见，就什么时候见。”艾玛说。
 
-Daniel 看着她，等她把话说完。她没有要补充的。下午仍由她自己安排，而她拍的照片已经上了传单，很快就会送到三百户人家。她拿起杯子，走回办公桌。
+丹尼尔看着她，等她把话说完。她没有要补充的。下午仍由她自己安排，而她拍的照片已经上了传单，很快就会送到三百户人家。她拿起杯子，走回办公桌。
 
 ## 03. New Vocabulary
 
@@ -288,7 +288,7 @@ Daniel 看着她，等她把话说完。她没有要补充的。下午仍由她�
 
 ## 11. Study Checklist
 
-- 用英文概述此次评审如何分工，以及 Daniel 怎样说明返程计划。
+- 用英文概述此次评审如何分工，以及丹尼尔怎样说明返程计划。
 - 用 **as long as** 写一句有条件的同意，再用 **so** 表示该安排的结果。
 - 用 **print-only** 和 **online distribution** 各写一句确认用途的消息。
 - 完成[本章练习](../exercises/chapter-30-quiz.md)，再核对[答案与逐题解析](../answers/answer-key.md#chapter-30)。

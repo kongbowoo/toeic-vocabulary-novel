@@ -158,53 +158,53 @@ But Daniel was beginning to understand that trust, like a successful business pa
 
 星期二，上午9:00。
 
-Daniel 调整了一下麦克风，并检查了网络连接。Emma 坐在他身旁，正在审阅最终版本的演示文稿。
+丹尼尔调整了一下麦克风，并检查了网络连接。艾玛坐在他身旁，正在审阅最终版本的演示文稿。
 
-他们与 Anderson Retail Group 的视频会议即将开始。
+他们与安德森零售集团的视频会议即将开始。
 
-“早上好。”Anderson 先生说道，“我们已经审阅了你们修订后的报价，并接受新的价格。感谢你们为降低总体成本所付出的努力。”
+“早上好。”安德森先生说道，“我们已经审阅了你们修订后的报价，并接受新的价格。感谢你们为降低总体成本所付出的努力。”
 
-Daniel 如释重负地笑了。
+丹尼尔如释重负地笑了。
 
 “不过，我们还有一个额外要求。我们需要产品比原计划提前两周交付。”
 
-Emma 立即查看了项目时间表。
+艾玛立即查看了项目时间表。
 
 “这将相当具有挑战性。我们目前的生产能力有限，而且供应商还有几笔尚未完成的订单。”
 
-“我理解。”Anderson 先生回答，“但是我们的促销活动不能推迟。如果你们能够满足我们的要求，我们将非常感激。”
+“我理解。”安德森先生回答，“但是我们的促销活动不能推迟。如果你们能够满足我们的要求，我们将非常感激。”
 
-Daniel 承诺与相关部门商议，并在星期四之前给出答复。
+丹尼尔承诺与相关部门商议，并在星期四之前给出答复。
 
-会议结束后，Emma 叹了口气。
+会议结束后，艾玛叹了口气。
 
 “我们刚解决一个问题，现在又来了一个。”
 
 ### 新的团队成员
 
-上午十点，Sophie 召集了一次内部会议，讨论增加的工作量。
+上午十点，索菲召集了一次内部会议，讨论增加的工作量。
 
 “考虑到紧迫的截止日期，我们决定再安排一名员工加入你们的项目。”她宣布道。
 
 一位身穿深蓝色西装的高个子男士走进了会议室。
 
-“Daniel，我想向你介绍 David Brown，我们的高级运营经理。”
+“丹尼尔，我想向你介绍戴维·布朗，我们的高级运营经理。”
 
-David 自信地与 Daniel 握手。
+戴维自信地与丹尼尔握手。
 
 “我听说了很多关于你们项目的事情。希望我的专业知识能够发挥作用。”
 
-随后，他转向 Emma。
+随后，他转向艾玛。
 
 “好久不见了，不是吗？”
 
-Emma 短暂地犹豫了一下。
+艾玛短暂地犹豫了一下。
 
-“是的。欢迎回来，David。”
+“是的。欢迎回来，戴维。”
 
-Daniel 注意到她的表情发生了微妙的变化，但什么也没说。
+丹尼尔注意到她的表情发生了微妙的变化，但什么也没说。
 
-David 分发了一份概述拟议工作流程的文件。
+戴维分发了一份概述拟议工作流程的文件。
 
 “我们当前的首要任务是加快生产，并确保及时交付。我们需要高效地分配人员，并尽量减少不必要的延误。”
 
@@ -212,19 +212,19 @@ David 分发了一份概述拟议工作流程的文件。
 
 “我们还应该设立明确的里程碑，并每天监控项目进度。”他补充道。
 
-Daniel 不得不承认，David 的建议很实用。
+丹尼尔不得不承认，戴维的建议很实用。
 
 ### 与时间赛跑
 
 整个下午，团队都在努力制定一个可行的解决方案。
 
-Daniel 联系了生产部门，以确定是否能够安排额外的班次。Emma 与供应商进行谈判，争取更早发货。
+丹尼尔联系了生产部门，以确定是否能够安排额外的班次。艾玛与供应商进行谈判，争取更早发货。
 
-David 检查了现有流程，并发现了几个提高生产效率的机会。
+戴维检查了现有流程，并发现了几个提高生产效率的机会。
 
 “如果我们简化审批流程，就可以减少至少两天的等待时间。”他解释道。
 
-Emma 表示赞同。
+艾玛表示赞同。
 
 “我们还应该将日常报告的编制自动化。这样就能专注于更重要的任务。”
 
@@ -232,37 +232,37 @@ Emma 表示赞同。
 
 然而，仍有几个问题尚未解决。仓库主管还没有确认是否有额外的存储空间，而物流团队仍在评估运输安排。
 
-David 建议重新安排一场非必要会议，并将第二天上午专门用于解决这些问题。
+戴维建议重新安排一场非必要会议，并将第二天上午专门用于解决这些问题。
 
 “我今晚还有一个预约。”他一边收拾文件一边说道，“离开之前，我会把更新后的报告转发给你们两位。”
 
-他看向 Emma。
+他看向艾玛。
 
 “也许我们什么时候可以一起吃顿晚饭，叙叙旧。”
 
 “也许吧。”她礼貌地回答。
 
-Daniel 假装专注于电脑屏幕。
+丹尼尔假装专注于电脑屏幕。
 
 ### 一次坦诚的交谈
 
-晚上八点，Daniel 和 Emma 仍然在工作。
+晚上八点，丹尼尔和艾玛仍然在工作。
 
 办公室几乎空无一人。一名维护人员正在走廊里检查设备，空调运行的声音打破了寂静。
 
-Daniel 更新了项目仪表盘，并提交了最新的进度报告。
+丹尼尔更新了项目仪表盘，并提交了最新的进度报告。
 
 “这是今天任务清单上的最后一项了。”他说。
 
-Emma 伸了个懒腰。
+艾玛伸了个懒腰。
 
 “我们取得了相当大的进展。谢谢你这么可靠。”
 
-Daniel 笑了笑，但有件事情一直困扰着他。
+丹尼尔笑了笑，但有件事情一直困扰着他。
 
-“你以前和 David 一起工作过吗？”
+“你以前和戴维一起工作过吗？”
 
-Emma 看着他。
+艾玛看着他。
 
 “是的。我们曾经合作过几个国际项目。他去年被调到了另一家分公司。”
 
@@ -272,17 +272,17 @@ Emma 看着他。
 
 “我们曾经关系很亲密，但后来没能继续走下去。”
 
-Daniel 不知道该如何回答。
+丹尼尔不知道该如何回答。
 
-Emma 合上了笔记本电脑。
+艾玛合上了笔记本电脑。
 
-“David 是一位有能力的经理，他的贡献会很有价值。但这并不意味着一切都必须回到过去的样子。”
+“戴维是一位有能力的经理，他的贡献会很有价值。但这并不意味着一切都必须回到过去的样子。”
 
-她直视着 Daniel 的眼睛。
+她直视着丹尼尔的眼睛。
 
 “有些事情，还是留在过去比较好。”
 
-这是 Daniel 当天第一次感到放松。
+这是丹尼尔当天第一次感到放松。
 
 “想去吃点东西吗？”
 
@@ -290,17 +290,17 @@ Emma 合上了笔记本电脑。
 
 他们关掉电脑，朝电梯走去。
 
-电梯门关闭时，Emma 轻轻碰了一下他的手臂。
+电梯门关闭时，艾玛轻轻碰了一下他的手臂。
 
-“Daniel，我真的很高兴我们有机会一起工作。”
+“丹尼尔，我真的很高兴我们有机会一起工作。”
 
 他微笑着回答：
 
 “我也是。”
 
-项目变得越来越复杂，而 David 的到来又带来了意想不到的挑战。
+项目变得越来越复杂，而戴维的到来又带来了意想不到的挑战。
 
-但 Daniel 开始明白，信任就像成功的商务合作关系一样，需要耐心、沟通和承诺。
+但丹尼尔开始明白，信任就像成功的商务合作关系一样，需要耐心、沟通和承诺。
 
 ## 03. New Vocabulary
 
@@ -365,7 +365,7 @@ Emma 合上了笔记本电脑。
 | 127 | consult | Please consult your supervisor. | 请咨询你的主管。 |
 | 128 | response | Thank you for your prompt response. | 感谢您的及时回复。 |
 | 129 | workload | We need to reduce our workload. | 我们需要减少工作量。 |
-| 130 | assign | She assigned the task to Daniel. | 她将任务分配给 Daniel。 |
+| 130 | assign | She assigned the task to Daniel. | 她将任务分配给丹尼尔。 |
 | 131 | senior | He is a senior manager. | 他是一位高级经理。 |
 | 132 | expertise | We need your technical expertise. | 我们需要你的技术专长。 |
 | 133 | distribute | Please distribute the documents. | 请分发这些文件。 |
@@ -501,7 +501,7 @@ He recommended that they delegate routine administrative tasks to an assistant. 
 
 ### Whether 宾语从句
 
-Daniel contacted the production department to determine whether additional shifts could be arranged. Daniel 联系生产部门以确定能否安排额外班次。whether 表示是否，从句使用陈述语序。
+丹尼尔 contacted the production department to determine whether additional shifts could be arranged. 丹尼尔联系生产部门以确定能否安排额外班次。whether 表示是否，从句使用陈述语序。
 
 - Please confirm whether the goods are available. 请确认是否有现货。
 - We need to determine whether the plan is feasible. 我们需要确定计划是否可行。
@@ -517,19 +517,19 @@ We automated routine tasks so that employees could concentrate on more important
 
 ## 10. Business Dialogue
 
-Daniel: Could you give me an update on the current production schedule? 您能告诉我目前生产计划的最新情况吗？
+丹尼尔: Could you give me an update on the current production schedule? 您能告诉我目前生产计划的最新情况吗？
 
 Supervisor: We're operating at almost full capacity. 我们目前接近满负荷运转。
 
-Daniel: Is it feasible to arrange additional shifts? 安排额外班次是否可行？
+丹尼尔: Is it feasible to arrange additional shifts? 安排额外班次是否可行？
 
 Supervisor: Yes, but we'll need additional personnel. 可以，但我们需要额外人员。
 
-Daniel: I'll consult the HR department and allocate the necessary resources. 我会与人力资源部门商议并分配必要资源。
+丹尼尔: I'll consult the HR department and allocate the necessary resources. 我会与人力资源部门商议并分配必要资源。
 
 Supervisor: We should also streamline our production procedures. 我们也应该优化生产流程。
 
-Daniel: Agreed. Our top priority is to ensure timely delivery. 同意。首要任务是确保及时交付。
+丹尼尔: Agreed. Our top priority is to ensure timely delivery. 同意。首要任务是确保及时交付。
 
 Supervisor: I'll prepare a comprehensive action plan by tomorrow. 我会在明天之前准备全面的行动计划。
 

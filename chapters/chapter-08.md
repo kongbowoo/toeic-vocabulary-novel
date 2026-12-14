@@ -48,11 +48,11 @@ At the library, the replacement bus was waiting at the curb. Daniel usually chec
 
 ## 02. Chinese Translation
 
-第二个周六，Daniel 带着相机和两杯咖啡出了门。他预留了二十分钟去桥边，可电车站的告示说，河畔线因轨道检修暂停运营。接驳巴士每半小时从图书馆发一班。下一班九点十五分发车。他答应过 Emma 九点见面。
+第二个周六，丹尼尔带着相机和两杯咖啡出了门。他预留了二十分钟去桥边，可电车站的告示说，河畔线因轨道检修暂停运营。接驳巴士每半小时从图书馆发一班。下一班九点十五分发车。他答应过艾玛九点见面。
 
-他在手机上查了路线。坐巴士得先经过河边，再绕回来。步行的话，可以从图书馆后面的小路走，但有一段路封闭了。地图上标着一条绕行路线，要穿过一片居民区。他把预计到达时间发给 Emma，没等她回一句“慢慢来”，就迈开了步子。他每走一步，两只咖啡杯的盖子就轻轻碰一下。
+他在手机上查了路线。坐巴士得先经过河边，再绕回来。步行的话，可以从图书馆后面的小路走，但有一段路封闭了。地图上标着一条绕行路线，要穿过一片居民区。他把预计到达时间发给艾玛，没等她回一句“慢慢来”，就迈开了步子。他每走一步，两只咖啡杯的盖子就轻轻碰一下。
 
-十分钟后，他在图书馆外看见了 Emma。她正看着同一份告示，有人把它贴到了门上。
+十分钟后，他在图书馆外看见了艾玛。她正看着同一份告示，有人把它贴到了门上。
 
 “你不是该在桥上吗？”他说。
 
@@ -62,9 +62,9 @@ At the library, the replacement bus was waiting at the curb. Daniel usually chec
 
 “那你还欠我一次散步。”
 
-他们沿着指示牌走过一排房子，来到高出河面的堤岸。他们上周见到的节庆帐篷已经撤了。下方，一位穿红外套的女士正在把小船系到停靠台上。Emma 放慢了脚步，Daniel 却继续走，直到两棵树之间露出一道空隙。从那里，他能看到那位女士、小船，还有甲板上晾成一排的衣物。他等那位女士退开一步。她一退开，一件白色小衬衫刚好被风掀起，他按下了快门。
+他们沿着指示牌走过一排房子，来到高出河面的堤岸。他们上周见到的节庆帐篷已经撤了。下方，一位穿红外套的女士正在把小船系到停靠台上。艾玛放慢了脚步，丹尼尔却继续走，直到两棵树之间露出一道空隙。从那里，他能看到那位女士、小船，还有甲板上晾成一排的衣物。他等那位女士退开一步。她一退开，一件白色小衬衫刚好被风掀起，他按下了快门。
 
-到了桥上，Emma 把咖啡搁在石栏上，俯身看他的相机。“我以为你会拍桥呢。”
+到了桥上，艾玛把咖啡搁在石栏上，俯身看他的相机。“我以为你会拍桥呢。”
 
 “本来是要拍的。后来我看见了那些衣服。”
 
@@ -72,7 +72,7 @@ At the library, the replacement bus was waiting at the curb. Daniel usually chec
 
 他看到的也是这个，只是刚才不知道怎么说。他让她拿着相机，自己喝了一口咖啡。咖啡已经只剩一点温热，他还是喝了下去。
 
-Emma 从外套口袋里取出一个小信封。里面是她答应给他的照片。同一座桥，拍的是午后。中间那道桥拱下，水面亮闪闪的。Daniel 举起照片，对着眼前的景色。那天早上虽然出了太阳，桥下的水却是灰色的。
+艾玛从外套口袋里取出一个小信封。里面是她答应给他的照片。同一座桥，拍的是午后。中间那道桥拱下，水面亮闪闪的。丹尼尔举起照片，对着眼前的景色。那天早上虽然出了太阳，桥下的水却是灰色的。
 
 “我喜欢两个都留着。”他说。
 
@@ -80,13 +80,13 @@ Emma 从外套口袋里取出一个小信封。里面是她答应给他的照片
 
 “上周的那座，还有今天能和你一起看的这座。”
 
-Emma 沿着原来的折痕折好空信封。Daniel 一时以为她没听见。接着，她的手轻轻滑进他掌心。他另一只手还拿着照片。两人都没动，直到身后有个骑车的人按铃，他们才让开路。
+艾玛沿着原来的折痕折好空信封。丹尼尔一时以为她没听见。接着，她的手轻轻滑进他掌心。他另一只手还拿着照片。两人都没动，直到身后有个骑车的人按铃，他们才让开路。
 
-回去时，Daniel 提议去车站附近的一家咖啡馆。Emma 问能不能在河边再待一会儿。他们找了条长椅坐下，Daniel 把路上拍的照片给她看。有一张里，她的咖啡杯拍得很清楚，整条河却是模糊的。他是无意间拍成这样的，她却请他留着。
+回去时，丹尼尔提议去车站附近的一家咖啡馆。艾玛问能不能在河边再待一会儿。他们找了条长椅坐下，丹尼尔把路上拍的照片给她看。有一张里，她的咖啡杯拍得很清楚，整条河却是模糊的。他是无意间拍成这样的，她却请他留着。
 
-走回图书馆时，接驳巴士正停在路边。以往，Daniel 道别前总会先看看时刻表。这次他站在原地，看着司机关上车门。
+走回图书馆时，接驳巴士正停在路边。以往，丹尼尔道别前总会先看看时刻表。这次他站在原地，看着司机关上车门。
 
-“半小时后还有一班。”Emma 说。
+“半小时后还有一班。”艾玛说。
 
 “我知道。”他把相机放回相机包里，“我们走回去？”
 
@@ -204,10 +204,10 @@ Emma 沿着原来的折痕折好空信封。Daniel 一时以为她没听见。�
 
 | 旧词与来源 | 复习句 | 中文 |
 |---|---|---|
-| forecast（6）、temperature（6）、pleasant（6）、location（6）、entrance（3） | The forecast predicted a pleasant temperature, so Emma chose a location near the station entrance. | 天气预报说气温宜人，于是 Emma 选了车站入口附近的地点。 |
-| confirm（6）、deadline（2）、notification（7）、reminder（7）、battery（7） | After checking the deadline, Daniel confirmed the time and set a reminder to charge his battery when the notification arrived. | Daniel 核对截止时间后确认了时间。收到通知时，他设了提醒，给电池充电。 |
+| forecast（6）、temperature（6）、pleasant（6）、location（6）、entrance（3） | The forecast predicted a pleasant temperature, so Emma chose a location near the station entrance. | 天气预报说气温宜人，于是艾玛选了车站入口附近的地点。 |
+| confirm（6）、deadline（2）、notification（7）、reminder（7）、battery（7） | After checking the deadline, Daniel confirmed the time and set a reminder to charge his battery when the notification arrived. | 丹尼尔核对截止时间后确认了时间。收到通知时，他设了提醒，给电池充电。 |
 | colleague（1）、recommend（3）、nearby（3）、gallery（3）、exhibition（6） | A colleague recommended a nearby gallery with a photography exhibition. | 一位同事推荐了一家附近的画廊，那里有摄影展。 |
-| reservation（3）、beverage（3）、order（3）、receipt（3） | Emma made a reservation, ordered a beverage and asked for a receipt. | Emma 订了位，点了一杯饮品，并索要了收据。 |
+| reservation（3）、beverage（3）、order（3）、receipt（3） | Emma made a reservation, ordered a beverage and asked for a receipt. | 艾玛订了位，点了一杯饮品，并索要了收据。 |
 | inquiry（7）、respond（7）、clarify（7）、extension（7）、contact（7） | Please respond to the inquiry and clarify which extension passengers should use to contact the service desk. | 请回复咨询，并说明乘客应该拨哪个分机联系服务台。 |
 ## 06. Collocations
 
@@ -265,11 +265,11 @@ Emma 沿着原来的折痕折好空信封。Daniel 一时以为她没听见。�
 
 ### 过去完成时交代先前的约定
 
-*He had promised to meet Emma at nine.* **had + promised** 表示 Daniel 在看到停运告示之前就作出了约定。句末 **at nine** 指见面时间。拓展：*By the time we reached the platform, the train had left.*（我们到站台时，列车已经开走了。）
+*He had promised to meet Emma at nine.* **had + promised** 表示丹尼尔在看到停运告示之前就作出了约定。句末 **at nine** 指见面时间。拓展：*By the time we reached the platform, the train had left.*（我们到站台时，列车已经开走了。）
 
 ### be supposed to 表示原定安排
 
-*You were supposed to be at the bridge.* **were supposed to + 动词原形** 回顾原先的约定。Daniel 知道 Emma 原本会在桥上等他，所以见到她出现在图书馆时感到意外。拓展：*The shuttle is supposed to leave at nine.*（接驳车按计划九点发车。）
+*You were supposed to be at the bridge.* **were supposed to + 动词原形** 回顾原先的约定。丹尼尔知道艾玛原本会在桥上等他，所以见到她出现在图书馆时感到意外。拓展：*The shuttle is supposed to leave at nine.*（接驳车按计划九点发车。）
 
 ## 10. Business Dialogue
 
@@ -284,7 +284,7 @@ Emma 沿着原来的折痕折好空信封。Daniel 一时以为她没听见。�
 
 ## 11. Study Checklist
 
-- 用 **suspended**、**replacement bus** 和 **detour** 复述 Daniel 为什么改为步行。
+- 用 **suspended**、**replacement bus** 和 **detour** 复述丹尼尔为什么改为步行。
 - 写一则三句交通通知，交代停运原因、替代路线与恢复时间。
 - 用 **departure** 和 **arrival** 各写一句，向同伴说明两个时间。
 - 完成[独立练习](../exercises/chapter-08-quiz.md)，再核对[答案与逐题解析](../answers/answer-key.md#chapter-08)。

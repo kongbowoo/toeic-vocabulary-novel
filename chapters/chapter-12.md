@@ -44,13 +44,15 @@ He moved his hand. He had written *Perfectly Safe*.
 
 Emma waited for him to go on. He looked down at the small gap between their hands on the bench, and she put her hand over his.
 
+At the door, Nadia called back to say the studio's project would involve photographing people at work. Emma asked if the people in the photographs would get to see them before anyone else did. Nadia said the production schedule was tight. Then she stopped, took out a pen, and wrote the question on the back of her own card. “Ask me that again when we sit down,” she said.
+
 ## 02. Chinese Translation
 
-第一次周日早餐过去一个月，Daniel 在摄影展开幕前赶到了图书馆。一位志愿者正在入口处摆放姓名牌。他在 Emma 的姓名牌旁边找到了自己的，便问为什么也有他的一份。
+第一次周日早餐过去一个月，丹尼尔在摄影展开幕前赶到了图书馆。一位志愿者正在入口处摆放姓名牌。他在艾玛的姓名牌旁边找到了自己的，便问为什么也有他的一份。
 
 “她把你加进了来宾名单，”志愿者说，“她在展厅。开幕致辞四点开始。”
 
-他按楼层指示牌上了二楼。展厅平时放的是折叠桌和一摞摞椅子。今天下午，白色展板排成了两列。策展人正在调整照向一张老火车站照片的聚光灯。Emma 在展厅那头，把一张说明卡按在展板上。
+他按楼层指示牌上了二楼。展厅平时放的是折叠桌和一摞摞椅子。今天下午，白色展板排成了两列。策展人正在调整照向一张老火车站照片的聚光灯。艾玛在展厅那头，把一张说明卡按在展板上。
 
 “他们把我的姓印错了，”她看见他说，“我举着，你帮我核对一下新卡片？”
 
@@ -60,23 +62,23 @@ Emma waited for him to go on. He looked down at the small gap between their hand
 
 “只有半个杯子。我想过裁掉它，可那样就只剩你对着空气傻笑了。”
 
-策展人拿着一卷胶带走过来，请 Emma 往后站一点，把说明卡固定在展板上。接着，她给两人各递了一张印好的活动单。上面简短致谢了为招待会提供茶点的面包店。Daniel 翻到背面，看到有一块空白区域供观众留言。每把椅子旁边都有人放了一支铅笔。
+策展人拿着一卷胶带走过来，请艾玛往后站一点，把说明卡固定在展板上。接着，她给两人各递了一张印好的活动单。上面简短致谢了为招待会提供茶点的面包店。丹尼尔翻到背面，看到有一块空白区域供观众留言。每把椅子旁边都有人放了一支铅笔。
 
-开幕致辞结束后，一位拄拐杖的观众问 Daniel，两张照片是不是同一天拍的。他说不是，给她讲了文化节，以及后来带着咖啡回到桥边的那个早晨。听完后，她走到有他入镜的那张照片前，又仔细看了一遍。Daniel 原以为自己整个下午都会躲着那张照片，结果他一直站在旁边，直到 Emma 来找他。
+开幕致辞结束后，一位拄拐杖的观众问丹尼尔，两张照片是不是同一天拍的。他说不是，给她讲了文化节，以及后来带着咖啡回到桥边的那个早晨。听完后，她走到有他入镜的那张照片前，又仔细看了一遍。丹尼尔原以为自己整个下午都会躲着那张照片，结果他一直站在旁边，直到艾玛来找他。
 
 “我想介绍个人给你认识。”她说。
 
-Emma 介绍的那位女士叫 Nadia，是一家小型设计工作室的制作人。Nadia 去年在一场社区活动上看过 Emma 的作品。她说工作室正在为一个有报酬的项目找摄影师，问 Emma 能不能把作品集发给她。这个项目需要出差，第一次拍摄定在六周后。
+艾玛介绍的那位女士叫娜迪娅，是一家小型设计工作室的制作人。娜迪娅去年在一场社区活动上看过艾玛的作品。她说工作室正在为一个有报酬的项目找摄影师，问艾玛能不能把作品集发给她。这个项目需要出差，第一次拍摄定在六周后。
 
-“我想多了解一些。”Emma 说。Nadia 递给她一张名片，然后去找策展人说话了。
+“我想多了解一些。”艾玛说。娜迪娅递给她一张名片，然后去找策展人说话了。
 
-Daniel 一时想知道拍摄地点会有多远。他记起 Emma 在会议室里跟他说过，要把心里想的告诉她。
+丹尼尔一时想知道拍摄地点会有多远。他记起艾玛在会议室里跟他说过，要把心里想的告诉她。
 
 “我希望你发过去。要是哪个周日你不在，我想我会想你。”
 
-Emma 把名片翻了个面。“那我们先把下个周日留出来吧。”
+艾玛把名片翻了个面。“那我们先把下个周日留出来吧。”
 
-快闭馆时，志愿者开始收集反馈表。Daniel 和 Emma 在门边的长椅上坐下，写下自己最喜欢的那张照片的标题。Emma 凑过来看，他用手挡住了那块空白栏。
+快闭馆时，志愿者开始收集反馈表。丹尼尔和艾玛在门边的长椅上坐下，写下自己最喜欢的那张照片的标题。艾玛凑过来看，他用手挡住了那块空白栏。
 
 “是那座桥。”她说。
 
@@ -84,7 +86,9 @@ Emma 把名片翻了个面。“那我们先把下个周日留出来吧。”
 
 “你笑吧，”他说，“我终于知道自己当时为什么笑了。”
 
-Emma 等他接着说。他低头看着长椅上两只手之间的那一点空隙。她把手覆在了他的手上。
+艾玛等他接着说。他低头看着长椅上两只手之间的那一点空隙。她把手覆在了他的手上。
+
+到了门口，娜迪娅又叫住她，说工作室的项目要拍人工作时的样子。艾玛问，被拍的人能不能先看到照片。娜迪娅说制作时间排得很紧。她顿了顿，拿出笔，在自己那张名片背面记下这个问题。“等我们坐下来谈，你再问我一次。”
 
 ## 03. New Vocabulary
 
@@ -281,7 +285,7 @@ Emma 等他接着说。他低头看着长椅上两只手之间的那一点空隙
 
 ### was looking for 表示过去正在物色
 
-*She said the studio was looking for a photographer for a paid assignment.* **was looking for** 表示 Nadia 当时提到一项正在进行的招聘或物色工作。拓展：*The curator said the library was looking for volunteers.*（策展人说图书馆正在招志愿者。）
+*She said the studio was looking for a photographer for a paid assignment.* **was looking for** 表示娜迪娅当时提到一项正在进行的招聘或物色工作。拓展：*The curator said the library was looking for volunteers.*（策展人说图书馆正在招志愿者。）
 
 ### if + 一般现在时表示将来条件
 
@@ -300,7 +304,7 @@ Emma 等他接着说。他低头看着长椅上两只手之间的那一点空隙
 
 ## 11. Study Checklist
 
-- 不看译文，说明两张照片为何并排展出，以及 Nadia 想请 Emma 做什么。
+- 不看译文，说明两张照片为何并排展出，以及娜迪娅想请艾玛做什么。
 - 用 **caption** 和 **consent** 写两句话，分别为展品写说明、申请展出许可。
 - 用 **if** 写一句包含条件的活动通知。
 - 完成[本章练习](../exercises/chapter-12-quiz.md)，再核对[答案与逐题解析](../answers/answer-key.md#chapter-12)。

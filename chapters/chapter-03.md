@@ -100,13 +100,13 @@ And he was already looking forward to seeing her again.
 
 星期五，下午6:15。
 
-在 Global Trade Solutions 工作的第一个星期很快就过去了。
+在环球贸易解决方案公司工作的第一个星期很快就过去了。
 
-Daniel 开始逐渐适应自己的新职位。他参加了几场会议，审阅了一些文件，并与 Emma 密切合作，共同推进国际市场营销项目。
+丹尼尔开始逐渐适应自己的新职位。他参加了几场会议，审阅了一些文件，并与艾玛密切合作，共同推进国际市场营销项目。
 
-星期五下午，Emma 来到了他的办公桌旁。
+星期五下午，艾玛来到了他的办公桌旁。
 
-“Daniel，我们终于结束这一周的工作了！想不想一起去喝杯咖啡？”
+“丹尼尔，我们终于结束这一周的工作了！想不想一起去喝杯咖啡？”
 
 “听起来不错。你知道附近有什么好地方吗？”
 
@@ -126,13 +126,13 @@ Daniel 开始逐渐适应自己的新职位。他参加了几场会议，审阅�
 
 服务员将他们带到靠窗的一张桌子旁，并递给他们两份菜单。
 
-Daniel 仔细地看着菜单。
+丹尼尔仔细地看着菜单。
 
 “你有什么推荐的吗？”他问道。
 
 “我们最受欢迎的饮品是焦糖拿铁。今天我们自制的芝士蛋糕也有特别优惠。”
 
-Emma 笑着说：
+艾玛笑着说：
 
 “我要一杯拿铁和一块芝士蛋糕。你呢？”
 
@@ -140,7 +140,7 @@ Emma 笑着说：
 
 服务员记下他们的点单，然后回到了柜台。
 
-等待的时候，Daniel 注意到 Emma 手机上的一张照片。
+等待的时候，丹尼尔注意到艾玛手机上的一张照片。
 
 “这是你的家人吗？”
 
@@ -152,41 +152,41 @@ Emma 笑着说：
 
 “真的吗？我可能也会在那里。我们公司在英国有几个潜在客户。”
 
-Emma 看起来有些惊讶。
+艾玛看起来有些惊讶。
 
 “也许下班后我们可以一起去逛逛这座城市。”
 
-Daniel 微笑着说：
+丹尼尔微笑着说：
 
 “我很乐意。”
 
 几分钟后，他们的饮料和食物送了上来。
 
-他们聊起了旅行、音乐以及各自喜欢的餐厅。Daniel 发现 Emma 喜欢参观艺术画廊，而他更喜欢探索历史遗迹。
+他们聊起了旅行、音乐以及各自喜欢的餐厅。丹尼尔发现艾玛喜欢参观艺术画廊，而他更喜欢探索历史遗迹。
 
-喝完咖啡后，Daniel 请服务员拿来账单。
+喝完咖啡后，丹尼尔请服务员拿来账单。
 
 “请问你们要分开付款还是一起付款？”服务员问道。
 
-“一起付吧。”Daniel 回答。
+“一起付吧。”丹尼尔回答。
 
 他查看了一下收据，发现咖啡馆给他们的订单打了折扣。
 
 “真是个惊喜。”他说。
 
-Emma 笑了起来。
+艾玛笑了起来。
 
 “也许我们下周应该再来一次。”
 
-Daniel 看着她，微笑着回答：
+丹尼尔看着她，微笑着回答：
 
 “当然。”
 
 当他们离开咖啡馆时，雨已经停了。街道在夜晚的灯光下闪闪发亮。
 
-这是 Daniel 本周第一次不再想着截止日期、预算或者商务提案。
+这是丹尼尔本周第一次不再想着截止日期、预算或者商务提案。
 
-他想的是 Emma。
+他想的是艾玛。
 
 而且，他已经开始期待下一次见到她了。
 
@@ -254,9 +254,9 @@ Daniel 看着她，微笑着回答：
 
 正文：position (new position), review (reviewed documents), approach (approached his desk), deadline (deadlines), budget (budgets)。
 
-补充情景：Emma and her colleague reviewed the preliminary budget for their overseas campaign. They arranged an appointment with an experienced specialist to discuss the target audience, expected demand and promotional strategy. Daniel offered to organize the relevant documents and submit the assignment before the deadline.
+补充情景：艾玛 and her colleague reviewed the preliminary budget for their overseas campaign. They arranged an appointment with an experienced specialist to discuss the target audience, expected demand and promotional strategy. 丹尼尔 offered to organize the relevant documents and submit the assignment before the deadline.
 
-Emma 和同事审阅了海外宣传活动的初步预算。他们安排与经验丰富的专员会面，讨论目标受众、预期需求和促销策略。Daniel 主动提出整理相关文件，并在截止日期前提交任务。
+艾玛和同事审阅了海外宣传活动的初步预算。他们安排与经验丰富的专员会面，讨论目标受众、预期需求和促销策略。丹尼尔主动提出整理相关文件，并在截止日期前提交任务。
 
 ## 06. Collocations
 
@@ -283,7 +283,7 @@ Would you like a receipt? 您需要收据吗？
 
 ### While 与过去进行时
 
-While they were waiting, Daniel noticed a photograph. 等待时 Daniel 注意到照片。was/were + V-ing 表示过去正在进行的背景动作。
+While they were waiting, 丹尼尔 noticed a photograph. 等待时丹尼尔注意到照片。was/were + V-ing 表示过去正在进行的背景动作。
 While I was reading, the phone rang. 我正在阅读时电话响了。
 
 ### Look forward to
@@ -295,15 +295,15 @@ We look forward to receiving your reply. 我们期待收到您的回复。
 
 Waiter: Do you have a reservation? 您有预订吗？
 
-Emma: No. Is a table for two available? 没有。有两人桌吗？
+艾玛: No. Is a table for two available? 没有。有两人桌吗？
 
 Waiter: Certainly. Would you like a beverage? 当然。您想喝点什么？
 
-Daniel: What would you recommend? 您推荐什么？
+丹尼尔: What would you recommend? 您推荐什么？
 
 Waiter: Our homemade desserts are popular. 我们的自制甜点很受欢迎。
 
-Daniel: Could we have the bill and a receipt, please? 请给我们账单和收据。
+丹尼尔: Could we have the bill and a receipt, please? 请给我们账单和收据。
 
 ## 11. Study Checklist
 

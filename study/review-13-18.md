@@ -36,7 +36,7 @@ Upload the twelve files by 11:45 a.m. Wednesday. List the project fee and train 
 ## 参考答案
 
 1. **The flat rate covers three shoots and twelve edited portraits.** 两个数量都出现在方案首段。
-2. **Daniel will take the Thursday calls. Refer any request for a lower price to the account manager for approval.** Daniel 的职责是接听电话，改价仍须客户经理审批。
+2. **Daniel will take the Thursday calls. Refer any request for a lower price to the account manager for approval.** 丹尼尔的职责是接听电话，改价仍须客户经理审批。
 3. **Choose one preview from each sitting. The pottery portrait should include the potter's face and hands.** **contact sheet** 把场次预览集中在一页，原始文件另行保留。
 4. **Take the 8:40 p.m. bus at the west exit. Save the hotel instructions offline in case you lose your connection.** **in case** 表示为可能断网提前准备。
 5. **The approved uses are the website and the printed brochure. Hold the paid ad mock-up. Use the suffix `_final` for the approved files.** 文件名后缀标识版本，广告样稿暂不交付。

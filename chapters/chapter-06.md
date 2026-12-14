@@ -78,13 +78,15 @@ Before they said goodbye, Emma showed him one of the photographs she had taken. 
 
 "I'll send it to you tonight."
 
-Daniel walked home feeling lighter than he had in weeks. The project was still demanding, and Monday would bring another round of meetings. But he had discovered something important: the best moments were sometimes the simplest ones. It had been a memorable afternoon.
+Daniel walked home feeling lighter than he had in weeks. At the crossing, he looked back. Emma had returned to the bridge. The festival lights were coming on, and she was bracing her camera against the rail for one last exposure.
+
+That night she sent him the first bridge photograph. A second message arrived before he could reply. “I found the exhibition form again. This time I put my name on it.”
 
 ## 02. Chinese Translation
 
 星期六，上午10:00。
 
-Daniel 的手机铃声让他有些意外。来电的是 Emma。
+丹尼尔的手机铃声让他有些意外。来电的是艾玛。
 
 “早上好。希望没有打扰你的周末。”她说道。
 
@@ -92,15 +94,15 @@ Daniel 的手机铃声让他有些意外。来电的是 Emma。
 
 “今天下午河边有一场文化节。一位同事昨天提到了这件事。你有兴趣和我一起去吗？”
 
-Daniel 笑了。“我很乐意。我们几点见面？”
+丹尼尔笑了。“我很乐意。我们几点见面？”
 
 “文化节中午开放，不过我想我们可以先吃午饭。入口附近有一家小餐馆。”
 
 “听起来不错。我在那里等你。”
 
-通话结束后，Daniel 查看了天气预报。天空晴朗，气温也很舒适。他给 Emma 发了条信息，确认见面地点和时间。
+通话结束后，丹尼尔查看了天气预报。天空晴朗，气温也很舒适。他给艾玛发了条信息，确认见面地点和时间。
 
-中午，Daniel 来到餐馆。Emma 已经在门外等候，手里拿着一份印刷版活动邀请函。
+中午，丹尼尔来到餐馆。艾玛已经在门外等候，手里拿着一份印刷版活动邀请函。
 
 “那是什么？”他问。
 
@@ -108,39 +110,39 @@ Daniel 笑了。“我很乐意。我们几点见面？”
 
 “听起来很有意思。我已经很久没有参加这样的活动了。”
 
-他们在窗边找了张桌子。服务员递上菜单，并介绍了当天的特色菜。Emma 点了蔬菜三明治，Daniel 则选择了烤鱼。
+他们在窗边找了张桌子。服务员递上菜单，并介绍了当天的特色菜。艾玛点了蔬菜三明治，丹尼尔则选择了烤鱼。
 
-午餐期间，他们聊起了家人和暑期计划。Emma 说，她最近开始学习摄影。
+午餐期间，他们聊起了家人和暑期计划。艾玛说，她最近开始学习摄影。
 
 “我想提高自己的摄影技巧。”她说，“文化节为初学者安排了一场短期工作坊。”
 
-“也许你可以让我看看你学到了什么。”Daniel 回答。
+“也许你可以让我看看你学到了什么。”丹尼尔回答。
 
-Emma 笑了。“前提是你要答应做一个诚实的评论者。”
+艾玛笑了。“前提是你要答应做一个诚实的评论者。”
 
 午餐后，他们朝河边走去。志愿者们正在搭建咨询展位，游客也陆续抵达。一位导览员向他们表示欢迎，并指出主要展览区的位置。
 
-第一个展区展出了历史建筑的照片。Emma 在一张老火车站的照片前停了下来。
+第一个展区展出了历史建筑的照片。艾玛在一张老火车站的照片前停了下来。
 
 “我喜欢摄影师运用自然光的方式。”她说。
 
-Daniel 看了看照片，又看了看 Emma。“你总能注意到别人容易忽略的细节。”
+丹尼尔看了看照片，又看了看艾玛。“你总能注意到别人容易忽略的细节。”
 
 “因为我喜欢慢慢欣赏。”
 
-他们继续参观展览，并参加了一场摄影工作坊。讲师演示了如何调整相机设置，以及如何构图，使画面更加平衡。Daniel 这才发现，拍出一张好照片需要的耐心比他原先想象的更多。讲师鼓励每位参与者尝试不同的拍摄角度和光线条件。Daniel 拍了几张练习照片，Emma 则帮他留意背景中的细节。他们比较了各自的照片，并为几处有趣的小失误笑了起来。
+他们继续参观展览，并参加了一场摄影工作坊。讲师演示了如何调整相机设置，以及如何构图，使画面更加平衡。丹尼尔这才发现，拍出一张好照片需要的耐心比他原先想象的更多。讲师鼓励每位参与者尝试不同的拍摄角度和光线条件。丹尼尔拍了几张练习照片，艾玛则帮他留意背景中的细节。他们比较了各自的照片，并为几处有趣的小失误笑了起来。
 
-之后，他们在河边聆听一位当地音乐家的演奏。观众热烈鼓掌，Emma 拍了几张照片。
+之后，他们在河边聆听一位当地音乐家的演奏。观众热烈鼓掌，艾玛拍了几张照片。
 
-演出结束后，Daniel 提议沿着河岸散步。
+演出结束后，丹尼尔提议沿着河岸散步。
 
 “谢谢你邀请我。”他说，“我确实需要一天时间，暂时远离电子表格和项目进度表。”
 
 “我也是。不谈工作的相处时光真不错。”
 
-他们在一座小桥旁停下来，看着船只从桥下经过。Daniel 想告诉 Emma，自己有多么享受与她相处的时光，却又有些犹豫。
+他们在一座小桥旁停下来，看着船只从桥下经过。丹尼尔想告诉艾玛，自己有多么享受与她相处的时光，却又有些犹豫。
 
-Emma 注意到了他的沉默。
+艾玛注意到了他的沉默。
 
 “怎么了？一切都好吗？”
 
@@ -148,7 +150,7 @@ Emma 注意到了他的沉默。
 
 她笑了。“我也有同样的感觉。”
 
-分别之前，Emma 给他看了自己拍的一张照片。照片捕捉到了午后阳光映照在水面上的景象。
+分别之前，艾玛给他看了自己拍的一张照片。照片捕捉到了午后阳光映照在水面上的景象。
 
 “你想要一份照片吗？”她问。
 
@@ -156,7 +158,9 @@ Emma 注意到了他的沉默。
 
 “我今晚发给你。”
 
-Daniel 感到心情轻松地走在回家的路上。这项项目依然繁忙，星期一还会有新一轮会议。但他发现了一件重要的事：最美好的时刻，有时恰恰来自最简单的事情。
+丹尼尔走在回家的路上，好几个星期没这么轻松了。到了路口，他回头一看，艾玛又走回了桥上。节庆的灯一盏盏亮了起来，她把相机抵在栏杆上，想再拍最后一张。
+
+那晚，她把第一张桥的照片发给他。他还没来得及回，第二条消息就到了：“我又找到了那张参展报名表。这回我把名字填上了。”
 
 ## 03. New Vocabulary
 
@@ -248,7 +252,7 @@ Daniel 感到心情轻松地走在回家的路上。这项项目依然繁忙，�
 | spectator | Each spectator received an event program. | 每位观众都收到了一份活动手册。 |
 | applaud | The guests applauded enthusiastically. | 嘉宾们热情地鼓掌。 |
 | enthusiastically | The team enthusiastically supported the idea. | 团队热情地支持这个想法。 |
-| propose | Daniel proposed a walk along the river. | Daniel 提议沿河散步。 |
+| propose | Daniel proposed a walk along the river. | 丹尼尔提议沿河散步。 |
 | riverside | They walked along the riverside. | 他们沿着河边散步。 |
 | hesitate | Please do not hesitate to contact us. | 如有需要，请随时联系我们。 |
 | silence | A brief silence followed the announcement. | 通知之后出现了短暂的沉默。 |
@@ -262,7 +266,7 @@ Daniel 感到心情轻松地走在回家的路上。这项项目依然繁忙，�
 
 复习前五章词汇：invitation 情境中复现 appointment（预约）、colleague（同事）、recommend（推荐）、beverage（饮料）、client（客户）、schedule（时间安排）、deadline（截止日期）、reliable（可靠的）。本章故事还复现 Chapter 03 的 gallery / historical 场景概念；复现词不计入本章45个新增词头。
 
-补充复习句：Emma confirmed the location with her colleague and invited a client to attend the cultural exhibition. Her reliable guide recommended a nearby café. Emma 与同事确认了地点，并邀请一位客户参加文化展览。她那位可靠的导览员推荐了一家附近的咖啡馆。
+补充复习句：艾玛 confirmed the location with her colleague and invited a client to attend the cultural exhibition. Her reliable guide recommended a nearby café. 艾玛与同事确认了地点，并邀请一位客户参加文化展览。她那位可靠的导览员推荐了一家附近的咖啡馆。
 
 ## 06. Collocations
 
@@ -329,27 +333,27 @@ Would you be interested in attending the workshop? 你有兴趣参加工作坊�
 
 ### Suggest + 动名词 / that 从句
 
-Daniel suggested walking along the riverbank. Daniel 提议沿河岸散步。suggest 后可接动名词。
+丹尼尔 suggested walking along the riverbank. 丹尼尔提议沿河岸散步。suggest 后可接动名词。
 
-Emma suggested that they meet at noon. Emma 建议他们中午见面。suggest that 后可接主语 + 动词原形（虚拟语气形式），也可在非正式语境中使用陈述语气，须根据语境判断。
+艾玛 suggested that they meet at noon. 艾玛建议他们中午见面。suggest that 后可接主语 + 动词原形（虚拟语气形式），也可在非正式语境中使用陈述语气，须根据语境判断。
 
 ### 时间状语从句与过去进行时
 
-While they were waiting, Daniel noticed the photograph. 他们等候时，Daniel 注意到了那张照片。while 常引导持续背景动作，主句可用一般过去时描述插入事件。
+While they were waiting, 丹尼尔 noticed the photograph. 他们等候时，丹尼尔注意到了那张照片。while 常引导持续背景动作，主句可用一般过去时描述插入事件。
 
 ## 10. Business Dialogue
 
 Event Organizer: Welcome to the cultural festival. May I help you? 欢迎参加文化节。需要帮忙吗？
 
-Emma: Yes. Could you tell us where the photography exhibition is? 是的。请问摄影展在哪里？
+艾玛: Yes. Could you tell us where the photography exhibition is? 是的。请问摄影展在哪里？
 
 Organizer: It's beside the main information booth. 在主咨询展位旁边。
 
-Daniel: Do we need to register for the workshop? 我们需要报名参加工作坊吗？
+丹尼尔: Do we need to register for the workshop? 我们需要报名参加工作坊吗？
 
 Organizer: Yes. Please confirm your attendance at the registration desk. 需要。请在登记处确认出席。
 
-Emma: Thank you. We'll be there shortly. 谢谢，我们马上过去。
+艾玛: Thank you. We'll be there shortly. 谢谢，我们马上过去。
 
 ## 11. Study Checklist
 

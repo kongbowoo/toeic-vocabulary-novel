@@ -38,13 +38,15 @@ Emma sent him a picture of the doorway. In the picture, the mechanic was still d
 
 *I'll show you the rest on Thursday,* she wrote.
 
+She almost sent a second frame. In it the mechanic's face was out of shot, but there was a pale crescent on the hand holding the wheel. She took it for a mark in the light. Emma put the camera away. She could ask him about the print before she brought it back to the shop.
+
 ## 02. Chinese Translation
 
-周一六点半，车站旁的面包店还没亮灯，Emma 已经等在门外。面包师拉起卷帘门，说头一盘十分钟后就出炉。Emma 隔着玻璃看了眼发车显示屏。七点十二分那班车正点。她留了下来。
+周一六点半，车站旁的面包店还没亮灯，艾玛已经等在门外。面包师拉起卷帘门，说头一盘十分钟后就出炉。艾玛隔着玻璃看了眼发车显示屏。七点十二分那班车正点。她留了下来。
 
-上周三之前，Daniel 已经接受了外地派驻。他的经理书面批准了一晚住宿，也说明了如何报销。周一当天往返，周二他会住在那边。Emma 则在经理同意由库存团队准备周一报表后，接受了本地规划岗。Priya 负责接紧急来电，并记下需要 Emma 处理的事项。这些细节都写进了试行方案。
+上周三之前，丹尼尔已经接受了外地派驻。他的经理书面批准了一晚住宿，也说明了如何报销。周一当天往返，周二他会住在那边。艾玛则在经理同意由库存团队准备周一报表后，接受了本地规划岗。普丽娅负责接紧急来电，并记下需要艾玛处理的事项。这些细节都写进了试行方案。
 
-Daniel 提着小过夜包赶来。Emma 问他，当天就回来，怎么还收拾了这个包。他说要把包留在区域办公室的储物柜里，周二用。他已经确认有柜子可用，却没想过在火车上吃什么。
+丹尼尔提着小过夜包赶来。艾玛问他，当天就回来，怎么还收拾了这个包。他说要把包留在区域办公室的储物柜里，周二用。他已经确认有柜子可用，却没想过在火车上吃什么。
 
 “我以为你这周会让我自己买面包。”他说。
 
@@ -54,25 +56,27 @@ Daniel 提着小过夜包赶来。Emma 问他，当天就回来，怎么还收�
 
 “到了要不要打电话？”他问。
 
-“有空就发条消息。我那时会和 Priya 在一起。”
+“有空就发条消息。我那时会和普丽娅在一起。”
 
-Daniel 从口袋里拿出一个写着发车时间的票套，递给她。他又把面包店的名字抄了一遍。空白的一面写着“周三”，后面跟着问号。
+丹尼尔从口袋里拿出一个写着发车时间的票套，递给她。他又把面包店的名字抄了一遍。空白的一面写着“周三”，后面跟着问号。
 
 “晚饭？”他说。
 
 “周四可以。你周三回来，我那天有个客户要晚点见。”
 
-他借了支笔改了日期，又在周四下面写了个时间，给她看过，才把便条放回她手里。那天早上，Emma 第一次越过眼前的火车，望向站台远端。阳光已经照在最后一节车厢的顶上。她一直顾着看时间，竟没留意天已经亮了。
+他借了支笔改了日期，又在周四下面写了个时间，给她看过，才把便条放回她手里。那天早上，艾玛第一次越过眼前的火车，望向站台远端。阳光已经照在最后一节车厢的顶上。她一直顾着看时间，竟没留意天已经亮了。
 
-在公司，头一个电话还没来，Priya 就打开了共享记录。她指给 Emma 看库存团队要在哪儿填写报表合计。有一栏记待处理问题，另一栏写负责人。Emma 给周三要见的客户加了一行。中午，库存团队填上数据，Priya 对照通话记录核查了一遍，让 Emma 放心去赴下午的拍摄约。
+在公司，头一个电话还没来，普丽娅就打开了共享记录。她指给艾玛看库存团队要在哪儿填写报表合计。有一栏记待处理问题，另一栏写负责人。艾玛给周三要见的客户加了一行。中午，库存团队填上数据，普丽娅对照通话记录核查了一遍，让艾玛放心去赴下午的拍摄约。
 
-Emma 带着相机去了城另一头的自行车维修店。店主想拍两位维修技师工作的样子。打开相机包前，她先问他们想站在哪儿。一位技师抬头指向门口，说那儿光线好，就算阴天也一样。
+艾玛带着相机去了城另一头的自行车维修店。店主想拍两位维修技师工作的样子。打开相机包前，她先问他们想站在哪儿。一位技师抬头指向门口，说那儿光线好，就算阴天也一样。
 
-临走时，她的手机亮了。Daniel 发来一张照片，新办公桌上放着空纸袋。他说第一个上午很顺利，问她拍了些什么。
+临走时，她的手机亮了。丹尼尔发来一张照片，新办公桌上放着空纸袋。他说第一个上午很顺利，问她拍了些什么。
 
-Emma 给他发了张门口的照片。画面里，技师还在想手该放哪儿。
+艾玛给他发了张门口的照片。画面里，技师还在想手该放哪儿。
 
 “剩下的周四给你看。”她写道。
+
+她差点又发了第二张。那张里师傅的脸没拍进去，扶着车轮的手上却有一道浅色的月牙形疤痕。她以为那只是光线照出来的一道白印。艾玛把相机收好。等把照片拿回店里，可以先征求他的意见。
 
 ## 03. New Vocabulary
 
@@ -164,7 +168,7 @@ Emma 给他发了张门口的照片。画面里，技师还在想手该放哪儿
 | stationery | Order stationery for the new office. | 为新办公室订购文具。 |
 | flag | Flag any question that needs a reply. | 标记所有需要答复的问题。 |
 | backlog | The team cleared the backlog by noon. | 团队在中午前处理完积压事项。 |
-| liaison | Priya is the liaison for the trial. | Priya 是试行安排的联络员。 |
+| liaison | Priya is the liaison for the trial. | 普丽娅是试行安排的联络员。 |
 | continuity | The roster maintains continuity during leave. | 值班表确保休假期间工作持续运作。 |
 | responsiveness | The review will assess responsiveness to calls. | 复核会评估来电响应能力。 |
 | turnaround | The usual turnaround is two working days. | 通常处理周期是两个工作日。 |
@@ -271,7 +275,7 @@ Emma 给他发了张门口的照片。画面里，技师还在想手该放哪儿
 
 ### before + 从句或动名词
 
-*Before opening her case, she asked where they would like to stand.* 两个动作的主语都是 Emma，因此可写成 **before opening**。主语不同的时候可加完整从句。拓展：*Before she left, Priya checked the log.*（她离开前，Priya 查看了记录。）
+*Before opening her case, she asked where they would like to stand.* 两个动作的主语都是艾玛，因此可写成 **before opening**。主语不同的时候可加完整从句。拓展：*Before she left, Priya checked the log.*（她离开前，普丽娅查看了记录。）
 
 ### so … that … 描述结果
 
@@ -290,7 +294,7 @@ Emma 给他发了张门口的照片。画面里，技师还在想手该放哪儿
 
 ## 11. Study Checklist
 
-- 不看译文，分开说说 Daniel 的行程与 Priya 的代班安排。
+- 不看译文，分开说说丹尼尔的行程与普丽娅的代班安排。
 - 用 **duty roster**、**shared log** 和 **flag** 写一段三句交接说明。
 - 分别用 **by noon** 和 **before leaving** 写两句工作记录。
 - 完成[本章练习](../exercises/chapter-24-quiz.md)，再核对[答案与逐题解析](../answers/answer-key.md#chapter-24)。

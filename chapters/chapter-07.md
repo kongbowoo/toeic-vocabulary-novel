@@ -34,25 +34,25 @@ After they hung up, Daniel put his phone down beside the clean cup. The rain had
 
 ## 02. Chinese Translation
 
-周六晚上十一点四十八分，Daniel 正站在厨房窗边，手机上忽然弹出一条通知。外面下起了雨，街对面面包店的灯光映在湿漉漉的路面上，一直延伸到他家门口附近。私人邮箱里的邮件主题是《说好发给你的桥》。Emma 把照片放在了附件里，下面还有一句：“洗出来的照片比电子版暖一些。我给你带一张。”
+周六晚上十一点四十八分，丹尼尔正站在厨房窗边，手机上忽然弹出一条通知。外面下起了雨，街对面面包店的灯光映在湿漉漉的路面上，一直延伸到他家门口附近。私人邮箱里的邮件主题是《说好发给你的桥》。艾玛把照片放在了附件里，下面还有一句：“洗出来的照片比电子版暖一些。我给你带一张。”
 
-他打开照片，放大了小船从桥下经过的那一角。他想起文化节结束后，他们在桥上站了很久。有个穿黄色雨衣的男孩问 Emma 在等什么。“等船呀。”她告诉他，尽管那些船已经过去两趟了。Daniel 喜欢她那副一点也不介意再等一回的样子。
+他打开照片，放大了小船从桥下经过的那一角。他想起文化节结束后，他们在桥上站了很久。有个穿黄色雨衣的男孩问艾玛在等什么。“等船呀。”她告诉他，尽管那些船已经过去两趟了。丹尼尔喜欢她那副一点也不介意再等一回的样子。
 
-他开始写回信。“谢谢你发来照片。”这口气像极了他给供应商回的收件确认。他把草稿留在屏幕上，去洗咖啡杯。回来时，工作邮箱里多了一封标着“紧急”的邮件。David 转发了一条客户的语音留言。客户想知道，修改后的交付时间表能否在周一中午前准备好。
+他开始写回信。“谢谢你发来照片。”这口气像极了他给供应商回的收件确认。他把草稿留在屏幕上，去洗咖啡杯。回来时，工作邮箱里多了一封标着“紧急”的邮件。戴维转发了一条客户的语音留言。客户想知道，修改后的交付时间表能否在周一中午前准备好。
 
-David 也抄送了 Emma。他补了一句：“今晚不用回复。我周一给客户打电话，问清楚他们最想先确认哪些日期。”这安排很妥当，可 Daniel 还是忍不住想，以前做项目时，David 和 Emma 有多少个周末是一起忙过去的。在办公室里，David 看一眼 Emma 的表情，就知道什么时候该多给她一点思考时间。Daniel 也才刚开始留意到这些细节。
+戴维也抄送了艾玛。他补了一句：“今晚不用回复。我周一给客户打电话，问清楚他们最想先确认哪些日期。”这安排很妥当，可丹尼尔还是忍不住想，以前做项目时，戴维和艾玛有多少个周末是一起忙过去的。在办公室里，戴维看一眼艾玛的表情，就知道什么时候该多给她一点思考时间。丹尼尔也才刚开始留意到这些细节。
 
-凌晨零点零四分，Daniel 回到私人邮箱。他删掉了草稿的第一行，重新写道：“这座桥跟我记得的一模一样。那时我其实还想多待一会儿。”他又读了一遍，趁自己还没改主意，把邮件发了出去。
+凌晨零点零四分，丹尼尔回到私人邮箱。他删掉了草稿的第一行，重新写道：“这座桥跟我记得的一模一样。那时我其实还想多待一会儿。”他又读了一遍，趁自己还没改主意，把邮件发了出去。
 
-城市另一头，Emma 正在台灯下看那张洗出来的照片。她刚关掉办公聊天软件的通知。收到 Daniel 的邮件后，她打开了两人的私聊。“还没睡吗？”她打字问。还没等他回，她又发了一句：“我也想再待一会儿。”
+城市另一头，艾玛正在台灯下看那张洗出来的照片。她刚关掉办公聊天软件的通知。收到丹尼尔的邮件后，她打开了两人的私聊。“还没睡吗？”她打字问。还没等他回，她又发了一句：“我也想再待一会儿。”
 
-Daniel 拿起手机。“我可以打给你吗？”
+丹尼尔拿起手机。“我可以打给你吗？”
 
-Emma 自己先按下了通话键。有那么一瞬，Daniel 听见两处的雨声叠在一起。接着，Emma 问他是不是在担心 David 那条消息。他说是有点担心，却也说自己想的并非交付日期。电话里安静了片刻。
+艾玛自己先按下了通话键。有那么一瞬，丹尼尔听见两处的雨声叠在一起。接着，艾玛问他是不是在担心戴维那条消息。他说是有点担心，却也说自己想的并非交付日期。电话里安静了片刻。
 
-“我跟 David 以前经常一起加班，”她说，“他回来的时候，我也不知道他是不是希望一切都回到从前。可今天站在桥上的时候，我一次也没想起工作的事。”
+“我跟戴维以前经常一起加班，”她说，“他回来的时候，我也不知道他是不是希望一切都回到从前。可今天站在桥上的时候，我一次也没想起工作的事。”
 
-Daniel 把椅子拉到窗前。“下周六，你愿意跟我再去一次吗？”
+丹尼尔把椅子拉到窗前。“下周六，你愿意跟我再去一次吗？”
 
 “去那座桥？”
 
@@ -60,7 +60,7 @@ Daniel 把椅子拉到窗前。“下周六，你愿意跟我再去一次吗？�
 
 “这回得你带相机，”她说，“我想看看你会留意到什么。”
 
-挂断电话后，Daniel 把手机放在洗干净的杯子旁。雨停了。对面面包店的厨房里，已经有人打开了灯。他设了个提醒，周五给相机电池充电。接着，他又给周六早晨设了一条提醒：“带两杯咖啡。”
+挂断电话后，丹尼尔把手机放在洗干净的杯子旁。雨停了。对面面包店的厨房里，已经有人打开了灯。他设了个提醒，周五给相机电池充电。接着，他又给周六早晨设了一条提醒：“带两杯咖啡。”
 
 ## 03. New Vocabulary
 
@@ -123,14 +123,14 @@ Daniel 把椅子拉到窗前。“下周六，你愿意跟我再去一次吗？�
 | enlarge | Enlarge the image to read the label. | 把图放大来看标签。 |
 | acknowledgment | The applicant received an acknowledgment by email. | 申请人通过邮件收到了收件确认。 |
 | draft | Save the reply as a draft. | 把回复保存为草稿。 |
-| forward | Please forward the notice to Emma. | 请把通知转发给 Emma。 |
-| voicemail | David left a voicemail after the office closed. | 下班后 David 留了一条语音留言。 |
+| forward | Please forward the notice to Emma. | 请把通知转发给艾玛。 |
+| voicemail | David left a voicemail after the office closed. | 下班后戴维留了一条语音留言。 |
 | copy | Please copy me on your reply. | 请在回复时抄送我。 |
 | respond | We will respond to your inquiry on Monday. | 我们会在周一答复你的询问。 |
 | clarify | Could you clarify which dates are final? | 你能说明哪些日期已确定吗？ |
 | follow-up | I'll send a follow-up after the call. | 通话后我会发一条跟进消息。 |
 | delete | Delete the duplicate entry. | 删除重复条目。 |
-| private | Emma replied in a private chat. | Emma 在私聊里回复了。 |
+| private | Emma replied in a private chat. | 艾玛在私聊里回复了。 |
 | pause | There was a brief pause before she answered. | 她停顿了一下才回答。 |
 | reminder | Set a reminder for Friday afternoon. | 设一条周五下午的提醒。 |
 | battery | The camera battery is fully charged. | 相机电池已经充满了。 |
@@ -138,7 +138,7 @@ Daniel 把椅子拉到窗前。“下周六，你愿意跟我再去一次吗？�
 | sender | The sender included a phone number. | 发件人附上了电话号码。 |
 | correspondence | Keep a record of all correspondence with the client. | 保留与客户的全部通信记录。 |
 | inquiry | We received an inquiry about delivery times. | 我们收到了一条关于交付时间的咨询。 |
-| extension | Dial extension 204 to speak to David. | 拨分机 204 找 David。 |
+| extension | Dial extension 204 to speak to David. | 拨分机 204 找戴维。 |
 | operator | The operator transferred my call. | 接线员转接了我的电话。 |
 | transfer | Could you transfer me to the service desk? | 您能把我的电话转接到服务台吗？ |
 | reachable | I am reachable by phone until five. | 五点前可以打电话联系到我。 |
@@ -167,9 +167,9 @@ Daniel 把椅子拉到窗前。“下周六，你愿意跟我再去一次吗？�
 | 旧词 | 回顾句 | 中文 |
 |---|---|---|
 | photograph, festival, memorable, capture, reflect | The photograph captured a memorable moment at the festival: light reflecting off the river. | 这张照片捕捉了文化节上难忘的一刻，河面倒映着光。 |
-| detail, exhibition, recommend, nearby, gallery | Emma noticed a detail about the exhibition and recommended a nearby gallery. | Emma 留意到展览的一处细节，并推荐了一家附近的画廊。 |
-| invitation, interested, attend, workshop, beginner | The invitation asked whether Daniel was interested in attending a workshop for beginners. | 邀请函问 Daniel 是否有兴趣参加一场面向初学者的工作坊。 |
-| location, appointment, confirm, colleague, arrange | A colleague arranged an appointment and asked Emma to confirm the location. | 一位同事安排了一次会面，并请 Emma 确认地点。 |
+| detail, exhibition, recommend, nearby, gallery | Emma noticed a detail about the exhibition and recommended a nearby gallery. | 艾玛留意到展览的一处细节，并推荐了一家附近的画廊。 |
+| invitation, interested, attend, workshop, beginner | The invitation asked whether Daniel was interested in attending a workshop for beginners. | 邀请函问丹尼尔是否有兴趣参加一场面向初学者的工作坊。 |
+| location, appointment, confirm, colleague, arrange | A colleague arranged an appointment and asked Emma to confirm the location. | 一位同事安排了一次会面，并请艾玛确认地点。 |
 | urgent, supplier, client, delivery, deadline, revision, attach | The client set an urgent delivery deadline, so the supplier attached the revision to his reply. | 客户给出了紧迫的交付期限，供应商便在回复中附上修改稿。 |
 
 ## 06. Collocations
@@ -225,7 +225,7 @@ Daniel 把椅子拉到窗前。“下周六，你愿意跟我再去一次吗？�
 | 对比 | 区别与例句 |
 |---|---|
 | reply / respond | 两者作动词时都能接 to。reply 常指回话或回信，respond 范围更广，也可指对事件采取行动。She replied to my email. / The team responded to the outage. |
-| forward / copy | forward 转发已有消息，copy 指将某人加入一封邮件的抄送栏。Forward the original to David. / Copy me on your reply. |
+| forward / copy | forward 转发已有消息，copy 指将某人加入一封邮件的抄送栏。Forward the original to 戴维. / Copy me on your reply. |
 | attachment / link | attachment 是随邮件发送的文件，link 是指向资源的链接。Open the attachment. / Follow the link to the shared folder. |
 | extension / transfer | telephone extension 是分机号码，transfer a call 指把通话转到另一位接听者或部门。Dial extension 204. / I'll transfer your call to Accounts. |
 | private / confidential | private 强调私人用途或访问范围，confidential 强调信息应保密。We spoke in a private chat. / The client list is confidential. |
@@ -238,18 +238,18 @@ Daniel 把椅子拉到窗前。“下周六，你愿意跟我再去一次吗？�
 
 ### 过去完成时
 
-*David had forwarded a voicemail from the client.* Daniel 回来看到邮件，是过去的参照点。David 转发语音留言发生得更早，因此用 **had + 过去分词**。对比 *David forwarded a voicemail, and Daniel read the email later.* 如果按发生顺序讲述，两处也可以用一般过去时。
+*David had forwarded a voicemail from the client.* 丹尼尔回来看到邮件，是过去的参照点。戴维转发语音留言发生得更早，因此用 **had + 过去分词**。对比 *David forwarded a voicemail, and Daniel read the email later.* 如果按发生顺序讲述，两处也可以用一般过去时。
 
 ### Would it be all right if I called?
 
-**Would it be all right if + 主语 + 一般过去时** 用来礼貌地征求许可。Daniel 的 *called* 指接下来可能发生的电话。职场例句：*Would it be all right if I copied Emma on the reply?*（我可以在回复里抄送 Emma 吗？）
+**Would it be all right if + 主语 + 一般过去时** 用来礼貌地征求许可。丹尼尔的 *called* 指接下来可能发生的电话。职场例句：*Would it be all right if I copied Emma on the reply?*（我可以在回复里抄送艾玛吗？）
 
 ## 10. Business Dialogue
 
 | Speaker | English | 中文 |
 |---|---|---|
 | Operator | Good morning. How may I direct your call? | 早上好，请问您要找哪位？ |
-| Caller | Could you transfer me to David Brown at extension 204? | 能帮我转接到 204 分机找 David Brown 吗？ |
+| Caller | Could you transfer me to David Brown at extension 204? | 能帮我转接到 204 分机找戴维·布朗吗？ |
 | Operator | He's on another call. Would you like to leave a voicemail? | 他正在通话。您要留条语音留言吗？ |
 | Caller | Yes, please. I'd like to clarify the delivery dates in the attachment. | 好的。我想确认一下附件里的交付日期。 |
 | Operator | Certainly. Is there a number where he can reach you? | 好的。他可以打哪个号码联系您？ |

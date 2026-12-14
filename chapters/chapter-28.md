@@ -26,33 +26,33 @@ Emma looked back at the window. A cyclist had stopped to read the hours, one foo
 
 “Let's meet at the corner at ten,” she wrote. “We can decide where to go from there.”
 
-Before she left, she took one more photograph from the pavement. This time she included the whole window. Back at her desk she put the association's card beside her keyboard, opened a new folder for the inquiry, and left the original file where it was. The photo in the window already had a place. She wanted time to decide where else it might go.
+Before she left, she took one more photograph from the pavement. This time she included the whole window. Back at her desk she put the association's card beside her keyboard, opened a new folder for the inquiry, and left the original file where it was. The card named the organizer on the front. On the back, beneath the email address, there was a small logo for the fair's sponsor. Emma recognized the lettering from a client presentation at the agency: Anderson Retail Group. She put the card with the inquiry rather than with her print receipt. The shop window was the only place the mechanic had agreed to so far.
 
 ## 02. Chinese Translation
 
-周六早上八点，店主回复了 Emma 的邮件。他确认了版式，也确认周六的营业时间无误。Emma 把确认后的文件发给印刷店，要求用哑光纸印一份。印刷店安排她十点十五分取件。十一点前，她带着夹在两片硬纸板之间的照片到了自行车店。
+周六早上八点，店主回复了艾玛的邮件。他确认了版式，也确认周六的营业时间无误。艾玛把确认后的文件发给印刷店，要求用哑光纸印一份。印刷店安排她十点十五分取件。十一点前，她带着夹在两片硬纸板之间的照片到了自行车店。
 
-店主手里拿着抹布来开门。他已把旧价目牌移到了柜台上，把玻璃擦了两遍。他们把新照片举到窗前，一辆公交车驶过，照片里的车轮依然看得清。Emma 到外面看了看营业时间。数字比原来大了，修车说明也只有一行，走过时就能看完。
+店主手里拿着抹布来开门。他已把旧价目牌移到了柜台上，把玻璃擦了两遍。他们把新照片举到窗前，一辆公交车驶过，照片里的车轮依然看得清。艾玛到外面看了看营业时间。数字比原来大了，修车说明也只有一行，走过时就能看完。
 
-Emma 还站在人行道上，修车师傅就到了。他隔着玻璃看照片，又读了图片说明。上面没有名字。他敲了敲玻璃，正好是照片里那只手的位置，然后进店系上围裙。过了几分钟，Emma 看见他从后屋又搬出一个车轮。她想，从拍那张照片到现在，他已经修了多少个车轮呢？
+艾玛还站在人行道上，修车师傅就到了。他隔着玻璃看照片，又读了图片说明。上面没有名字。他敲了敲玻璃，正好是照片里那只手的位置，然后进店系上围裙。过了几分钟，艾玛看见他从后屋又搬出一个车轮。她想，从拍那张照片到现在，他已经修了多少个车轮呢？
 
-一位社区协会的女士停下来看照片。她正在为春季街市准备传单，想把这张照片用在封面上。她的预算不多，周一前就得定下来。Emma 当天下午能把原尺寸文件发给她吗？
+一位社区协会的女士停下来看照片。她正在为春季街市准备传单，想把这张照片用在封面上。她的预算不多，周一前就得定下来。艾玛当天下午能把原尺寸文件发给她吗？
 
-她连胶带卷都还没收起来，就有人注意到了这张照片，Emma 很高兴。她也想起师傅周五说的话。他同意把照片贴在店铺橱窗上，前提是图片说明里不写他的名字。传单会发到社区以外，或许也有人能像他自己一样认出那只手。
+她连胶带卷都还没收起来，就有人注意到了这张照片，艾玛很高兴。她也想起师傅周五说的话。他同意把照片贴在店铺橱窗上，前提是图片说明里不写他的名字。传单会发到社区以外，或许也有人能像他自己一样认出那只手。
 
-Emma 请对方发封邮件，写明计划怎么用、要印多少份，以及协会是否打算把电子版放到网上。弄清使用范围、再征询师傅的意见后，她才能报价。女士把 Emma 的邮箱写在一张卡片背面。她说，如果用不了这张照片，协会也可以用一幅街景画。
+艾玛请对方发封邮件，写明计划怎么用、要印多少份，以及协会是否打算把电子版放到网上。弄清使用范围、再征询师傅的意见后，她才能报价。女士把艾玛的邮箱写在一张卡片背面。她说，如果用不了这张照片，协会也可以用一幅街景画。
 
-回到店里，Emma 向师傅说明了这件事。他想先看一眼版面样稿再决定，也想知道照片旁边会放什么、这次是不是依然不写名字。Emma 答应，在给协会答复前先把拟好的页面发给他。她把卡片放进口袋，和印刷店的小票分开放。
+回到店里，艾玛向师傅说明了这件事。他想先看一眼版面样稿再决定，也想知道照片旁边会放什么、这次是不是依然不写名字。艾玛答应，在给协会答复前先把拟好的页面发给他。她把卡片放进口袋，和印刷店的小票分开放。
 
-出了店门，Emma 的手机振动了一下。Daniel 这才抽出时间吃早餐，问她还在不在面包店附近。她说两人剩下的面包已经吃完了，她现在在自行车店。下午她要修图，如果他有空，周日可以一起喝杯咖啡。
+出了店门，艾玛的手机振动了一下。丹尼尔这才抽出时间吃早餐，问她还在不在面包店附近。她说两人剩下的面包已经吃完了，她现在在自行车店。下午她要修图，如果他有空，周日可以一起喝杯咖啡。
 
 “周日可以。”他回道，“要我找个地方订位吗？”
 
-Emma 回头看向橱窗。一位骑车人停下来看营业时间，一只脚还踩在踏板上。透过玻璃，她看见照片上师傅的手，也看见店里的师傅本人正伸手去拿工具。
+艾玛回头看向橱窗。一位骑车人停下来看营业时间，一只脚还踩在踏板上。透过玻璃，她看见照片上师傅的手，也看见店里的师傅本人正伸手去拿工具。
 
 “十点在街角见吧。”她写道，“到时候再决定去哪儿。”
 
-离开前，她在人行道上又拍了一张。这次她把整个橱窗都拍了进去。回到书桌前，她把协会的卡片放在键盘旁，新建了一个文件夹来存这次询价的资料，原始文件仍留在原处。照片在那扇窗上已经有了一个位置。至于它还能去哪儿，她想慢慢决定。
+离开前，她在人行道上又拍了一张。这次她把整个橱窗都拍了进去。回到书桌前，她把协会的卡片放在键盘旁，新建了一个文件夹来存这次询价的资料，原始文件仍留在原处。卡片正面印着主办方，背面的邮箱下方还有一个很小的赞助商标志。艾玛在公司的客户演示稿里见过那行字：安德森零售集团。她把卡片放进询价资料里，没和印刷收据放在一起。到目前为止，师傅只同意把照片放在店铺橱窗里。
 
 ## 03. New Vocabulary
 
@@ -269,7 +269,7 @@ Emma 回头看向橱窗。一位骑车人停下来看营业时间，一只脚还
 
 ## 11. Study Checklist
 
-- 用英文复述 Emma 为什么先核对用途、印量和上线计划，再决定是否报价。
+- 用英文复述艾玛为什么先核对用途、印量和上线计划，再决定是否报价。
 - 用 **whether** 写一句询问，再用 **once** 写一句说明后续动作。
 - 用 **mock-up** 和 **proof** 分别写一句给设计师或印刷店的工作消息。
 - 完成[本章练习](../exercises/chapter-28-quiz.md)，再核对[答案与逐题解析](../answers/answer-key.md#chapter-28)。

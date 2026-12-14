@@ -33,7 +33,7 @@ Daniel will attend Tuesday’s sample walkthrough. The regional lead will record
 1. **[第25章](../chapters/chapter-25.md) · 远程评审**。评审被改到几点？客户需要看什么？缺失数据未确认前怎么处理？
 2. **[第26章](../chapters/chapter-26.md) · 校样**。为什么要换纸？营业时间要怎么改？谁负责检查校样？
 3. **[第27章](../chapters/chapter-27.md) · 收货**。哪两项信息不一致？五点启用哪袋？错送的怎么处理？
-4. **[第28章](../chapters/chapter-28.md) · 用图范围**。Emma 报价前需要哪三项资料？她会向谁确认？
+4. **[第28章](../chapters/chapter-28.md) · 用图范围**。艾玛报价前需要哪三项资料？她会向谁确认？
 5. **[第29章](../chapters/chapter-29.md) · 临时站**。应在哪一站乘车？行人是否仍可通行？送货车怎么进？
 6. **[第30章](../chapters/chapter-30.md) · 工作交接与用图确认**。谁做现场讲解、谁记后续问题？照片和街景画各用于什么版本？
 
