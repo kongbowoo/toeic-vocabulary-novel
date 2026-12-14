@@ -32,6 +32,7 @@
 - [第二十四章：七点十二分](chapters/chapter-24.md)
 - [第二十五章：空着的凳子](chapters/chapter-25.md)
 - [第二十六章：透过橱窗](chapters/chapter-26.md)
+- [第二十七章：打烊之前](chapters/chapter-27.md)
 
 ## 学习资源
 

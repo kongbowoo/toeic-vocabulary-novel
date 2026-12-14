@@ -278,4 +278,4 @@ Emma 看了眼玻璃里摆着的面包，才回道：“在面包店，我要买
 - 复习 **caption** 和 **credit line**，各写一行用于同一张照片。
 - 完成[本章练习](../exercises/chapter-26-quiz.md)，再核对[答案与逐题解析](../answers/answer-key.md#chapter-26)。
 
-[← Chapter 25](chapter-25.md) · [学习进度](../study/progress.md)
+[← Chapter 25](chapter-25.md) · [学习进度](../study/progress.md) · [Chapter 27 →](chapter-27.md)
