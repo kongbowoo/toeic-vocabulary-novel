@@ -281,4 +281,4 @@ Emma 转了转文件夹，免得风掀开它。她想起自行车店门口的光
 - 用 **if ... and ...** 为一项工作写出两个必须同时满足的条件。
 - 完成[本章练习](../exercises/chapter-33-quiz.md)，再核对[答案与逐题解析](../answers/answer-key.md#chapter-33)。
 
-[← Chapter 32](chapter-32.md) · [学习进度](../study/progress.md)
+[← Chapter 32](chapter-32.md) · [学习进度](../study/progress.md) · [Chapter 34 →](chapter-34.md)

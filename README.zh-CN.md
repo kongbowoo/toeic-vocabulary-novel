@@ -39,6 +39,7 @@
 - [第三十一章：穿过店门](chapters/chapter-31.md)
 - [第三十二章：告示上写着什么](chapters/chapter-32.md)
 - [第三十三章：搭把手](chapters/chapter-33.md)
+- [第三十四章：先拍三张](chapters/chapter-34.md)
 
 ## 学习资源
 

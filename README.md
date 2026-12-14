@@ -39,6 +39,7 @@ A bilingual workplace romance for intermediate English learners targeting TOEIC 
 - [Chapter 31 — Through the Doorway](chapters/chapter-31.md)
 - [Chapter 32 — What the Notice Said](chapters/chapter-32.md)
 - [Chapter 33 — An Extra Pair of Hands](chapters/chapter-33.md)
+- [Chapter 34 — The First Three](chapters/chapter-34.md)
 
 ## Study resources
 
