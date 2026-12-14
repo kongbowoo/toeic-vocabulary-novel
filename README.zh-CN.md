@@ -37,6 +37,7 @@
 - [第二十九章：临时站](chapters/chapter-29.md)
 - [第三十章：能确定的事](chapters/chapter-30.md)
 - [第三十一章：穿过店门](chapters/chapter-31.md)
+- [第三十二章：告示上写着什么](chapters/chapter-32.md)
 
 ## 学习资源
 

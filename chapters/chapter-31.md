@@ -277,4 +277,4 @@ Emma 看了眼时间。她把晚上留给了修图，本来还想在那之前处
 - 用 **provided that** 写一条有条件的交付承诺。
 - 完成[本章练习](../exercises/chapter-31-quiz.md)，再核对[答案与逐题解析](../answers/answer-key.md#chapter-31)。
 
-[← Chapter 30](chapter-30.md) · [学习进度](../study/progress.md)
+[← Chapter 30](chapter-30.md) · [学习进度](../study/progress.md) · [Chapter 32 →](chapter-32.md)

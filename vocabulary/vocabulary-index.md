@@ -1,6 +1,6 @@
 # 词汇索引
 
-1335 个独立重点词条（按词头去重，不等于已掌握）。章节列为首次列入重点词表，而非首次在正文出现。
+1380 个独立重点词条（按词头去重，不等于已掌握）。章节列为首次列入重点词表，而非首次在正文出现。
 
 | Word | IPA | POS | 中文 | Chapter |
 |---|---|---|---|---|
@@ -1356,3 +1356,48 @@
 | completion date | kəmˈpliːʃən deɪt | n. | 完成日期 | 31 |
 | time estimate | ˈtaɪm ˌestəmət | n. | 用时预估 | 31 |
 | work order | ˈwɜːrk ˌɔːrdər | n. | 工作单；工单 | 31 |
+| consolidated feedback | kənˈsɑːlədeɪtɪd ˈfiːdbæk | n. | 汇总后的反馈 | 32 |
+| patch | pætʃ | n. | 一小片；斑块 | 32 |
+| same-day service | ˈseɪm deɪ ˌsɜːrvɪs | n. | 当日服务 | 32 |
+| bent | bent | adj. | 弯曲变形的 | 32 |
+| drop in | ˌdrɑːp ˈɪn | phr. v. | 顺便来访；无需预约到访 | 32 |
+| repair estimate | rɪˈper ˌestəmət | n. | 维修估价 | 32 |
+| in stock | ɪn ˈstɑːk | adj. phr. | 有现货的 | 32 |
+| finish | ˈfɪnɪʃ | n. | 饰面；表面处理 | 32 |
+| clicking | ˈklɪkɪŋ | adj. | 发出咔嗒声的 | 32 |
+| trouser leg | ˈtraʊzər leɡ | n. | 裤腿 | 32 |
+| brighten | ˈbraɪtən | v. | 调亮；使变明亮 | 32 |
+| copyedit | ˈkɑːpiˌedɪt | v. | 编辑文字；校订文案 | 32 |
+| qualifier | ˈkwɑːləfaɪər | n. | 限定语；限制条件 | 32 |
+| service promise | ˈsɜːrvɪs ˌprɑːmɪs | n. | 服务承诺 | 32 |
+| preliminary estimate | prɪˈlɪməneri ˈestəmət | n. | 初步估价 | 32 |
+| inspection fee | ɪnˈspekʃən fiː | n. | 检测费 | 32 |
+| parts availability | pɑːrts əˌveɪləˈbɪləti | n. | 零件供应情况 | 32 |
+| back order | ˈbæk ˌɔːrdər | n. | 缺货待发订单 | 32 |
+| order status | ˈɔːrdər ˌsteɪtəs | n. | 订单状态 | 32 |
+| stock entry | ˈstɑːk ˌentri | n. | 库存条目 | 32 |
+| stock listing | ˈstɑːk ˌlɪstɪŋ | n. | 库存清单；库存列表 | 32 |
+| variant | ˈveriənt | n. | 变体；型号款式 | 32 |
+| product code | ˈprɑːdʌkt koʊd | n. | 产品代码 | 32 |
+| restock date | ˈriːstɑːk deɪt | n. | 补货日期 | 32 |
+| inventory record | ˈɪnvəntɔːri ˌrekərd | n. | 库存记录 | 32 |
+| status field | ˈsteɪtəs fiːld | n. | 状态字段 | 32 |
+| sheet tab | ˈʃiːt tæb | n. | 工作表标签 | 32 |
+| separate row | ˈsepərət roʊ | n. | 单独一行 | 32 |
+| data discrepancy | ˈdeɪtə dɪˌskrepənsi | n. | 数据不一致 | 32 |
+| stock confirmation | ˈstɑːk ˌkɑːnfərˈmeɪʃən | n. | 库存确认 | 32 |
+| temporary closure | ˈtempəreri ˌkloʊʒər | n. | 临时关闭 | 32 |
+| riverbank | ˈrɪvərbæŋk | n. | 河岸 | 32 |
+| shared-use path | ˌʃerd ˈjuːs pæθ | n. | 步行骑行共用道 | 32 |
+| gradual slope | ˈɡrædʒuəl sloʊp | n. | 缓坡 | 32 |
+| ramp access | ræmp ˈækses | n. | 坡道通行 | 32 |
+| paved surface | ˈpeɪvd ˌsɜːrfɪs | n. | 铺装路面 | 32 |
+| trail map | ˈtreɪl mæp | n. | 步道地图 | 32 |
+| maintenance work | ˈmeɪntənəns wɜːrk | n. | 维修作业 | 32 |
+| access point | ˈækses pɔɪnt | n. | 入口；通行点 | 32 |
+| provisional date | prəˈvɪʒənəl deɪt | n. | 暂定日期 | 32 |
+| booking requirement | ˈbʊkɪŋ rɪˌkwaɪərmənt | n. | 预约要求 | 32 |
+| replacement stock | rɪˈpleɪsmənt stɑːk | n. | 备换库存 | 32 |
+| stock replenishment | ˈstɑːk rɪˌplenɪʃmənt | n. | 库存补充 | 32 |
+| sales inquiry | ˈseɪlz ˌɪnkwəri | n. | 销售咨询 | 32 |
+| stairway | ˈsterweɪ | n. | 楼梯；阶梯通道 | 32 |
