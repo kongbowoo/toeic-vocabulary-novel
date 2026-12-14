@@ -645,3 +645,35 @@
 14. **B** — 招聘协调员规定申请陈述要附两项当前职责的例子。
 
 15. **C** — 最后一条邮件明确写截止时间为 Friday at noon。
+
+## [Chapter 21](../exercises/chapter-21-quiz.md)
+
+1. **B** — mandatory field 指必填栏位。其余选项表示便携、区域或冰冻。
+
+2. **A** — will 后接动词原形 notify。其他选项分别是名词、过去式或过去分词、第三人称单数。
+
+3. **D** — before 在这里是介词，后接动名词 pressing。
+
+4. **C** — redact 表示遮去敏感内容，此处要求隐藏客户姓名。
+
+5. **A** — exceed the size limit 意为超过大小上限，能解释系统为何警告。
+
+6. **B** — prior approval 是事先批准，与订房前询问一致。
+
+7. **D** — would rather A than B 中两边用动词原形，故选 send。
+
+8. **C** — confirmation email 是确认邮件，可用于查证系统已收件。
+
+9. **A** — 紧接着说两份材料缺一不可，因此 mandatory 意为必交的。
+
+10. **C** — 向评审分享样例前要遮去客户姓名，因此用 redact。
+
+11. **B** — 这里说的是文件大小，megabytes 是兆字节。字符、段落和走廊不是文件大小单位。
+
+12. **D** — 上一句说系统会发送确认邮件，保存邮件作为记录与提交说明衔接。
+
+13. **B** — 状态表中 11:46 a.m. 一行明确显示 Received。
+
+14. **C** — 10:58 的记录提示文件太大，Mira 所发消息明确说自己换成了一页 PDF。
+
+15. **D** — 最后一条信息说 interview invitations will go out the following Tuesday。

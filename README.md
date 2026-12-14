@@ -26,6 +26,7 @@ A bilingual workplace romance for intermediate English learners targeting TOEIC 
 - [18 — The Return Address](chapters/chapter-18.md)
 - [19 — The Empty Column](chapters/chapter-19.md)
 - [20 — The Terms of Staying](chapters/chapter-20.md)
+- [21 — Before Noon](chapters/chapter-21.md)
 
 ## Study resources
 
