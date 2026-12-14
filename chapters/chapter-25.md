@@ -299,4 +299,4 @@ Daniel 临走前，把剩下的饼干收进铁盒，放在桌上。Emma 找了�
 - 分别用 **in person** 和 **in-person** 写一句会议安排。
 - 完成[本章练习](../exercises/chapter-25-quiz.md)，再核对[答案与逐题解析](../answers/answer-key.md#chapter-25)。
 
-[← Chapter 24](chapter-24.md) · [学习进度](../study/progress.md)
+[← Chapter 24](chapter-24.md) · [学习进度](../study/progress.md) · [Chapter 26 →](chapter-26.md)

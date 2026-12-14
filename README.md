@@ -31,6 +31,7 @@ A bilingual workplace romance for intermediate English learners targeting TOEIC 
 - [23 — In Writing](chapters/chapter-23.md)
 - [24 — Seven Twelve](chapters/chapter-24.md)
 - [25 — The Empty Stool](chapters/chapter-25.md)
+- [Chapter 26 — Through the Shop Window](chapters/chapter-26.md)
 
 ## Study resources
 
