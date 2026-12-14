@@ -1,6 +1,6 @@
 # 词汇索引
 
-885 个独立重点词条（按词头去重，不等于已掌握）。章节列为首次列入重点词表，而非首次在正文出现。
+930 个独立重点词条（按词头去重，不等于已掌握）。章节列为首次列入重点词表，而非首次在正文出现。
 
 | Word | IPA | POS | 中文 | Chapter |
 |---|---|---|---|---|
@@ -906,3 +906,48 @@
 | withdraw | wɪðˈdrɔː | v. | 撤回 | 21 |
 | proceed | prəˈsiːd | v. | 继续进行 | 21 |
 | verifiable | ˈverəfaɪəbəl | adj. | 可核实的 | 21 |
+| lift | lɪft | n. | 电梯（英式） | 22 |
+| advice | ədˈvaɪs | n. | 建议 | 22 |
+| attempt | əˈtempt | n. | 尝试 | 22 |
+| interviewer | ˈɪntərvjuːər | n. | 面试官 | 22 |
+| tick | tɪk | n. | 对勾；勾选标记 | 22 |
+| unworkable | ʌnˈwɜːrkəbəl | adj. | 不可行的 | 22 |
+| nod | nɑːd | v. | 点头 | 22 |
+| regular | ˈreɡjələr | adj. | 固定的；定期的 | 22 |
+| dinner | ˈdɪnər | n. | 晚饭 | 22 |
+| update | ˈʌpdeɪt | n. | 最新消息；进展 | 22 |
+| triangle | ˈtraɪæŋɡəl | n. | 三角形 | 22 |
+| awning | ˈɔːnɪŋ | n. | 遮雨篷；遮阳篷 | 22 |
+| narrow | ˈnæroʊ | adj. | 窄的 | 22 |
+| unfold | ʌnˈfoʊld | v. | 展开 | 22 |
+| video | ˈvɪdioʊ | n. | 视频 | 22 |
+| equal | ˈiːkwəl | adj. | 相等的；一样的 | 22 |
+| half | hæf | n. | 一半 | 22 |
+| probing | ˈproʊbɪŋ | adj. | 深入追问的 | 22 |
+| specific | spəˈsɪfɪk | adj. | 具体的；明确的 | 22 |
+| pertinent | ˈpɜːrtənənt | adj. | 相关的；切题的 | 22 |
+| succinct | səkˈsɪŋkt | adj. | 简明的 | 22 |
+| articulate | ɑːrˈtɪkjəleɪt | v. | 清楚表达 | 22 |
+| illustrate | ˈɪləstreɪt | v. | 说明；举例说明 | 22 |
+| quantify | ˈkwɑːntəfaɪ | v. | 量化 | 22 |
+| measurable | ˈmeʒərəbəl | adj. | 可衡量的 | 22 |
+| tradeoff | ˈtreɪdɔːf | n. | 取舍；权衡 | 22 |
+| scenario | səˈnæriˌoʊ | n. | 情境；设想 | 22 |
+| viable | ˈvaɪəbəl | adj. | 可行的 | 22 |
+| constraint | kənˈstreɪnt | n. | 约束；限制条件 | 22 |
+| tentatively | ˈtentətɪvli | adv. | 暂定地 | 22 |
+| debrief | diːˈbriːf | v. | 事后复盘；听取汇报 | 22 |
+| observation | ˌɑːbzərˈveɪʃən | n. | 观察；观察所得 | 22 |
+| rating | ˈreɪtɪŋ | n. | 评级；评分 | 22 |
+| rubric | ˈruːbrɪk | n. | 评分标准 | 22 |
+| benchmark | ˈbentʃmɑːrk | n. | 基准 | 22 |
+| verification | ˌverəfɪˈkeɪʃən | n. | 核实；验证 | 22 |
+| deliberation | dɪˌlɪbəˈreɪʃən | n. | 审议；慎重讨论 | 22 |
+| hesitation | ˌhezɪˈteɪʃən | n. | 犹豫 | 22 |
+| verdict | ˈvɜːrdɪkt | n. | 裁决；最终判断 | 22 |
+| recommendation | ˌrekəmenˈdeɪʃən | n. | 建议；推荐意见 | 22 |
+| nomination | ˌnɑːməˈneɪʃən | n. | 提名 | 22 |
+| endorsement | ɪnˈdɔːrsmənt | n. | 支持；认可 | 22 |
+| negotiable | nɪˈɡoʊʃiəbəl | adj. | 可协商的 | 22 |
+| practical | ˈpræktɪkəl | adj. | 实际可行的；实用的 | 22 |
+| reflective | rɪˈflektɪv | adj. | 善于反思的；沉思的 | 22 |

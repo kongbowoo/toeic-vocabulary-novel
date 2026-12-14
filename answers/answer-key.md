@@ -677,3 +677,35 @@
 14. **C** — 10:58 的记录提示文件太大，Mira 所发消息明确说自己换成了一页 PDF。
 
 15. **D** — 最后一条信息说 interview invitations will go out the following Tuesday。
+
+## [Chapter 22](../exercises/chapter-22-quiz.md)
+
+1. **B** — some advice 表示一些建议。advise 是动词。
+
+2. **A** — 容量不足使原日期无法执行。tentative 只表示暂定。
+
+3. **D** — so + 副词 + that 引出结果。
+
+4. **B** — quantify 表示用数字量化。其余选项与数值无关。
+
+5. **A** — negotiable 表示可协商。
+
+6. **C** — 介词 without 后用动名词 opening。
+
+7. **C** — 给出两次交付日期有助于使例子具体，因此用 specific。
+
+8. **D** — probing 指深入追问原因。
+
+9. **A** — 下文描述一个假设案例，请根据所给情境准备。
+
+10. **C** — 仓库当天处理能力有限，是方案的限制条件。
+
+11. **B** — 既定配送方案不可行，应提出可行的替代方案。
+
+12. **D** — 邮件是面试准备说明，最后交代陈述时间。
+
+13. **C** — 日程表中 Daniel 的方式为 Video。
+
+14. **A** — 面试通知请 Emma 带规划样例。
+
+15. **B** — 通知最后一句说下周初会有进展。

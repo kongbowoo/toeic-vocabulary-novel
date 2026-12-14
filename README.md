@@ -27,6 +27,7 @@ A bilingual workplace romance for intermediate English learners targeting TOEIC 
 - [19 — The Empty Column](chapters/chapter-19.md)
 - [20 — The Terms of Staying](chapters/chapter-20.md)
 - [21 — Before Noon](chapters/chapter-21.md)
+- [22 — The Second Question](chapters/chapter-22.md)
 
 ## Study resources
 
