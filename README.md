@@ -25,6 +25,7 @@ A bilingual workplace romance for intermediate English learners targeting TOEIC 
 - [17 — The Thirteenth Photograph](chapters/chapter-17.md)
 - [18 — The Return Address](chapters/chapter-18.md)
 - [19 — The Empty Column](chapters/chapter-19.md)
+- [20 — The Terms of Staying](chapters/chapter-20.md)
 
 ## Study resources
 

@@ -1,6 +1,6 @@
 # 词汇索引
 
-795 个独立重点词条（按词头去重，不等于已掌握）。章节列为首次列入重点词表，而非首次在正文出现。
+840 个独立重点词条（按词头去重，不等于已掌握）。章节列为首次列入重点词表，而非首次在正文出现。
 
 | Word | IPA | POS | 中文 | Chapter |
 |---|---|---|---|---|
@@ -816,3 +816,48 @@
 | seniority | ˌsiːniˈɔːrəti | n. | 资历；职级 | 19 |
 | incumbent | ɪnˈkʌmbənt | n. | 现任人员 | 19 |
 | secondment | sɪˈkɑːndmənt | n. | 借调；临时外派 | 19 |
+| bell | bel | n. | 铃 | 20 |
+| hallway | ˈhɔːlweɪ | n. | 走廊 | 20 |
+| neighbor | ˈneɪbər | n. | 邻居 | 20 |
+| newspaper | ˈnuːzpeɪpər | n. | 报纸 | 20 |
+| brick | brɪk | n. | 砖 | 20 |
+| cushion | ˈkʊʃən | n. | 坐垫；靠垫 | 20 |
+| promise | ˈprɑːmɪs | n. | 承诺 | 20 |
+| printout | ˈprɪntaʊt | n. | 打印件 | 20 |
+| pour | pɔːr | v. | 倒；倾注 | 20 |
+| overnight | ˌoʊvərˈnaɪt | adv. | 过夜；一夜之间 | 20 |
+| consecutive | kənˈsekjətɪv | adj. | 连续的 | 20 |
+| butter | ˈbʌtər | n. | 黄油 | 20 |
+| kettle | ˈketəl | n. | 水壶 | 20 |
+| bid | bɪd | n. | 投标；投标方案 | 20 |
+| planner | ˈplænər | n. | 规划人员；计划者 | 20 |
+| fixed | fɪkst | adj. | 固定的 | 20 |
+| possibility | ˌpɑːsəˈbɪləti | n. | 可能性；可能的选项 | 20 |
+| actual | ˈæktʃuəl | adj. | 实际的；具体的 | 20 |
+| paragraph | ˈpærəɡræf | n. | 段落 | 20 |
+| informed | ɪnˈfɔːrmd | adj. | 知情的 | 20 |
+| quietly | ˈkwaɪətli | adv. | 轻声地；安静地 | 20 |
+| handwriting | ˈhændraɪtɪŋ | n. | 笔迹；手写文字 | 20 |
+| untouched | ʌnˈtʌtʃt | adj. | 未动过的 | 20 |
+| stipulate | ˈstɪpjəleɪt | v. | 规定；明确要求 | 20 |
+| counteroffer | ˈkaʊntərɔːfər | n. | 还价；反提议 | 20 |
+| flexible | ˈfleksəbəl | adj. | 灵活的 | 20 |
+| variable | ˈveriəbəl | adj. | 可变的；不固定的 | 20 |
+| hybrid | ˈhaɪbrɪd | adj. | 混合的 | 20 |
+| onsite | ˌɑːnˈsaɪt | adj. | 现场的；在办公地点的 | 20 |
+| remote | rɪˈmoʊt | adj. | 远程的 | 20 |
+| workweek | ˈwɜːrkwiːk | n. | 工作周；一周工作时间 | 20 |
+| proportion | prəˈpɔːrʃən | n. | 比例；份额 | 20 |
+| commuter | kəˈmjuːtər | n. | 通勤者 | 20 |
+| round-trip | ˈraʊnd trɪp | adj. | 往返的 | 20 |
+| lodging | ˈlɑːdʒɪŋ | n. | 住宿 | 20 |
+| wording | ˈwɜːrdɪŋ | n. | 措辞 | 20 |
+| contribution | ˌkɑːntrəˈbjuːʃən | n. | 贡献；捐款 | 20 |
+| cite | saɪt | v. | 引用；举出 | 20 |
+| omit | oʊˈmɪt | v. | 省略；遗漏 | 20 |
+| presentable | prɪˈzentəbəl | adj. | 拿得出手的；体面的 | 20 |
+| competency | ˈkɑːmpətənsi | n. | 胜任能力；技能 | 20 |
+| supervision | ˌsuːpərˈvɪʒən | n. | 监督；管理 | 20 |
+| workable | ˈwɜːrkəbəl | adj. | 可行的 | 20 |
+| mutual | ˈmjuːtʃuəl | adj. | 双方共同的；相互的 | 20 |
+| prospective | prəˈspektɪv | adj. | 潜在的；预期的 | 20 |
