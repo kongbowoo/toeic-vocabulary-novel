@@ -29,6 +29,7 @@ A bilingual workplace romance for intermediate English learners targeting TOEIC 
 - [21 — Before Noon](chapters/chapter-21.md)
 - [22 — The Second Question](chapters/chapter-22.md)
 - [23 — In Writing](chapters/chapter-23.md)
+- [24 — Seven Twelve](chapters/chapter-24.md)
 
 ## Study resources
 
@@ -37,6 +38,7 @@ A bilingual workplace romance for intermediate English learners targeting TOEIC 
 - [Learning progress](study/progress.md)
 - [Chapters 7–12 review / 第 7–12 章综合复习](study/review-07-12.md)
 - [Chapters 13–18 review](study/review-13-18.md)
+- [Chapters 19–24 review](study/review-19-24.md)
 
 Planned: 60 chapters, 2,500 distinct vocabulary headwords, with expressions tracked separately. Coverage is a goal, not a verified achievement.
 

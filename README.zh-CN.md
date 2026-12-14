@@ -29,6 +29,7 @@
 - [第二十一章：中午之前](chapters/chapter-21.md)
 - [第二十二章：第二个问题](chapters/chapter-22.md)
 - [第二十三章：写下来](chapters/chapter-23.md)
+- [第二十四章：七点十二分](chapters/chapter-24.md)
 
 ## 学习资源
 
@@ -37,6 +38,7 @@
 - [学习进度](study/progress.md)
 - [Chapters 7–12 review / 第 7–12 章综合复习](study/review-07-12.md)
 - [第 13–18 章综合复习](study/review-13-18.md)
+- [第 19–24 章综合复习](study/review-19-24.md)
 
 [60-chapter roadmap / 创作路线](ROADMAP.md)
 
