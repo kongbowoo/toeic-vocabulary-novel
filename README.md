@@ -34,6 +34,7 @@ A bilingual workplace romance for intermediate English learners targeting TOEIC 
 - [Chapter 26 — Through the Shop Window](chapters/chapter-26.md)
 - [Chapter 27 — Until Closing](chapters/chapter-27.md)
 - [Chapter 28 — A Place in the Window](chapters/chapter-28.md)
+- [Chapter 29 — The Temporary Stop](chapters/chapter-29.md)
 
 ## Study resources
 
