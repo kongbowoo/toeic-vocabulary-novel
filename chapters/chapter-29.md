@@ -1,6 +1,6 @@
 # Chapter 29 — The Temporary Stop
 
-![Emma and Daniel sit with takeaway coffee near a bus stop](../assets/images/chapter-29.jpg)
+![Seen from across the street, Emma sits with her coffee while Daniel holds a bus notice flat for a reader](../assets/images/chapter-29.jpg)
 
 ## 01. Story
 
