@@ -274,4 +274,4 @@ Daniel 点点头。“团队会议结束后我给你打电话。如果开得太�
 - 练习把两个直接问句改成 **Please confirm...** 开头的间接问句。
 - 完成[本章练习](../exercises/chapter-29-quiz.md)，再核对[答案与逐题解析](../answers/answer-key.md#chapter-29)。
 
-[← Chapter 28](chapter-28.md) · [学习进度](../study/progress.md)
+[← Chapter 28](chapter-28.md) · [学习进度](../study/progress.md) · [Chapter 30 →](chapter-30.md)

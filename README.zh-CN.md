@@ -35,6 +35,7 @@
 - [第二十七章：打烊之前](chapters/chapter-27.md)
 - [第二十八章：在橱窗里](chapters/chapter-28.md)
 - [第二十九章：临时站](chapters/chapter-29.md)
+- [第三十章：能确定的事](chapters/chapter-30.md)
 
 ## 学习资源
 
@@ -44,6 +45,7 @@
 - [Chapters 7–12 review / 第 7–12 章综合复习](study/review-07-12.md)
 - [第 13–18 章综合复习](study/review-13-18.md)
 - [第 19–24 章综合复习](study/review-19-24.md)
+- [第 25–30 章综合复习](study/review-25-30.md)
 
 [60-chapter roadmap / 创作路线](ROADMAP.md)
 

@@ -35,6 +35,7 @@ A bilingual workplace romance for intermediate English learners targeting TOEIC 
 - [Chapter 27 — Until Closing](chapters/chapter-27.md)
 - [Chapter 28 — A Place in the Window](chapters/chapter-28.md)
 - [Chapter 29 — The Temporary Stop](chapters/chapter-29.md)
+- [Chapter 30 — What We Can Confirm](chapters/chapter-30.md)
 
 ## Study resources
 
@@ -44,6 +45,7 @@ A bilingual workplace romance for intermediate English learners targeting TOEIC 
 - [Chapters 7–12 review / 第 7–12 章综合复习](study/review-07-12.md)
 - [Chapters 13–18 review](study/review-13-18.md)
 - [Chapters 19–24 review](study/review-19-24.md)
+- [Chapters 25–30 review](study/review-25-30.md)
 
 Planned: 60 chapters, 2,500 distinct vocabulary headwords, with expressions tracked separately. Coverage is a goal, not a verified achievement.
 
