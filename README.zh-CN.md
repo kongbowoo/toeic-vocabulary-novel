@@ -28,6 +28,7 @@
 - [第二十章：留下的条件](chapters/chapter-20.md)
 - [第二十一章：中午之前](chapters/chapter-21.md)
 - [第二十二章：第二个问题](chapters/chapter-22.md)
+- [第二十三章：写下来](chapters/chapter-23.md)
 
 ## 学习资源
 

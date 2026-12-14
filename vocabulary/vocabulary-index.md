@@ -1,6 +1,6 @@
 # 词汇索引
 
-930 个独立重点词条（按词头去重，不等于已掌握）。章节列为首次列入重点词表，而非首次在正文出现。
+975 个独立重点词条（按词头去重，不等于已掌握）。章节列为首次列入重点词表，而非首次在正文出现。
 
 | Word | IPA | POS | 中文 | Chapter |
 |---|---|---|---|---|
@@ -951,3 +951,48 @@
 | negotiable | nɪˈɡoʊʃiəbəl | adj. | 可协商的 | 22 |
 | practical | ˈpræktɪkəl | adj. | 实际可行的；实用的 | 22 |
 | reflective | rɪˈflektɪv | adj. | 善于反思的；沉思的 | 22 |
+| free | friː | adj. | 空闲的；无需付费的 | 23 |
+| trial | ˈtraɪəl | n. | 试行；试验 | 23 |
+| term | tɜːrm | n. | 条款；期限 | 23 |
+| block | blɑːk | n. | 一段时间；一块 | 23 |
+| tap | tæp | n. | 水龙头（英式） | 23 |
+| towel | ˈtaʊəl | n. | 毛巾 | 23 |
+| stock | stɑːk | n. | 库存 | 23 |
+| windowsill | ˈwɪndoʊsɪl | n. | 窗台 | 23 |
+| grant | ɡrænt | v. | 准予；授予 | 23 |
+| ordinary | ˈɔːrdəneri | adj. | 平常的 | 23 |
+| pocket | ˈpɑːkɪt | n. | 口袋 | 23 |
+| hot | hɑːt | adj. | 热的 | 23 |
+| coat | koʊt | n. | 外套 | 23 |
+| condition | kənˈdɪʃən | n. | 条件；状况 | 23 |
+| provisional | prəˈvɪʒənəl | adj. | 暂定的；临时的 | 23 |
+| binding | ˈbaɪndɪŋ | adj. | 有约束力的 | 23 |
+| amend | əˈmend | v. | 修订；修改 | 23 |
+| addendum | əˈdendəm | n. | 补充条款；附录 | 23 |
+| duration | dʊˈreɪʃən | n. | 持续时间 | 23 |
+| relieve | rɪˈliːv | v. | 减轻；接替 | 23 |
+| backfill | ˈbækfɪl | v. | 补缺；填补空缺 | 23 |
+| reassign | ˌriːəˈsaɪn | v. | 重新分派 | 23 |
+| entitlement | ɪnˈtaɪtəlmənt | n. | 应享权益；资格 | 23 |
+| conditional | kənˈdɪʃənəl | adj. | 有条件的 | 23 |
+| compensation | ˌkɑːmpənˈseɪʃən | n. | 报酬；补偿 | 23 |
+| cap | kæp | n. | 上限 | 23 |
+| claimant | ˈkleɪmənt | n. | 申报人；索赔人 | 23 |
+| stipulation | ˌstɪpjəˈleɪʃən | n. | 规定；条件 | 23 |
+| documented | ˈdɑːkjəmentɪd | adj. | 有记录的 | 23 |
+| undertaking | ˌʌndərˈteɪkɪŋ | n. | 承诺；承担的任务 | 23 |
+| workaround | ˈwɜːrkəraʊnd | n. | 临时解决办法 | 23 |
+| reallocation | ˌriːæləˈkeɪʃən | n. | 重新分配 | 23 |
+| ownership | ˈoʊnərʃɪp | n. | 负责归属；所有权 | 23 |
+| accountable | əˈkaʊntəbəl | adj. | 需负责的；可问责的 | 23 |
+| agreed | əˈɡriːd | adj. | 商定的 | 23 |
+| implement | ˈɪmpləment | v. | 实施 | 23 |
+| evaluate | ɪˈvæljueɪt | v. | 评估 | 23 |
+| criterion | kraɪˈtɪriən | n. | 标准；准则 | 23 |
+| renew | rɪˈnuː | v. | 续期；续订 | 23 |
+| discontinue | ˌdɪskənˈtɪnjuː | v. | 停止；终止 | 23 |
+| counterproposal | ˈkaʊntərprəpoʊzəl | n. | 反提案；替代提议 | 23 |
+| concession | kənˈseʃən | n. | 让步 | 23 |
+| explicit | ɪkˈsplɪsɪt | adj. | 明确的；明示的 | 23 |
+| contingent | kənˈtɪndʒənt | adj. | 以……为条件的 | 23 |
+| mutually | ˈmjuːtʃuəli | adv. | 相互地；双方共同地 | 23 |
