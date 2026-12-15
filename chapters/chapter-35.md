@@ -264,4 +264,4 @@ After the call, Emma received a reply from the association. They could remove th
 - 从复习词中选三个词写一封项目更新邮件，并标明已完成和待确认的事项。
 - 仿写语法小节的一条例句，再完成[本章练习](../exercises/chapter-35-quiz.md)和[答案核对](../answers/answer-key.md#chapter-35)。
 
-[← Chapter 34](chapter-34.md) · [学习进度](../study/progress.md) · [Chapter 36 →](chapter-36.md)
+[← 上一章](chapter-34.md) · [章节目录](../README.zh-CN.md#章节) · [本章练习](../exercises/chapter-35-quiz.md) · [本章答案](../answers/answer-key.md#chapter-35) · [词汇索引](../vocabulary/vocabulary-index.md) · [学习进度](../study/progress.md) · [下一章 →](chapter-36.md)

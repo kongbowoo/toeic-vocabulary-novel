@@ -296,4 +296,4 @@ Back at her desk, Emma saw that her status had changed from *Draft* to *Received
 - 用 **would rather … than …** 写一句话，说明你更愿意怎样核对一份申请。
 - 完成[本章练习](../exercises/chapter-21-quiz.md)，再核对[答案与逐题解析](../answers/answer-key.md#chapter-21)。
 
-[← Chapter 20](chapter-20.md) · [学习进度](../study/progress.md)
+[← 上一章](chapter-20.md) · [章节目录](../README.zh-CN.md#章节) · [本章练习](../exercises/chapter-21-quiz.md) · [本章答案](../answers/answer-key.md#chapter-21) · [词汇索引](../vocabulary/vocabulary-index.md) · [学习进度](../study/progress.md) · [下一章 →](chapter-22.md)

@@ -274,4 +274,6 @@ He moved half a step back from the curb. She crossed at the next light. On the o
 - 从复习词中选三个词写一封项目更新邮件，并标明已完成和待确认的事项。
 - 仿写语法小节的一条例句，再完成[本章练习](../exercises/chapter-36-quiz.md)和[答案核对](../answers/answer-key.md#chapter-36)。
 
-[← Chapter 35](chapter-35.md) · [学习进度](../study/progress.md) · [第 31–36 章综合复习](../study/review-31-36.md)
+[第 31–36 章综合复习](../study/review-31-36.md)
+
+[← 上一章](chapter-35.md) · [章节目录](../README.zh-CN.md#章节) · [本章练习](../exercises/chapter-36-quiz.md) · [本章答案](../answers/answer-key.md#chapter-36) · [词汇索引](../vocabulary/vocabulary-index.md) · [学习进度](../study/progress.md)

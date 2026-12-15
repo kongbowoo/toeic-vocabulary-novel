@@ -315,4 +315,4 @@ Before he left, Daniel put the remaining crackers in a tin and left it on the ta
 - 分别用 **in person** 和 **in-person** 写一句会议安排。
 - 完成[本章练习](../exercises/chapter-25-quiz.md)，再核对[答案与逐题解析](../answers/answer-key.md#chapter-25)。
 
-[← Chapter 24](chapter-24.md) · [学习进度](../study/progress.md) · [Chapter 26 →](chapter-26.md)
+[← 上一章](chapter-24.md) · [章节目录](../README.zh-CN.md#章节) · [本章练习](../exercises/chapter-25-quiz.md) · [本章答案](../answers/answer-key.md#chapter-25) · [词汇索引](../vocabulary/vocabulary-index.md) · [学习进度](../study/progress.md) · [下一章 →](chapter-26.md)

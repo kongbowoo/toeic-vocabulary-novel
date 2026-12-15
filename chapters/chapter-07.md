@@ -262,4 +262,4 @@ After they hung up, Daniel put his phone down beside the clean cup. The rain had
 - 把 *Could the schedule be ready by Monday?* 改为以 *The client asked whether…* 开头的间接疑问句。
 - 用 15 分钟完成[本章练习](../exercises/chapter-07-quiz.md)，核对[答案与解析](../answers/answer-key.md#chapter-07)并标记错词。
 
-[← Chapter 06](chapter-06.md) · [学习进度](../study/progress.md)
+[← 上一章](chapter-06.md) · [章节目录](../README.zh-CN.md#章节) · [本章练习](../exercises/chapter-07-quiz.md) · [本章答案](../answers/answer-key.md#chapter-07) · [词汇索引](../vocabulary/vocabulary-index.md) · [学习进度](../study/progress.md) · [下一章 →](chapter-08.md)

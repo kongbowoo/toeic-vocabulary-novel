@@ -301,4 +301,4 @@ At five thirty, Daniel took the print out of his drawer. This time he left the n
 - 分别用 **sample** 和 **proof** 描述一次印刷前检查。
 - 完成[独立练习](../exercises/chapter-09-quiz.md)，再核对[答案与逐题解析](../answers/answer-key.md#chapter-09)。
 
-[← Chapter 08](chapter-08.md) · [学习进度](../study/progress.md)
+[← 上一章](chapter-08.md) · [章节目录](../README.zh-CN.md#章节) · [本章练习](../exercises/chapter-09-quiz.md) · [本章答案](../answers/answer-key.md#chapter-09) · [词汇索引](../vocabulary/vocabulary-index.md) · [学习进度](../study/progress.md) · [下一章 →](chapter-10.md)

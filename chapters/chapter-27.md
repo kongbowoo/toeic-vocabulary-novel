@@ -301,4 +301,4 @@ Emma squeezed his fingers once. She didn't invite him back. He didn't ask. When 
 - 分别用 **Could you...** 和 **Please confirm when...** 向供应商询问补送时间。
 - 完成[本章练习](../exercises/chapter-27-quiz.md)，再核对[答案与逐题解析](../answers/answer-key.md#chapter-27)。
 
-[← Chapter 26](chapter-26.md) · [学习进度](../study/progress.md) · [Chapter 28 →](chapter-28.md)
+[← 上一章](chapter-26.md) · [章节目录](../README.zh-CN.md#章节) · [本章练习](../exercises/chapter-27-quiz.md) · [本章答案](../answers/answer-key.md#chapter-27) · [词汇索引](../vocabulary/vocabulary-index.md) · [学习进度](../study/progress.md) · [下一章 →](chapter-28.md)

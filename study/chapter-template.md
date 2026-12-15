@@ -47,6 +47,10 @@ All chapters must contain these exact level-two headings in order. Keep complete
 - [ ] 10. Business Dialogue
 - [ ] 11. Study Checklist
 
+## Chapter footer navigation
+
+章末导航统一按「上一章 · 章节目录 · 本章练习 · 本章答案 · 词汇索引 · 学习进度 · 下一章」排列。章节目录指向中文版 README 的章节区，本章答案定位到答案页的对应章标题。首章省略上一章，最新一章在后续章节发布前省略下一章。已有的综合复习链接可放在导航上方一行。
+
 ## Chapter illustration
 
 Place a unique 16:9 story-themed illustration immediately after the chapter title and before module 01. Store JPEG assets at `assets/images/chapter-XX.jpg` and reference them as `![Descriptive scene](../assets/images/chapter-XX.jpg)`. Maintain consistent character appearance and visual style. Verify the image exists before publishing the chapter.

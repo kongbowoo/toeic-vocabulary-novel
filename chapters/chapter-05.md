@@ -548,4 +548,4 @@ Supervisor: I'll prepare a comprehensive action plan by tomorrow. 我会在明�
 
 ---
 
-[上一章](chapter-04.md) · [独立练习](../exercises/chapter-05-quiz.md) · [全书答案](../answers/answer-key.md) · [词汇索引](../vocabulary/vocabulary-index.md)
+[← 上一章](chapter-04.md) · [章节目录](../README.zh-CN.md#章节) · [本章练习](../exercises/chapter-05-quiz.md) · [本章答案](../answers/answer-key.md#chapter-05) · [词汇索引](../vocabulary/vocabulary-index.md) · [学习进度](../study/progress.md) · [下一章 →](chapter-06.md)

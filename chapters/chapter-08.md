@@ -289,4 +289,4 @@ At the library, the replacement bus was waiting at the curb. Daniel usually chec
 - 用 **departure** 和 **arrival** 各写一句，向同伴说明两个时间。
 - 完成[独立练习](../exercises/chapter-08-quiz.md)，再核对[答案与逐题解析](../answers/answer-key.md#chapter-08)。
 
-[← Chapter 07](chapter-07.md) · [学习进度](../study/progress.md)
+[← 上一章](chapter-07.md) · [章节目录](../README.zh-CN.md#章节) · [本章练习](../exercises/chapter-08-quiz.md) · [本章答案](../answers/answer-key.md#chapter-08) · [词汇索引](../vocabulary/vocabulary-index.md) · [学习进度](../study/progress.md) · [下一章 →](chapter-09.md)

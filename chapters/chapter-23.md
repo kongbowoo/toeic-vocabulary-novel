@@ -319,4 +319,4 @@ At the end of the afternoon, Daniel left a note beside her keyboard. The train l
 - 用 **by** 写一个截止时间，再用 **until** 写一个持续到该时间的状态。
 - 完成[本章练习](../exercises/chapter-23-quiz.md)，再核对[答案与逐题解析](../answers/answer-key.md#chapter-23)。
 
-[← Chapter 22](chapter-22.md) · [学习进度](../study/progress.md)
+[← 上一章](chapter-22.md) · [章节目录](../README.zh-CN.md#章节) · [本章练习](../exercises/chapter-23-quiz.md) · [本章答案](../answers/answer-key.md#chapter-23) · [词汇索引](../vocabulary/vocabulary-index.md) · [学习进度](../study/progress.md) · [下一章 →](chapter-24.md)

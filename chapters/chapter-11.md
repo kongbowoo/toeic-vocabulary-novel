@@ -329,4 +329,4 @@ He took the bread. “I'll remember the filter.”
 - 用 **by the time** 和 **when + 现在完成时** 各造一句，分别描述准备完毕和计划下单。
 - 完成[独立练习](../exercises/chapter-11-quiz.md)，再核对[答案与逐题解析](../answers/answer-key.md#chapter-11)。
 
-[← Chapter 10](chapter-10.md) · [学习进度](../study/progress.md)
+[← 上一章](chapter-10.md) · [章节目录](../README.zh-CN.md#章节) · [本章练习](../exercises/chapter-11-quiz.md) · [本章答案](../answers/answer-key.md#chapter-11) · [词汇索引](../vocabulary/vocabulary-index.md) · [学习进度](../study/progress.md) · [下一章 →](chapter-12.md)

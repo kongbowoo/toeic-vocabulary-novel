@@ -281,4 +281,4 @@ At the bridge they took the ramp down to the other side. Daniel carried her fold
 - 用 **if ... and ...** 为一项工作写出两个必须同时满足的条件。
 - 完成[本章练习](../exercises/chapter-33-quiz.md)，再核对[答案与逐题解析](../answers/answer-key.md#chapter-33)。
 
-[← Chapter 32](chapter-32.md) · [学习进度](../study/progress.md) · [Chapter 34 →](chapter-34.md)
+[← 上一章](chapter-32.md) · [章节目录](../README.zh-CN.md#章节) · [本章练习](../exercises/chapter-33-quiz.md) · [本章答案](../answers/answer-key.md#chapter-33) · [词汇索引](../vocabulary/vocabulary-index.md) · [学习进度](../study/progress.md) · [下一章 →](chapter-34.md)

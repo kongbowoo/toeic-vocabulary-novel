@@ -325,4 +325,6 @@ Emma took the bread and pressed Send.
 - 用 **provided that** 写一句附条件同意的回复。
 - 完成[本章练习](../exercises/chapter-13-quiz.md)，再核对[答案与逐题解析](../answers/answer-key.md#chapter-13)。
 
-[← Chapter 12](chapter-12.md) · [第 7–12 章综合复习](../study/review-07-12.md) · [学习进度](../study/progress.md)
+[第 7–12 章综合复习](../study/review-07-12.md)
+
+[← 上一章](chapter-12.md) · [章节目录](../README.zh-CN.md#章节) · [本章练习](../exercises/chapter-13-quiz.md) · [本章答案](../answers/answer-key.md#chapter-13) · [词汇索引](../vocabulary/vocabulary-index.md) · [学习进度](../study/progress.md) · [下一章 →](chapter-14.md)

@@ -284,4 +284,4 @@ Emma checked her phone when she got home. The owner had sent the final wording a
 - 用 **as far as** 指明一段步道的开放范围。
 - 完成[本章练习](../exercises/chapter-32-quiz.md)，再核对[答案与逐题解析](../answers/answer-key.md#chapter-32)。
 
-[← Chapter 31](chapter-31.md) · [学习进度](../study/progress.md) · [Chapter 33 →](chapter-33.md)
+[← 上一章](chapter-31.md) · [章节目录](../README.zh-CN.md#章节) · [本章练习](../exercises/chapter-32-quiz.md) · [本章答案](../answers/answer-key.md#chapter-32) · [词汇索引](../vocabulary/vocabulary-index.md) · [学习进度](../study/progress.md) · [下一章 →](chapter-33.md)

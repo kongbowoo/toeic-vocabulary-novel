@@ -293,4 +293,4 @@ Next to the local role, the column was still empty. She took out a pencil and wr
 - 分别用 **by** 和 **until** 表达申请截止时间与办公室开放时间。
 - 完成[本章练习](../exercises/chapter-19-quiz.md)，再核对[答案与逐题解析](../answers/answer-key.md#chapter-19)。
 
-[← Chapter 18](chapter-18.md) · [学习进度](../study/progress.md)
+[← 上一章](chapter-18.md) · [章节目录](../README.zh-CN.md#章节) · [本章练习](../exercises/chapter-19-quiz.md) · [本章答案](../answers/answer-key.md#chapter-19) · [词汇索引](../vocabulary/vocabulary-index.md) · [学习进度](../study/progress.md) · [下一章 →](chapter-20.md)

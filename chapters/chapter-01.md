@@ -226,4 +226,4 @@ Receptionist: At the bottom of the form. 在表格底部。
 
 ---
 
-[下一章](chapter-02.md) · [独立练习](../exercises/chapter-01-quiz.md) · [全书答案](../answers/answer-key.md) · [词汇索引](../vocabulary/vocabulary-index.md)
+[章节目录](../README.zh-CN.md#章节) · [本章练习](../exercises/chapter-01-quiz.md) · [本章答案](../answers/answer-key.md#chapter-01) · [词汇索引](../vocabulary/vocabulary-index.md) · [学习进度](../study/progress.md) · [下一章 →](chapter-02.md)

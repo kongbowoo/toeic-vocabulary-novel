@@ -274,4 +274,4 @@ Before she left, she took one more photograph from the pavement. This time she i
 - 用 **mock-up** 和 **proof** 分别写一句给设计师或印刷店的工作消息。
 - 完成[本章练习](../exercises/chapter-28-quiz.md)，再核对[答案与逐题解析](../answers/answer-key.md#chapter-28)。
 
-[← Chapter 27](chapter-27.md) · [学习进度](../study/progress.md) · [Chapter 29 →](chapter-29.md)
+[← 上一章](chapter-27.md) · [章节目录](../README.zh-CN.md#章节) · [本章练习](../exercises/chapter-28-quiz.md) · [本章答案](../answers/answer-key.md#chapter-28) · [词汇索引](../vocabulary/vocabulary-index.md) · [学习进度](../study/progress.md) · [下一章 →](chapter-29.md)

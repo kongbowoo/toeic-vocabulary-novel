@@ -300,4 +300,4 @@ She almost sent a second frame. In it the mechanic's face was out of shot, but t
 - 完成[本章练习](../exercises/chapter-24-quiz.md)，再核对[答案与逐题解析](../answers/answer-key.md#chapter-24)。
 - 完成[第 19–24 章综合复习](../study/review-19-24.md)。
 
-[← Chapter 23](chapter-23.md) · [学习进度](../study/progress.md)
+[← 上一章](chapter-23.md) · [章节目录](../README.zh-CN.md#章节) · [本章练习](../exercises/chapter-24-quiz.md) · [本章答案](../answers/answer-key.md#chapter-24) · [词汇索引](../vocabulary/vocabulary-index.md) · [学习进度](../study/progress.md) · [下一章 →](chapter-25.md)

@@ -278,4 +278,4 @@ Emma typed *Please don’t call yet* and sent it before she could add anything. 
 - 将 *Which photographs do you need first?* 改写成 **Could you tell me...** 开头的邮件问句。
 - 完成[本章练习](../exercises/chapter-34-quiz.md)，再核对[答案与逐题解析](../answers/answer-key.md#chapter-34)。
 
-[← Chapter 33](chapter-33.md) · [学习进度](../study/progress.md) · [Chapter 35 →](chapter-35.md)
+[← 上一章](chapter-33.md) · [章节目录](../README.zh-CN.md#章节) · [本章练习](../exercises/chapter-34-quiz.md) · [本章答案](../answers/answer-key.md#chapter-34) · [词汇索引](../vocabulary/vocabulary-index.md) · [学习进度](../study/progress.md) · [下一章 →](chapter-35.md)

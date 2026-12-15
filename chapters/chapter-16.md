@@ -297,4 +297,4 @@ Emma looked for a spot out of the rain long enough to type.
 - 用 **in case** 写一句出行前的预防性安排，再用 **exactly as** 写一句查验预订信息的指示。
 - 完成[本章练习](../exercises/chapter-16-quiz.md)，再核对[答案与逐题解析](../answers/answer-key.md#chapter-16)。
 
-[← Chapter 15](chapter-15.md) · [学习进度](../study/progress.md)
+[← 上一章](chapter-15.md) · [章节目录](../README.zh-CN.md#章节) · [本章练习](../exercises/chapter-16-quiz.md) · [本章答案](../answers/answer-key.md#chapter-16) · [词汇索引](../vocabulary/vocabulary-index.md) · [学习进度](../study/progress.md) · [下一章 →](chapter-17.md)

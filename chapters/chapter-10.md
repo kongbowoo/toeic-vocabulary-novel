@@ -332,4 +332,4 @@ He put the phone down and went looking for a level.
 - 用 **unless** 写出一条带例外条件的虚构店铺退货规则。
 - 完成[独立练习](../exercises/chapter-10-quiz.md)，再核对[答案与逐题解析](../answers/answer-key.md#chapter-10)。
 
-[← Chapter 09](chapter-09.md) · [学习进度](../study/progress.md)
+[← 上一章](chapter-09.md) · [章节目录](../README.zh-CN.md#章节) · [本章练习](../exercises/chapter-10-quiz.md) · [本章答案](../answers/answer-key.md#chapter-10) · [词汇索引](../vocabulary/vocabulary-index.md) · [学习进度](../study/progress.md) · [下一章 →](chapter-11.md)

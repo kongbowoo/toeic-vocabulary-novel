@@ -321,4 +321,4 @@ Daniel went to get a pen while there was still light at the window.
 - 用 **could have + 过去分词** 写一句话，说明一个过去没有采用的选项。
 - 完成[本章练习](../exercises/chapter-17-quiz.md)，再核对[答案与逐题解析](../answers/answer-key.md#chapter-17)。
 
-[← Chapter 16](chapter-16.md) · [学习进度](../study/progress.md)
+[← 上一章](chapter-16.md) · [章节目录](../README.zh-CN.md#章节) · [本章练习](../exercises/chapter-17-quiz.md) · [本章答案](../answers/answer-key.md#chapter-17) · [词汇索引](../vocabulary/vocabulary-index.md) · [学习进度](../study/progress.md) · [下一章 →](chapter-18.md)

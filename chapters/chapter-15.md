@@ -313,4 +313,4 @@ Over the phone, she could hear him setting a cup on the table.
 - 分别用 **enough … to** 和 **wait until** 说出一个允许拍摄的条件和一个需要等待的动作。
 - 完成[本章练习](../exercises/chapter-15-quiz.md)，再核对[答案与逐题解析](../answers/answer-key.md#chapter-15)。
 
-[← Chapter 14](chapter-14.md) · [学习进度](../study/progress.md)
+[← 上一章](chapter-14.md) · [章节目录](../README.zh-CN.md#章节) · [本章练习](../exercises/chapter-15-quiz.md) · [本章答案](../answers/answer-key.md#chapter-15) · [词汇索引](../vocabulary/vocabulary-index.md) · [学习进度](../study/progress.md) · [下一章 →](chapter-16.md)

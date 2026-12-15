@@ -278,4 +278,4 @@ Emma looked at the bread through the glass before she answered. “At the bakery
 - 复习 **caption** 和 **credit line**，各写一行用于同一张照片。
 - 完成[本章练习](../exercises/chapter-26-quiz.md)，再核对[答案与逐题解析](../answers/answer-key.md#chapter-26)。
 
-[← Chapter 25](chapter-25.md) · [学习进度](../study/progress.md) · [Chapter 27 →](chapter-27.md)
+[← 上一章](chapter-25.md) · [章节目录](../README.zh-CN.md#章节) · [本章练习](../exercises/chapter-26-quiz.md) · [本章答案](../answers/answer-key.md#chapter-26) · [词汇索引](../vocabulary/vocabulary-index.md) · [学习进度](../study/progress.md) · [下一章 →](chapter-27.md)
