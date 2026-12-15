@@ -42,9 +42,21 @@ Emma heard a bus come around the corner. Neither of them walked toward the stop.
 
 He smiled. “That sounds like an answer.”
 
-They went to buy bread for dinner. The bakery had one small loaf left. Emma asked the baker to cut it into two equal halves. Outside, they stood with one paper bag each. Then Daniel asked if she wanted his half as well.
+They went to buy bread for dinner. The bakery had one small loaf left. Emma asked the baker to cut it into two equal halves. He put each half in a separate bag. The crust cracked under the knife. A few crumbs fell onto the counter.
 
-“Bring it over,” she said. “We can see how much of it is left by Sunday.”
+“If they make you an offer, will you take it?” Emma asked.
+
+Daniel was still holding his change. “I want to.”
+
+He answered so quickly that Emma was still thinking about butter. She had already pictured which shelf it was on.
+
+The baker slid the second bag across the counter. Daniel picked it up and followed her to the door.
+
+“Can we talk about it when I know how many days they want me there?” he asked.
+
+Emma folded down the corner of her bag where it had started to open. “Before you answer them?”
+
+“Before I answer them,” he said.
 
 ## 02. Chinese Translation
 
@@ -86,9 +98,21 @@ They went to buy bread for dinner. The bakery had one small loaf left. Emma aske
 
 他笑了。“听着已经像个回答了。”
 
-他们去买晚饭吃的面包。店里只剩一个小面包。艾玛请面包师将它切成一样大的两半。出了店，两人各拿着一只纸袋。丹尼尔问她要不要把自己那半也拿去。
+他们去买晚饭吃的面包。店里只剩一个小面包。艾玛请面包师将它切成一样大的两半。师傅把两半分开装袋。刀刚压下去，脆皮就裂了，几块碎屑掉在柜台上。
 
-“带过来吧。”她说，“我们看看周日还能剩多少。”
+“要是他们真给你那个岗位，你会去吗？”艾玛问。
+
+丹尼尔手里还捏着找回来的零钱。“我想去。”
+
+他答得太快，艾玛还在想黄油的事。她连黄油放在冰箱哪一层都想到了。
+
+面包师把第二只纸袋推过来。丹尼尔接过袋子，跟她走到门边。
+
+“等我弄清楚他们要我去几天，我们再谈，好吗？”
+
+艾玛把快滑开的一边袋口重新折好。“在你答复他们之前？”
+
+“在我答复之前。”他说。
 
 ## 03. New Vocabulary
 
