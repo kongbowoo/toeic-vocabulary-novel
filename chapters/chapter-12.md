@@ -44,6 +44,12 @@ He moved his hand. He had written *Perfectly Safe*.
 
 Emma waited for him to go on. He looked down at the small gap between their hands on the bench, and she put her hand over his.
 
+“I thought you came tonight because you felt obliged,” she said. “After all the work I asked you to cover.”
+
+“I came early. I walked around the library twice because I didn't want to be the first one through the door.”
+
+Emma laughed before she could catch herself. She drew him into the quiet stairwell by the exit, where they had to stand close to let a volunteer past. “May I?” she asked. He nodded. Their first kiss was quick enough that the volunteer never stopped talking to the person on the landing. Emma was still holding Daniel's hand when they went back for their coats.
+
 At the door, Nadia called back to say the studio's project would involve photographing people at work. Emma asked if the people in the photographs would get to see them before anyone else did. Nadia said the production schedule was tight. Then she stopped, took out a pen, and wrote the question on the back of her own card. “Ask me that again when we sit down,” she said.
 
 ## 02. Chinese Translation
@@ -87,6 +93,12 @@ At the door, Nadia called back to say the studio's project would involve photogr
 “你笑吧，”他说，“我终于知道自己当时为什么笑了。”
 
 艾玛等他接着说。他低头看着长椅上两只手之间的那一点空隙。她把手覆在了他的手上。
+
+“我以为你今晚来，是觉得欠我一个人情。”她说，“毕竟我请你替我接手了那么多工作。”
+
+“我到早了。还绕着图书馆走了两圈，怕第一个进去太显眼。”
+
+艾玛一下笑出了声。她拉着丹尼尔走到出口旁安静的楼梯间。一个志愿者经过，他们只好靠近些让路。“可以吗？”她问。他点了头。初吻很短，那位志愿者还在和楼梯平台上的人说话，连话头都没停。两人回去拿外套时，艾玛还牵着丹尼尔的手。
 
 到了门口，娜迪娅又叫住她，说工作室的项目要拍人工作时的样子。艾玛问，被拍的人能不能先看到照片。娜迪娅说制作时间排得很紧。她顿了顿，拿出笔，在自己那张名片背面记下这个问题。“等我们坐下来谈，你再问我一次。”
 

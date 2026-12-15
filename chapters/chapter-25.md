@@ -36,6 +36,14 @@ The bakery had closed by the time Daniel got there. He came to her door with a p
 
 “Next time, tell me when to stop waiting.”
 
+“You knew I might be late.”
+
+“I knew about the review. I didn't know whether you still wanted to come.”
+
+He opened his mouth to give her the order of the calls. Then he looked at the bowl in his hands. “I wanted to come. I was afraid if I told you to go ahead without me, you'd get used to doing that.”
+
+Emma sat down. “I don't want you to come because you think you have to. And I'm tired of being the only one who says she was looking forward to it.”
+
 He nodded. She meant the dinner, but both of them knew there would be other evenings when twenty minutes turned into an hour. He asked if she still wanted to show him the photographs. She took the camera off the shelf and showed him the bicycle shop doorway, then a mechanic crouching beside a wheel. She didn't show him the photograph of the stool.
 
 Before he left, Daniel put the remaining crackers in a tin and left it on the table. Emma wrote Friday on a scrap of paper and put it under the tin. She would take the crackers to work for lunch. This time she did not write a time for him to come.
@@ -73,6 +81,14 @@ Before he left, Daniel put the remaining crackers in a tin and left it on the ta
 “抱歉，让你一直等。”他说。
 
 “下次，告诉我等到什么时候就不用等了。”
+
+“你知道我可能会迟到。”
+
+“我知道有评审。我不知道你还想不想来。”
+
+他张口想把那几通电话按先后讲一遍，低头却看见自己还捧着那碗汤。“我想来。我是怕叫你别等我，慢慢你就习惯了。”
+
+艾玛坐下来。“我不想你觉得非来不可。我也累了，好像总是我一个人在说，这顿饭我盼了很久。”
 
 他点了点头。她说的是晚饭，但两个人都知道，以后还会有二十分钟变成一小时的晚上。他问她还愿不愿意给他看照片。她从架子上拿下相机，给他看了自行车店的门口，又给他看了一位蹲在车轮旁的技师。她没给他看凳子的照片。
 

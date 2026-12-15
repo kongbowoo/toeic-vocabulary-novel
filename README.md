@@ -2,7 +2,9 @@
 
 [简体中文](README.zh-CN.md)
 
-A bilingual workplace romance for intermediate English learners targeting TOEIC 750. This independent learning project is not an official TOEIC word list.
+A bilingual workplace romance for intermediate English learners targeting TOEIC 750. The project plans 60 chapters and 2,500 distinct headwords, with expressions tracked separately. This is an independent TOEIC learning project.
+
+Emma and Daniel meet while working on the same client project. A bicycle shop photograph draws Emma’s commission into Daniel’s work. When the image appears in an ad beyond its agreed use, they both have to decide what they are willing to risk.
 
 ## Chapters
 
@@ -31,29 +33,29 @@ A bilingual workplace romance for intermediate English learners targeting TOEIC 
 - [23 — In Writing](chapters/chapter-23.md)
 - [24 — Seven Twelve](chapters/chapter-24.md)
 - [25 — The Empty Stool](chapters/chapter-25.md)
-- [Chapter 26 — Through the Shop Window](chapters/chapter-26.md)
-- [Chapter 27 — Until Closing](chapters/chapter-27.md)
-- [Chapter 28 — A Place in the Window](chapters/chapter-28.md)
-- [Chapter 29 — The Temporary Stop](chapters/chapter-29.md)
-- [Chapter 30 — What We Can Confirm](chapters/chapter-30.md)
-- [Chapter 31 — Through the Doorway](chapters/chapter-31.md)
-- [Chapter 32 — What the Notice Said](chapters/chapter-32.md)
-- [Chapter 33 — An Extra Pair of Hands](chapters/chapter-33.md)
-- [Chapter 34 — The First Three](chapters/chapter-34.md)
+- [26 — Through the Shop Window](chapters/chapter-26.md)
+- [27 — Until Closing](chapters/chapter-27.md)
+- [28 — A Place in the Window](chapters/chapter-28.md)
+- [29 — The Temporary Stop](chapters/chapter-29.md)
+- [30 — What We Can Confirm](chapters/chapter-30.md)
+- [31 — Through the Doorway](chapters/chapter-31.md)
+- [32 — What the Notice Said](chapters/chapter-32.md)
+- [33 — An Extra Pair of Hands](chapters/chapter-33.md)
+- [34 — The First Three](chapters/chapter-34.md)
+- [35 — The Twenty Minutes](chapters/chapter-35.md)
+- [36 — What Came Down](chapters/chapter-36.md)
 
 ## Study resources
 
 - [Vocabulary index](vocabulary/vocabulary-index.md)
 - [Exercises and answers](answers/answer-key.md)
 - [Learning progress](study/progress.md)
-- [Chapters 7–12 review / 第 7–12 章综合复习](study/review-07-12.md)
+- [Chapters 7–12 review](study/review-07-12.md)
 - [Chapters 13–18 review](study/review-13-18.md)
 - [Chapters 19–24 review](study/review-19-24.md)
 - [Chapters 25–30 review](study/review-25-30.md)
-
-Planned: 60 chapters, 2,500 distinct vocabulary headwords, with expressions tracked separately. Coverage is a goal, not a verified achievement.
-
-[60-chapter roadmap / 创作路线](ROADMAP.md)
+- [Chapters 31–36 review](study/review-31-36.md)
+- [60-chapter roadmap](ROADMAP.md)
 
 ## Assessment
 

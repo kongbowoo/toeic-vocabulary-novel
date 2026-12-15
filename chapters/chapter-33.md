@@ -24,7 +24,7 @@ They took the reopened path beside the river. At the first bend a wooden board g
 
 “You know I’d like to come on your next shoot,” he said. “If there’s ever one where you could use an extra pair of hands.”
 
-Emma turned her folder so the wind would not catch it. She thought of the light at the bicycle shop and how easily a person could cast a shadow across the doorway.
+The wind lifted the top sheet in Emma’s folder. Daniel reached for it, but she caught it first. She remembered the narrow patch of light at the shop. Someone could cast a shadow across the doorway without knowing they had moved.
 
 “I’ll ask,” she said. “When I know what I need.”
 
@@ -52,7 +52,7 @@ At the bridge they took the ramp down to the other side. Daniel carried her fold
 
 “下次拍摄，如果你缺个帮手，”他说，“我想跟你一起去。”
 
-艾玛转了转文件夹，免得风掀开它。她想起自行车店门口的光，也想起一个人只要往那里一站，就很容易把影子投到门口。
+风掀起文件夹最上面那张纸。丹尼尔伸手时，艾玛已经按住了。她想起店里那窄窄一片光。有人往门口挪一步，自己还没察觉，影子就过去了。
 
 “等知道需要什么，”她说，“我会开口的。”
 

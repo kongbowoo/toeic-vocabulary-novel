@@ -36,6 +36,10 @@ The cashier began wiping the tables. Emma put on her coat and carried the bread 
 
 He held the door open. Outside, she put her free hand in his. At the corner they would go their separate ways, and she would send the proof as soon as she got home. For now, neither of them walked any faster.
 
+At the crossing he said, “I was looking forward to dinner on Thursday. I should have said that when I was standing in your kitchen.”
+
+Emma squeezed his fingers once. She didn't invite him back. He didn't ask. When the light changed, he let go so she could cross with the bread.
+
 ## 02. Chinese Translation
 
 艾玛买了一条面包，指了指窗边最后一张桌子。收银员说她可以坐到打烊。她付了钱，拿了小票，问面包能不能切片。收银员把它一分为二，好装进纸袋。艾玛把一半留在袋里，从另一半掰下一小块。
@@ -69,6 +73,10 @@ He held the door open. Outside, she put her free hand in his. At the corner they
 “陪我走到街角？”她问。
 
 他扶着门让她先出去。到了外面，她用空着的那只手牵住他的手。走到街角，两人就会分头走。她一到家便会发出校样。此刻，谁也没有加快脚步。
+
+到了过街处，他说：“周四那顿晚饭，我也盼了很久。那天在你厨房里，我就该说出来。”
+
+艾玛轻轻捏了一下他的手指。她没请他再去家里，他也没问。绿灯亮了，他松开手，好让她带着面包过街。
 
 ## 03. New Vocabulary
 

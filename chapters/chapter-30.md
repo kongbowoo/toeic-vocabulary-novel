@@ -34,6 +34,12 @@ He took the empty cup back to the counter and filled it. They stood by the windo
 
 Daniel looked at her, waiting for the rest of the sentence. She had nothing to add. The afternoon was still hers, and there was a photograph on a leaflet that would soon go through three hundred doors. She picked up her cup and walked back to her desk.
 
+Before she reached her chair, Daniel spoke again. “I miss you, even on the days we both work here.”
+
+She stopped. There would have been a time when she would have offered him Tuesday evening just to hear him say it again. “I miss you too,” she said. “Ask me about Friday.”
+
+He did, without taking out his calendar. She told him she would answer after she checked when the shop needed the photographs.
+
 ## 02. Chinese Translation
 
 周一十一点四十分，丹尼尔站在公司窗前，把手机贴在耳边。团队会议提前结束了。他看得见办公室另一头的艾玛，她正俯身用铅笔在打印稿上做标记。他答应过给她一个答复，想在提交出差申请前亲口告诉她。
@@ -65,6 +71,12 @@ Daniel looked at her, waiting for the rest of the sentence. She had nothing to a
 “明天什么时候能见，就什么时候见。”艾玛说。
 
 丹尼尔看着她，等她把话说完。她没有要补充的。下午仍由她自己安排，而她拍的照片已经上了传单，很快就会送到三百户人家。她拿起杯子，走回办公桌。
+
+还没走到座位，丹尼尔又开了口：“就算我们俩都在这儿上班，我还是会想你。”
+
+她停下脚步。换作以前，光是为了再听一遍这句话，她可能就把周二晚上让出来了。“我也想你。”她说，“你可以问我周五有没有空。”
+
+他问了，没拿手机出来看日程。她说，等问清店里什么时候要照片就回他。
 
 ## 03. New Vocabulary
 

@@ -26,6 +26,12 @@ At seven, she sent the proposal. The owner replied that the scope looked right b
 
 Emma zoomed in on the logo. Anderson Retail Group. She set the phone beside the proposal and reached for the folder with the written approval.
 
+She sent the screenshot to Daniel and asked whether this was his client.
+
+*It's the client for the next two reviews,* he replied. *The fair was in this morning's briefing, but there was no photo. I don't know who posted it. I can call our account manager.*
+
+Emma typed *Please don’t call yet* and sent it before she could add anything. On the proposal, beside Thursday, she had written Daniel’s name in pencil. He was going to hold the door while she took a picture. Twenty minutes. She could still tell the mechanic why she needed someone to hold the door. She wasn’t sure how she’d explain a call they had made without asking him.
+
 ## 02. Chinese Translation
 
 周一临近中午，自行车店老板把答应发来的清单发给了艾玛。清单上列了六项服务，他希望把照片用在三个地方：橱窗、纸质价目表和店铺网站。艾玛周末拟过方案，数量和费用留了空。现在她才意识到，自己一直按一次短时间到店来估算。六项服务分别拍摄会更久，尤其是师傅需要在两单维修之间停下来配合时。
@@ -49,6 +55,12 @@ Emma zoomed in on the logo. Anderson Retail Group. She set the phone beside the 
 “这是我说可以印的那张吗？”师傅问。
 
 艾玛把标志放大。安德森零售集团。她把手机放到方案旁边，伸手去拿存着书面许可的文件夹。
+
+她把截图发给丹尼尔，问这是不是他的客户。
+
+“接下来两场评审都是他们的。”他回道，“早上的简报提到了街市，没附照片。我不知道帖子是谁发的。我可以打给客户经理。”
+
+艾玛打下“先别打”，趁自己还没往下写，按了发送。方案上，“周四”旁边还有个铅笔写的名字：丹尼尔。他来扶门，她拍照。二十分钟。为什么需要人扶门，她还可以跟师傅讲清楚。要是两人没问过他就打了电话，她不知道该怎么开口。
 
 ## 03. New Vocabulary
 
@@ -266,4 +278,4 @@ Emma zoomed in on the logo. Anderson Retail Group. She set the phone beside the 
 - 将 *Which photographs do you need first?* 改写成 **Could you tell me...** 开头的邮件问句。
 - 完成[本章练习](../exercises/chapter-34-quiz.md)，再核对[答案与逐题解析](../answers/answer-key.md#chapter-34)。
 
-[← Chapter 33](chapter-33.md) · [学习进度](../study/progress.md)
+[← Chapter 33](chapter-33.md) · [学习进度](../study/progress.md) · [Chapter 35 →](chapter-35.md)

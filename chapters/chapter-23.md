@@ -36,7 +36,13 @@ Daniel came to Emma's desk at eleven. He had been offered the regional assignmen
 
 Emma turned toward the window. A bus was waiting at the light, its doors still open. She had thought there would be at least one ordinary week between the decision and the first trip. Daniel asked if she wanted him to speak to the manager again.
 
-She shook her head. “I want to know what time your train is.”
+“When did you decide to take it?” she asked.
+
+“Last night. I wanted to tell you once it was settled. I thought if I asked first, you'd feel you had to tell me to go.”
+
+“I would have told you I wanted you here. You could still have gone.” She looked down at the place on the table where their hands usually met. Neither of them moved.
+
+“Leave it with the manager,” she said. “I want to know what time your train is.”
 
 He looked at the letter, though the answer wasn't on it. Then he said he would check. Emma asked him to send her the time when he knew. She had promised herself she wouldn't arrange his journey for him, but she could still walk to the station if he wanted company.
 
@@ -78,7 +84,13 @@ At the end of the afternoon, Daniel left a note beside her keyboard. The train l
 
 艾玛转头望向窗外。一辆巴士正在等红灯，车门还开着。她原以为，从作出决定到第一次出差，中间至少还有一个平常的星期。丹尼尔问她，要不要自己再去跟经理谈谈。
 
-她摇了摇头。“我想知道你坐几点的火车。”
+“你是什么时候决定接受的？”她问。
+
+“昨晚。我想等定下来再告诉你。我怕先问你，你会觉得非得劝我去。”
+
+“我会告诉你，我希望你留下。你还是可以去。”她低头看着桌上两人的手平常会碰到的地方。这次，谁也没伸手。
+
+“经理那边不用再谈了。”她说，“我想知道你坐几点的火车。”
 
 他看了一眼信，答案却不在上面。他说会去查。艾玛请他查到后把时间发给她。她答应过自己不替他安排行程，但他要是想有人陪，她还是可以走去车站。
 
