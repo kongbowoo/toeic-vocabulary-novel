@@ -10,7 +10,7 @@ Emma looked at the clock. She had put aside the evening for editing and had plan
 
 At the regional office, Daniel had finished the walkthrough. The client had asked how to tell two samples apart, and he had pointed to a small batch number on the underside of each one. The regional lead jotted down a question about the next shipment. Daniel added the location of the batch number to his handover note and sent it before putting on his coat.
 
-At the station he found that the four-ten train had been canceled. The next service was already crowded, and the ticket agent suggested a later departure with more seats. Daniel chose it and sent Emma a message while he stood beside the ticket counter. He told her which train he was taking and added that she should go ahead with her evening. Then he bought a sandwich and sat on the platform. He still had forty minutes. He ate half the sandwich before opening his work email.
+At the station he found that the four-ten train had been canceled. The next service was already crowded, and the ticket agent suggested a later departure with more seats. Daniel chose it and sent Emma a message while he stood beside the ticket counter. He told her which train he was taking and added that she should go ahead with her evening. He bought a sandwich and had time to eat half of it on the platform before the train came.
 
 At the bicycle shop, the mechanic was raising the roller door. A line of daylight fell across the sill. Emma set a small tripod just inside the door, crouched, and asked him to move the bicycle forward until the front wheel caught the light. He walked it slowly to the mark she had made on the floor. She took two frames, then stepped aside to let a customer collect a repaired bicycle.
 
@@ -18,7 +18,19 @@ On the camera screen, the first frame showed the wheel clearly, but the handleba
 
 The owner asked if she could send a file before dinner. Emma offered a preview by Wednesday noon and a finished file by Friday, provided he gave her comments by Thursday morning. He checked the date on the notice and said Friday was fine. She wrote down the two deadlines and asked him to send any changes in one message.
 
-After dinner, Emma sat at her desk and opened the folder she had left unfinished. Daniel called at eight thirty. His train had arrived, and he was walking home. She told him about the wheel and the line of light. He told her he had finally eaten the rest of the sandwich. She could hear his footsteps, and for a while they talked about the different sounds under his shoes along the way.
+After dinner, Emma sat at her desk and opened the folder she had left unfinished. Daniel called at eight thirty. His train had arrived, and he was walking home. “Your message came just as the light reached the sill,” she said. “I put the phone in my bag and took the picture.”
+
+“Did it work?”
+
+“The second time. I wanted to tell you when I got home, but I thought you'd still be on the train.”
+
+His footsteps stopped. For a moment she heard only traffic on his end of the line.
+
+“I nearly called from the platform,” he said.
+
+“I'm glad you waited. I was looking forward to hearing from you when I had the picture in front of me.”
+
+She turned the screen toward the empty chair beside her. The front wheel had just caught the light.
 
 “Do you have time for another call tomorrow?” he asked.
 
@@ -34,7 +46,7 @@ At her door the next morning, a small envelope had arrived with the first printe
 
 在区域办公室，丹尼尔已经做完了现场讲解。客户问怎么区分两件样品，他指出每件底部都有个小小的批次号。区域负责人记下一条有关下一批货的问题。丹尼尔把批次号的位置补进交接说明，发出去后才穿上外套。
 
-到了车站，他发现四点十分的车取消了。下一班车已经很挤，售票员建议他坐再晚一点、空座更多的一班。丹尼尔选了那班车，站在售票柜台旁给艾玛发消息。他告诉她自己坐哪一班，又说她晚上照自己的安排就好。接着他买了一个三明治，坐到站台上。离发车还有四十分钟。他吃了半个三明治，才打开工作邮箱。
+到了车站，他发现四点十分的车取消了。下一班车已经很挤，售票员建议他坐再晚一点、空座更多的一班。丹尼尔选了那班车，站在售票柜台旁给艾玛发消息。他告诉她自己坐哪一班，又说她晚上照自己的安排就好。他买了个三明治，坐在站台上吃掉一半，车才进站。
 
 自行车店里，师傅正拉起卷帘门。一线日光落在门槛上。艾玛在门内架了个小三脚架，蹲下来请师傅把自行车往前推，直到前轮照到光。师傅慢慢推到她在地上做的标记处。她拍了两张，然后让到一边，给来取修好自行车的顾客让路。
 
@@ -42,7 +54,19 @@ At her door the next morning, a small envelope had arrived with the first printe
 
 老板问她能不能晚饭前发一份文件。艾玛答应周三中午前发预览，周五交成品，条件是他在周四上午之前给反馈。老板看了看通知上的日期，说周五可以。她记下两个截止时间，请他把修改意见集中在一条消息里发来。
 
-晚饭后，艾玛坐到书桌前，打开白天没处理完的文件夹。八点半，丹尼尔打来电话。他下了火车，正往家走。她跟他说起车轮和那道光。他说自己终于把剩下的半个三明治吃完了。她听见他的脚步声，两人聊了一会儿他走过不同地面时鞋底发出的声音。
+晚饭后，艾玛坐到书桌前，打开白天没处理完的文件夹。八点半，丹尼尔打来电话。他下了火车，正往家走。“你的消息到的时候，光刚好照到门槛上。”她说，“我把手机往包里一塞，就去拍了。”
+
+“拍到了？”
+
+“第二次拍到了。我到家就想跟你说来着，以为你还在车上。”
+
+他的脚步声停了。有那么一会儿，她只听得见电话那头的车声。
+
+“我在站台上差点就打给你了。”他说。
+
+“幸好你等了等。我想等照片就在眼前的时候，听见你的声音。”
+
+她把屏幕转向身边那把空椅子。前轮刚刚照到光。
 
 “明天有空再打个电话吗？”他问。
 
