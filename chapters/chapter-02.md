@@ -48,9 +48,21 @@ Emma carefully reviewed the document.
 
 "Great. I'll prepare the presentation and organize the relevant information."
 
-They spent the next hour discussing their responsibilities and dividing the tasks.
+When they began dividing their responsibilities, Daniel noticed that the preliminary budget treated the demand estimate as a confirmed order. He had been at the company for one day. He could have left the figure for someone else to question.
 
-Daniel was impressed by Emma's professionalism. She was organized, confident, and always willing to listen to other people's suggestions.
+“Where did this number come from?” he asked.
+
+“My forecast,” Emma said. “Why?”
+
+“It's under confirmed orders.”
+
+Emma leaned over. The same figure appeared in both places. She drew a line through the second entry and wrote “check with Sales.”
+
+“I can ask about it when I confirm everyone's availability,” Daniel said.
+
+“Ask in the meeting,” Emma said. “I'll bring the forecast so they can show us where it's wrong.”
+
+Sophie was still in the room. Emma turned the page so she could see the crossed-out figure. Daniel had heard people praise Emma's professionalism yesterday. He understood the word a little better now.
 
 After the meeting, they walked back to their desks together.
 
@@ -58,7 +70,15 @@ After the meeting, they walked back to their desks together.
 
 "Sure. There's a nice café across the street."
 
-For Daniel, it was more than just a business partnership. It was the beginning of something unexpected.
+At the café, Emma set the menu down. “Did you nearly leave that number alone?”
+
+“Yes,” Daniel said. “I spent most of yesterday trying to make a good impression.”
+
+“And today?”
+
+“I thought we'd have to work with the number on Friday.”
+
+She pulled her chair in. “Good. Then you can tell me which of my other suggestions made you reach for your pen.”
 
 ## 02. Chinese Translation
 
@@ -106,9 +126,21 @@ For Daniel, it was more than just a business partnership. It was the beginning o
 
 “很好。我来准备演示文稿，并整理相关信息。”
 
-接下来一个小时，他们讨论了各自的职责，并分配了任务。
+开始分工时，丹尼尔发现初步预算把预估需求列成了已确认的订单。他才上了一天班，大可以等别人来问这个数字。
 
-丹尼尔对艾玛的职业素养印象深刻。她做事有条理、充满自信，而且总是愿意倾听别人的建议。
+“这个数字是从哪儿来的？”他问。
+
+“我做的预测。”艾玛说，“怎么了？”
+
+“它在‘已确认订单’那一栏。”
+
+艾玛俯身看了一眼。两处填的是同一个数字。她划掉第二处，写上“和销售部核对”。
+
+“我约会议的时候可以顺便问一下。”丹尼尔说。
+
+“会上问吧。”艾玛说，“我把预测表带去，请他们指出哪儿算错了。”
+
+索菲还在会议室里。艾玛把纸转过去，让她也看见划掉的数字。昨天丹尼尔就听人夸过艾玛的职业素养，这下他懂了几分。
 
 会议结束后，他们一起走回办公桌。
 
@@ -116,7 +148,15 @@ For Daniel, it was more than just a business partnership. It was the beginning o
 
 “当然可以。街对面有一家不错的咖啡馆。”
 
-对丹尼尔来说，这不仅仅是一次商务合作。一段意想不到的故事，正在悄然开始。
+到了咖啡馆，艾玛放下菜单。“刚才那个数字，你是不是差点就没问？”
+
+“是。昨天我大半天都在想怎么给人留个好印象。”
+
+“今天呢？”
+
+“我想到周五还得拿那个数字做预算。”
+
+她把椅子往桌边拉了拉。“好。那你说说，我还有哪条建议让你想拿笔？”
 
 ## 03. New Vocabulary
 
