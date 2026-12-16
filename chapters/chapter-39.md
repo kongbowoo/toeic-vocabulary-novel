@@ -259,4 +259,4 @@ Her phone rang after she had walked past the next corner. He asked if Friday wou
 - 从本章选三个搭配写一条工作消息，说明待确认的事项。
 - 仿写一条语法例句，再完成[本章练习](../exercises/chapter-39-quiz.md)。
 
-[← 上一章](chapter-38.md) · [章节目录](../README.zh-CN.md#章节) · [本章练习](../exercises/chapter-39-quiz.md) · [本章答案](../answers/answer-key.md#chapter-39) · [词汇索引](../vocabulary/vocabulary-index.md) · [学习进度](../study/progress.md)
+[← 上一章](chapter-38.md) · [章节目录](../README.zh-CN.md#章节) · [本章练习](../exercises/chapter-39-quiz.md) · [本章答案](../answers/answer-key.md#chapter-39) · [词汇索引](../vocabulary/vocabulary-index.md) · [学习进度](../study/progress.md) · [下一章 →](chapter-40.md)

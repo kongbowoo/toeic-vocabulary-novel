@@ -49,6 +49,7 @@
 - [37 — 蓝色文件夹](chapters/chapter-37.md)
 - [38 — 给刹车留个位置](chapters/chapter-38.md)
 - [39 — 第三只手](chapters/chapter-39.md)
+- [40 — 桥的另一边](chapters/chapter-40.md)
 
 ## 学习资源
 
