@@ -44,6 +44,7 @@ Emma and Daniel meet while working on the same client project. A bicycle shop ph
 - [34 — The First Three](chapters/chapter-34.md)
 - [35 — The Twenty Minutes](chapters/chapter-35.md)
 - [36 — What Came Down](chapters/chapter-36.md)
+- [37 — The Blue Folder](chapters/chapter-37.md)
 
 ## Study resources
 

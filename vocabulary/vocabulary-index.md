@@ -1,6 +1,6 @@
 # 词汇索引
 
-1545 个独立重点词条（按词头去重，不等于已掌握）。章节列为首次列入重点词表，而非首次在正文出现。
+1585 个独立重点词条（按词头去重，不等于已掌握）。章节列为首次列入重点词表，而非首次在正文出现。
 
 | Word | IPA | POS | 中文 | Chapter |
 |---|---|---|---|---|
@@ -1566,3 +1566,43 @@
 | follow-up material | ˈfɑːloʊ ʌp məˌtɪriəl | n. | 后续材料 | 36 |
 | external communication | ɪkˈstɜːrnəl kəˌmjuːnɪˈkeɪʃən | n. | 对外沟通 | 36 |
 | independent review | ˌɪndɪˈpendənt rɪˈvjuː | n. | 独立审查 | 36 |
+| subfolder | ˈsʌbfoʊldər | n. | 子文件夹 | 37 |
+| redacted | rɪˈdæktɪd | adj. | 隐去敏感信息的 | 37 |
+| transfer record | ˈtrænsfər ˌrekərd | n. | 传送记录 | 37 |
+| inward | ˈɪnwərd | adv. | 朝内 | 37 |
+| puddle | ˈpʌdl | n. | 水洼 | 37 |
+| wrench | rentʃ | n. | 扳手 | 37 |
+| petal | ˈpetl | n. | 花瓣 | 37 |
+| personal details | ˈpɜːrsənəl ˈdiːteɪlz | n. pl. | 个人资料 | 37 |
+| spray | spreɪ | v. | 喷洒；飞溅 | 37 |
+| inquiry log | ˈɪnkwəri lɑːɡ | n. | 咨询记录 | 37 |
+| download history | ˈdaʊnloʊd ˌhɪstəri | n. | 下载记录 | 37 |
+| file trail | ˈfaɪl treɪl | n. | 文件流转线索 | 37 |
+| sharing link | ˈʃerɪŋ lɪŋk | n. | 分享链接 | 37 |
+| link expiration | lɪŋk ˌekspəˈreɪʃən | n. | 链接到期 | 37 |
+| file owner | ˈfaɪl ˌoʊnər | n. | 文件所有者 | 37 |
+| read-only | ˈriːd ˌoʊnli | adj. | 只读的 | 37 |
+| read access | ˈriːd ˌækses | n. | 读取权限 | 37 |
+| access revocation | ˈækses ˌrevəˈkeɪʃən | n. | 访问权限撤销 | 37 |
+| transfer timestamp | ˈtrænsfər ˌtaɪmstæmp | n. | 传送时间戳 | 37 |
+| file bundle | ˈfaɪl ˌbʌndl | n. | 文件包 | 37 |
+| source folder | ˈsɔːrs ˌfoʊldər | n. | 源文件夹 | 37 |
+| retained copy | rɪˈteɪnd ˌkɑːpi | n. | 保留的副本 | 37 |
+| revision date | rɪˈvɪʒən deɪt | n. | 修订日期 | 37 |
+| distribution list | ˌdɪstrəˈbjuːʃən lɪst | n. | 分发名单 | 37 |
+| forwarded message | ˈfɔːrwərdɪd ˌmesɪdʒ | n. | 转发消息 | 37 |
+| attachment list | əˈtætʃmənt lɪst | n. | 附件清单 | 37 |
+| permitted channel | pərˈmɪtɪd ˌtʃænəl | n. | 获准渠道 | 37 |
+| usage restriction | ˈjuːsɪdʒ rɪˌstrɪkʃən | n. | 使用限制 | 37 |
+| release condition | rɪˈliːs kənˌdɪʃən | n. | 发布条件 | 37 |
+| permission status | pərˈmɪʃən ˌsteɪtəs | n. | 授权状态 | 37 |
+| replacement drawing | rɪˈpleɪsmənt ˌdrɔːɪŋ | n. | 替代画稿 | 37 |
+| corrective action | kəˈrektɪv ˈækʃən | n. | 纠正措施 | 37 |
+| apology letter | əˈpɑːlədʒi ˌletər | n. | 道歉信 | 37 |
+| display location | dɪˈspleɪ loʊˌkeɪʃən | n. | 展示位置 | 37 |
+| waiting area | ˈweɪtɪŋ ˌeriə | n. | 等候区 | 37 |
+| empty crate | ˈempti kreɪt | n. | 空货箱 | 37 |
+| hand tool | ˈhænd tuːl | n. | 手动工具 | 37 |
+| fastener | ˈfæsənər | n. | 紧固件 | 37 |
+| follow-up proposal | ˈfɑːloʊ ʌp prəˌpoʊzəl | n. | 后续提案 | 37 |
+| single-image commission | ˌsɪŋɡəl ˈɪmɪdʒ kəˌmɪʃən | n. | 单张图委托 | 37 |

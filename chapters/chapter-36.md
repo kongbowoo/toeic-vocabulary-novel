@@ -276,4 +276,4 @@ He moved half a step back from the curb. She crossed at the next light. On the o
 
 [第 31–36 章综合复习](../study/review-31-36.md)
 
-[← 上一章](chapter-35.md) · [章节目录](../README.zh-CN.md#章节) · [本章练习](../exercises/chapter-36-quiz.md) · [本章答案](../answers/answer-key.md#chapter-36) · [词汇索引](../vocabulary/vocabulary-index.md) · [学习进度](../study/progress.md)
+[← 上一章](chapter-35.md) · [章节目录](../README.zh-CN.md#章节) · [本章练习](../exercises/chapter-36-quiz.md) · [本章答案](../answers/answer-key.md#chapter-36) · [词汇索引](../vocabulary/vocabulary-index.md) · [学习进度](../study/progress.md) · [下一章 →](chapter-37.md)
