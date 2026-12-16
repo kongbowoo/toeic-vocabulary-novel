@@ -277,4 +277,4 @@ She put the phone away before the light changed.
 - 用 **redacted copy**、**transfer record** 和 **sharing link** 各写一条项目沟通消息。
 - 仿写一个 **By the time ...** 的句子，并完成[本章练习](../exercises/chapter-37-quiz.md)。
 
-[← 上一章](chapter-36.md) · [章节目录](../README.zh-CN.md#章节) · [本章练习](../exercises/chapter-37-quiz.md) · [本章答案](../answers/answer-key.md#chapter-37) · [词汇索引](../vocabulary/vocabulary-index.md) · [学习进度](../study/progress.md)
+[← 上一章](chapter-36.md) · [章节目录](../README.zh-CN.md#章节) · [本章练习](../exercises/chapter-37-quiz.md) · [本章答案](../answers/answer-key.md#chapter-37) · [词汇索引](../vocabulary/vocabulary-index.md) · [学习进度](../study/progress.md) · [下一章 →](chapter-38.md)

@@ -47,6 +47,8 @@
 - [35 — 那二十分钟](chapters/chapter-35.md)
 - [36 — 撤下之后](chapters/chapter-36.md)
 - [37 — 蓝色文件夹](chapters/chapter-37.md)
+- [38 — 给刹车留个位置](chapters/chapter-38.md)
+- [39 — 第三只手](chapters/chapter-39.md)
 
 ## 学习资源
 
