@@ -259,4 +259,4 @@ He opened his coat. An oblong paper bag was tucked under his arm, still warm thr
 - 用本章词汇写一条有关校样和价签的交接消息。
 - 完成[本章练习](../exercises/chapter-41-quiz.md)，从阅读材料中找出支持每个答案的句子。
 
-[← 上一章](chapter-40.md) · [章节目录](../README.zh-CN.md#章节) · [本章练习](../exercises/chapter-41-quiz.md) · [本章答案](../answers/answer-key.md#chapter-41) · [词汇索引](../vocabulary/vocabulary-index.md) · [学习进度](../study/progress.md)
+[← 上一章](chapter-40.md) · [章节目录](../README.zh-CN.md#章节) · [本章练习](../exercises/chapter-41-quiz.md) · [本章答案](../answers/answer-key.md#chapter-41) · [词汇索引](../vocabulary/vocabulary-index.md) · [学习进度](../study/progress.md) · [下一章 →](chapter-42.md)

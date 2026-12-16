@@ -49,6 +49,7 @@ Emma and Daniel meet while working on the same client project. A bicycle shop ph
 - [39 — The Third Hand](chapters/chapter-39.md)
 - [40 — The Other Side of the Bridge](chapters/chapter-40.md)
 - [41 — The Empty Frame](chapters/chapter-41.md)
+- [42 — Under the Glass](chapters/chapter-42.md)
 
 ## Study resources
 
@@ -60,6 +61,7 @@ Emma and Daniel meet while working on the same client project. A bicycle shop ph
 - [Chapters 19–24 review](study/review-19-24.md)
 - [Chapters 25–30 review](study/review-25-30.md)
 - [Chapters 31–36 review](study/review-31-36.md)
+- [Chapters 37–42 review](study/review-37-42.md)
 - [60-chapter roadmap](ROADMAP.md)
 
 ## Assessment

@@ -1,6 +1,6 @@
 # 词汇索引
 
-1745 个独立重点词条（按词头去重，不等于已掌握）。章节列为首次列入重点词表，而非首次在正文出现。
+1785 个独立重点词条（按词头去重，不等于已掌握）。章节列为首次列入重点词表，而非首次在正文出现。
 
 | Word | IPA | POS | 中文 | Chapter |
 |---|---|---|---|---|
@@ -1766,3 +1766,43 @@
 | letter tray | ˈletər treɪ | n. | 文件托盘 | 41 |
 | tighten the grip | ˈtaɪtn ðə ɡrɪp | phr. | 握得更紧 | 41 |
 | sunlit | ˈsʌnlɪt | adj. | 阳光照耀的 | 41 |
+| photocopy | ˈfoʊtoʊkɑːpi | n. | 复印件 | 41 |
+| check mark | tʃek mɑːrk | n. | 勾号 | 41 |
+| flatten | ˈflætn | v. | 摊平 | 41 |
+| extra hours | ˈekstrə ˈaʊərz | n. | 额外工时 | 41 |
+| itemized claim | ˈaɪtəmaɪzd kleɪm | n. | 逐项列明的索赔或费用申请 | 41 |
+| disputed booking | dɪˈspjuːtɪd ˈbʊkɪŋ | n. | 有争议的预约 | 41 |
+| display glass | dɪˈspleɪ ɡlæs | n. | 展示玻璃 | 41 |
+| in reflection | ɪn rɪˈflekʃn | phr. | 在倒影中 | 41 |
+| work boots | wɜːrk buːts | n. | 工作靴 | 41 |
+| asset list | ˈæset lɪst | n. | 素材清单；资产清单 | 41 |
+| lean across | liːn əˈkrɔːs | phr. | 俯身越过 | 41 |
+| pass on | pæs ɑːn | phr. v. | 转交；转告 | 41 |
+| crossing button | ˈkrɔːsɪŋ ˈbʌtn | n. | 过街按钮 | 41 |
+| expenditure | ɪkˈspendɪtʃər | n. | 支出 | 41 |
+| timesheet | ˈtaɪmʃiːt | n. | 工时表 | 41 |
+| meeting record | ˈmiːtɪŋ ˈrekərd | n. | 会议记录 | 41 |
+| countersign | ˈkaʊntərsaɪn | v. | 会签 | 41 |
+| archival copy | ɑːrˈkaɪvl ˈkɑːpi | n. | 存档副本 | 41 |
+| retract | rɪˈtrækt | v. | 撤回 | 41 |
+| republish | ˌriːˈpʌblɪʃ | v. | 重新发布 | 41 |
+| visibility | ˌvɪzəˈbɪləti | n. | 可见性 | 41 |
+| sightline | ˈsaɪtlaɪn | n. | 视线 | 41 |
+| foreground | ˈfɔːrɡraʊnd | n. | 前景 | 41 |
+| reposition | ˌriːpəˈzɪʃn | v. | 重新摆放 | 41 |
+| displace | dɪsˈpleɪs | v. | 使移位 | 41 |
+| storefront glass | ˈstɔːrfrʌnt ɡlæs | n. | 店面玻璃 | 41 |
+| approachability | əˌproʊtʃəˈbɪləti | n. | 亲和力；易于接近 | 41 |
+| portfolio sample | pɔːrtˈfoʊlioʊ ˈsæmpl | n. | 作品集样张 | 41 |
+| introductory email | ˌɪntrəˈdʌktəri ˈiːmeɪl | n. | 初次联系邮件 | 41 |
+| buyer inquiry | ˈbaɪər ˈɪnkwəri | n. | 买方咨询 | 41 |
+| departure board | dɪˈpɑːrtʃər bɔːrd | n. | 发车信息板 | 41 |
+| walking distance | ˈwɔːkɪŋ ˈdɪstəns | n. | 步行距离 | 41 |
+| after hours | ˈæftər ˈaʊərz | adv. | 营业或工作时间以外 | 41 |
+| time commitment | taɪm kəˈmɪtmənt | n. | 时间投入；时间承诺 | 41 |
+| arrive separately | əˈraɪv ˈsepərətli | phr. | 分别到达 | 41 |
+| claim form | kleɪm fɔːrm | n. | 索赔或费用申请表 | 41 |
+| document trail | ˈdɑːkjəmənt treɪl | n. | 文件留痕 | 41 |
+| reflective surface | rɪˈflektɪv ˈsɜːrfɪs | n. | 反光表面 | 41 |
+| glass pane | ɡlæs peɪn | n. | 一块窗玻璃 | 41 |
+| deferment | dɪˈfɜːrmənt | n. | 延期 | 41 |

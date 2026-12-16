@@ -51,6 +51,7 @@
 - [39 — 第三只手](chapters/chapter-39.md)
 - [40 — 桥的另一边](chapters/chapter-40.md)
 - [41 — 空着的展示框](chapters/chapter-41.md)
+- [42 — 玻璃之下](chapters/chapter-42.md)
 
 ## 学习资源
 
@@ -62,6 +63,7 @@
 - [第 19–24 章综合复习](study/review-19-24.md)
 - [第 25–30 章综合复习](study/review-25-30.md)
 - [第 31–36 章综合复习](study/review-31-36.md)
+- [第 37–42 章综合复习](study/review-37-42.md)
 - [60 章创作路线](ROADMAP.md)
 
 ## 学习考核
