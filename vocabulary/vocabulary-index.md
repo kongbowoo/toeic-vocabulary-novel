@@ -1,6 +1,6 @@
 # 词汇索引
 
-1705 个独立重点词条（按词头去重，不等于已掌握）。章节列为首次列入重点词表，而非首次在正文出现。
+1745 个独立重点词条（按词头去重，不等于已掌握）。章节列为首次列入重点词表，而非首次在正文出现。
 
 | Word | IPA | POS | 中文 | Chapter |
 |---|---|---|---|---|
@@ -1726,3 +1726,43 @@
 | dockside | ˈdɑːksaɪd | n./adj. | 码头边；码头边的 | 40 |
 | seam allowance | siːm əˈlaʊəns | n. | 缝份 | 40 |
 | image area | ˈɪmɪdʒ ˈeriə | n. | 图像区域 | 40 |
+| handlebars | ˈhændlbɑːrz | n. | 车把 | 41 |
+| workbench | ˈwɜːrkbentʃ | n. | 工作台 | 41 |
+| sunlight | ˈsʌnlaɪt | n. | 阳光 | 41 |
+| print rack | prɪnt ræk | n. | 样张架 | 41 |
+| evenly | ˈiːvnli | adv. | 均匀地 | 41 |
+| chalk | tʃɔːk | n. | 粉笔 | 41 |
+| price label | praɪs ˈleɪbl | n. | 价签 | 41 |
+| white card | waɪt kɑːrd | n. | 白卡纸 | 41 |
+| replacement parts | rɪˈpleɪsmənt pɑːrts | n. | 替换零件 | 41 |
+| paper sample | ˈpeɪpər ˈsæmpl | n. | 纸样 | 41 |
+| sealed envelope | siːld ˈenvəloʊp | n. | 封口信封 | 41 |
+| display frame | dɪˈspleɪ freɪm | n. | 展示框 | 41 |
+| print limit | prɪnt ˈlɪmɪt | n. | 印量上限 | 41 |
+| unbutton | ʌnˈbʌtn | v. | 解开纽扣 | 41 |
+| oblong | ˈɑːblɔːŋ | adj. | 长条形的 | 41 |
+| lining | ˈlaɪnɪŋ | n. | 衬里 | 41 |
+| one at a time | wʌn ət ə taɪm | phr. | 一次一个 | 41 |
+| rub | rʌb | v. | 蹭；摩擦 | 41 |
+| zip | zɪp | v. | 拉上拉链 | 41 |
+| go live | ɡoʊ laɪv | phr. | 上线；开始公开 | 41 |
+| pull free | pʊl friː | phr. | 拉出；拔脱 | 41 |
+| detach | dɪˈtætʃ | v. | 拆下；取下 | 41 |
+| placard | ˈplækərd | n. | 标牌 | 41 |
+| readability | ˌriːdəˈbɪləti | n. | 可读性 | 41 |
+| fade | feɪd | v. | 褪色；渐渐减弱 | 41 |
+| handgrip | ˈhændɡrɪp | n. | 握柄 | 41 |
+| scuff | skʌf | n. | 擦痕 | 41 |
+| abrasion | əˈbreɪʒn | n. | 磨损；擦伤 | 41 |
+| handwritten note | ˌhændˈrɪtn noʊt | n. | 手写便条 | 41 |
+| proof approval | pruːf əˈpruːvl | n. | 校样确认 | 41 |
+| mounting board | ˈmaʊntɪŋ bɔːrd | n. | 裱板；展示背板 | 41 |
+| small print | smɔːl prɪnt | n. | 小字条款 | 41 |
+| refit | ˌriːˈfɪt | v. | 重新装上 | 41 |
+| turn over | tɜːrn ˈoʊvər | phr. v. | 翻面 | 41 |
+| under glass | ˈʌndər ɡlæs | phr. | 在玻璃下展示 | 41 |
+| folding stool | ˈfoʊldɪŋ stuːl | n. | 折叠凳 | 41 |
+| unsealed | ʌnˈsiːld | adj. | 未封口的 | 41 |
+| letter tray | ˈletər treɪ | n. | 文件托盘 | 41 |
+| tighten the grip | ˈtaɪtn ðə ɡrɪp | phr. | 握得更紧 | 41 |
+| sunlit | ˈsʌnlɪt | adj. | 阳光照耀的 | 41 |

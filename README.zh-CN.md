@@ -50,6 +50,7 @@
 - [38 — 给刹车留个位置](chapters/chapter-38.md)
 - [39 — 第三只手](chapters/chapter-39.md)
 - [40 — 桥的另一边](chapters/chapter-40.md)
+- [41 — 空着的展示框](chapters/chapter-41.md)
 
 ## 学习资源
 

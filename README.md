@@ -48,6 +48,7 @@ Emma and Daniel meet while working on the same client project. A bicycle shop ph
 - [38 — Room for the Brake](chapters/chapter-38.md)
 - [39 — The Third Hand](chapters/chapter-39.md)
 - [40 — The Other Side of the Bridge](chapters/chapter-40.md)
+- [41 — The Empty Frame](chapters/chapter-41.md)
 
 ## Study resources
 
