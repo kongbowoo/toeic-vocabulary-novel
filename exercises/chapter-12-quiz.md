@@ -4,131 +4,121 @@
 
 ## Part 5 — Incomplete Sentences (Questions 1–8)
 
-**1. Please check the ____ of each photographer's surname before printing the cards.**
+**1. The landlord will provide a second key after the deposit is ___.**
 
-- A. spells
-- B. spelled
-- C. spelling
-- D. spell
+- A. paying
+- B. payment
+- C. paid
+- D. pays
 
-**2. The opening ____ will begin at four in the main gallery.**
+**2. Please sign the agreement ___ the date written below.**
 
-- A. remarks
-- B. badges
-- C. captions
-- D. panels
+- A. by
+- B. of
+- C. until
+- D. onto
 
-**3. The librarian asked whether the prints ____ before the doors opened.**
+**3. The bedroom is small, ___ it has room for two chairs.**
 
-- A. delivering
-- B. have deliver
-- C. did deliver
-- D. had been delivered
+- A. but
+- B. until
+- C. unless
+- D. since
 
-**4. The studio is looking ____ a photographer who can travel in June.**
+**4. Emma asked ___ she could pay in two installments.**
 
-- A. at
-- B. for
-- C. on
-- D. over
+- A. despite
+- B. whether
+- C. during
+- D. whose
 
-**5. Leave the comment box ____ if you have no feedback.**
+**5. The landlord went downstairs ___ the main valve.**
 
-- A. blanks
-- B. blankly
-- C. blank
-- D. blankness
+- A. checked
+- B. checking
+- C. checks
+- D. to check
 
-**6. Please obtain written ____ before displaying the portraits.**
+**6. The northern office will ___ half the accounts next month.**
 
-- A. aisle
-- B. layout
-- C. resolution
-- D. consent
+- A. take over
+- B. take off
+- C. take after
+- D. take apart
 
-**7. If the gallery ____ its capacity limit, visitors will wait outside.**
+**7. The lease ends at the end of the month, so the ___ must move out.**
 
-- A. reaches
-- B. will reach
-- C. reaching
-- D. reach
+- A. valve
+- B. radiator
+- C. tenant
+- D. handle
 
-**8. The new assignment ____ travel to three nearby towns.**
+**8. The applicant has ___ signed the agreement and will pay the deposit tomorrow.**
 
-- A. involvement
-- B. involves
-- C. involving
-- D. involve
+- A. yet
+- B. already
+- C. ever since
+- D. still to
 
 ## Part 6 — Text Completion (Questions 9–12)
 
-**Library Photography Exhibition — Call for Entries**
+**Email from the landlord**
 
-Send up to two photographs by Friday. Include a title and a short **(1) ____** for each image. If a person is recognizable in a photo, please **(2) ____** consent from that person before submitting it.
+Your (9) ___ is booked for Thursday evening. If you decide to rent the flat, the second deposit payment must arrive (10) ___ you collect the keys. Please (11) ___ a form of identification when you come. (12) ___
 
-To ensure adequate image **(3) ____** for printing, send files that are at least 3,000 pixels wide. **(4) ____**
+**9. Choose the best option for blank (9).**
 
-**9. Blank 1**
+- A. viewing
+- B. handles
+- C. repairs
+- D. renters
 
-- A. aisle
-- B. tape
-- C. caption
-- D. cane
+**10. Choose the best option for blank (10).**
 
-**10. Blank 2**
+- A. during
+- B. although
+- C. unless
+- D. before
 
-- A. obtain
-- B. crop
-- C. occupy
-- D. mount
+**11. Choose the best option for blank (11).**
 
-**11. Blank 3**
+- A. bring
+- B. brings
+- C. brought
+- D. bringing
 
-- A. surname
-- B. studio
-- C. spotlight
-- D. resolution
+**12. Choose the best sentence for blank (12).**
 
-**12. Blank 4**
-
-- A. The chairs were delivered before noon.
-- B. We will email the selection results on Monday.
-- C. The café serves coffee until six.
-- D. There is a shuttle every half hour.
+- A. The northern team has a new leader.
+- B. Contact me if you need to change the appointment.
+- C. The pastries were sold this morning.
+- D. The second chair is by the window.
 
 ## Part 7 — Reading Comprehension (Questions 13–15)
 
-**Subject:** Saturday exhibition setup
+**Internal notice**
 
-Hi Emma,
+Daniel has been invited to lead the northern office’s account team on a temporary assignment. The northern office is taking over half of the local team’s accounts. Daniel needs to respond by Friday. Priya will inform the local team tomorrow morning.
 
-We expect to finish installation by 2:30 p.m. Please keep the caption for each displayed work to 60 words or fewer. Please arrive at 3:15 p.m. so we can check the captions together before visitors enter.
+**13. Why is the company contacting Daniel?**
 
-Doors open at 3:45 p.m., and the opening remarks begin at 4:00 p.m. Brochures will be available at the entrance.
+- A. To offer him a temporary team lead role.
+- B. To confirm his new home address.
+- C. To ask for a copy of the rental agreement.
+- D. To cancel his current role immediately.
 
-Thanks,
+**14. When is Daniel’s response due?**
 
-Claire
+- A. On Monday.
+- B. By Friday.
+- C. At the end of the month.
+- D. After the transfer starts.
 
-**13. Which artwork will have a 60-word description limit?**
+**15. What will Priya do tomorrow morning?**
 
-- A. The river portraits
-- B. The railway photographs
-- C. Every displayed work
-- D. The printed brochure
+- A. Collect the keys.
+- B. Approve Daniel’s rent.
+- C. Cancel the meeting.
+- D. Inform the local team.
 
-**14. Why does the curator ask Emma to arrive early?**
-
-- A. To check the captions before visitors enter
-- B. To hand out the brochures to visitors
-- C. To attend a paid photo shoot
-- D. To replace the gallery spotlights
-
-**15. At what time will visitors be admitted?**
-
-- A. 2:30 p.m.
-- B. 3:15 p.m.
-- C. 4:00 p.m.
-- D. 3:45 p.m.
-
-[答案与解析](../answers/answer-key.md#chapter-12)
+[返回本章](../chapters/chapter-12.md) · [查看答案](../answers/answer-key.md#chapter-12)

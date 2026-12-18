@@ -1,163 +1,198 @@
-# Chapter 12 — The Space Between Two Pictures
+# Chapter 12 — The Second Key
 
-![Emma and Daniel stand beside two photographs at the library exhibition](../assets/images/chapter-12.jpg)
+![Emma signs the lease while Daniel pauses by the second key](../assets/images/chapter-12.jpg)
 
 ## 01. Story
 
-A month after their first Sunday breakfast, Daniel arrived at the library just before the exhibition opened. A volunteer was arranging name badges at the entrance. Daniel found his own beside Emma's and asked why he had one.
+The landlord laid two keys on the windowsill. The blue one opened the street door, he said, and the silver one opened the flat. Emma asked what happened if two people needed to use the street door.
 
-“She added you to the guest list,” the volunteer said. “You'll find her in the gallery. The opening remarks are at four.”
+“I’ll get another set cut once you’ve paid the deposit. Are you both signing?”
 
-He followed a directory to the second floor. The gallery occupied a room that usually held folding tables and stacks of chairs. This afternoon, white panels stood in two rows. The curator was adjusting a spotlight above a photograph of the old railway station. Emma was at the far end, holding a caption card against a panel.
+“Just me for now. He’s coming after work to look at the heating.”
 
-“They printed my surname wrong,” she said when she saw him. “Could you check the new card while I hold it up?”
+Emma had to leave her current room at the end of the month. Her landlady’s daughter was moving back home. She had viewed four places nearby. This one was the smallest, but it was the first with room for two chairs. At breakfast last Sunday, when Daniel heard she had arranged a viewing, he asked if he could have the second key. She told him he could ask again after he got the heating to work.
 
-He checked the spelling. The title under her name read *A Good Place to Wait*. It was the picture of the bridge. On the next panel was the photograph she had asked his permission to submit. The caption read *Perfectly Safe*.
+The radiator knocked three times and went quiet. The landlord went downstairs to look for the main valve. Emma opened the window. Across the street, a worker was tipping a bucket of water down the bakery’s back steps. She had timed the walk from the flat to the office. Eleven minutes. Six to Daniel’s place, a little less if she took the alley by the bakery.
 
-“You left the cup at the edge,” he said.
+Her phone vibrated on the sill and nudged the silver key half an inch. Daniel said he was outside and asked if she could come down.
 
-“Half the cup. I thought about cropping it, but then you'd just be smiling at nothing.”
+He was waiting at the street door with a bakery bag in his hand. It was hardly raining, but there were dark spots on the paper already. When he saw her, he moved the bag to his drier hand.
 
-The curator came over with a roll of tape. She asked Emma to stand back while she mounted the card. Then she handed each of them a printed program. It included a brief acknowledgment of the bakery, which had provided refreshments for the reception. Daniel turned to the back and saw a blank box for visitor feedback. Someone had left a pencil beside every chair.
+“There was a meeting at work today,” he said. “The northern office is taking over half our accounts. Priya’s telling everyone tomorrow morning.”
 
-After the opening remarks, a visitor with a cane asked Daniel whether the two pictures had been taken on the same day. He said no and told her about the festival and the morning they came back with coffee. At the end of the story, she walked over to the photograph of him and studied it again. Daniel had expected to spend the afternoon trying to stand out of sight of his own picture. Instead, he stayed beside it until Emma came to find him.
+“How come you know today?”
 
-“There's someone I'd like you to meet,” she said.
+“They asked if I’d go up ahead of the others. They need someone to lead the team.”
 
-The woman Emma introduced was Nadia, a producer from a small design studio. Nadia had seen Emma's work at a community event the previous year. She said the studio was looking for a photographer for a paid assignment and asked if Emma would send her portfolio. The assignment would involve travel, and the first shoot was in six weeks.
+Someone came out of the building. Daniel held the door and kept his hand on the handle after the person had passed. Emma took the key out of the lock before he let it go.
 
-“I'd like to hear more about it,” Emma said. Nadia handed her a business card and went to speak to the curator.
+“Do you want to go?” she asked.
 
-For a moment Daniel thought about how far away the shoot might be. He remembered what Emma had said in the meeting room about telling her what he was thinking.
+“When I got back to my desk, the first thing I did was look up the rents.”
 
-“I hope you send it,” he said. “And I think I'm going to miss you if you're away on a Sunday.”
+She waited. A circle of grease was coming through the bottom of the bag. The two pastries had probably slipped against each other.
 
-Emma turned the card over. “Then let's start by keeping next Sunday free.”
+“I still want to see the flat,” he said.
 
-Near closing time, the volunteer began gathering the feedback forms. Daniel sat with Emma on a bench by the door and wrote the title of his favorite picture. When Emma leaned over to read it, he covered the box with his hand.
+“You can go up. He’s looking for the valve.”
 
-“It's the bridge,” she said.
+“Emma.”
 
-He moved his hand. He had written *Perfectly Safe*.
+“I’m here. Finish what you were saying.”
 
-“You can laugh,” he said. “I finally know why I was smiling.”
+He told her what the new job would pay and about the monthly payment he was still making for his mother. There were fourteen months left. He’d meant to tell her when it got down to a year. Emma had never asked how he paid for two train journeys home every month. She had assumed his mother simply preferred not to visit.
 
-Emma waited for him to go on. He looked down at the small gap between their hands on the bench, and she put her hand over his.
+“They need an answer by Friday,” he said. “I wanted to talk to you first.”
 
-“I thought you came tonight because you felt obliged,” she said. “After all the work I asked you to cover.”
+“All right. Before Friday.”
 
-“I came early. I walked around the library twice because I didn't want to be the first one through the door.”
+“I thought you’d ask me to stay.”
 
-Emma laughed before she could catch herself. She drew him into the quiet stairwell by the exit, where they had to stand close to let a volunteer past. “May I?” she asked. He nodded. Their first kiss was quick enough that the volunteer never stopped talking to the person on the landing. Emma was still holding Daniel's hand when they went back for their coats.
+Emma closed her hand around the key. She had wanted to ask. Upstairs, she’d already worked out which chair he would choose in winter. He always took the one by the window and complained about the cold as soon as he sat down.
 
-At the door, Nadia called back to say the studio's project would involve photographing people at work. Emma asked if the people in the photographs would get to see them before anyone else did. Nadia said the production schedule was tight. Then she stopped, took out a pen, and wrote the question on the back of her own card. “Ask me that again when we sit down,” she said.
+“I want you to stay,” she said. “Do you still want to go?”
+
+He looked at her for a moment without answering. From the stairs, the landlord called that the heating was on. He said to leave the window open a little longer. Emma called back and went upstairs with Daniel. On the second floor he passed her the bag. She caught it from underneath so the soft paper wouldn’t tear.
+
+The landlord took out the agreement and asked if she still wanted the flat. Emma asked if she could pay the deposit in two installments. He thought about it and said he would need the second payment before handing over the keys. She wrote the date into the agreement and signed on the tenant’s line.
+
+Daniel waited by the window. When the landlord went downstairs, he opened the bag. The pastries had stuck together. When he pulled them apart, all the apricot jam came off on one. He gave her that one, as he usually did.
+
+“Come and find me after work on Thursday,” she said. “Tell me how long you actually want to go for.”
+
+He said he would. On his way out, he paused by the windowsill and moved the silver key a little farther from the edge.
 
 ## 02. Chinese Translation
 
-第一次周日早餐过去一个月，丹尼尔在摄影展开幕前赶到了图书馆。一位志愿者正在入口处摆放姓名牌。他在艾玛的姓名牌旁边找到了自己的，便问为什么也有他的一份。
+房东在窗台上搁了两把钥匙，说蓝的开楼门，银的开这间屋。艾玛问，楼门有两个人用呢？
 
-“她把你加进了来宾名单，”志愿者说，“她在展厅。开幕致辞四点开始。”
+“交了押金就给你再配一套。”房东说，“两个人都签吗？”
 
-他按楼层指示牌上了二楼。展厅平时放的是折叠桌和一摞摞椅子。今天下午，白色展板排成了两列。策展人正在调整照向一张老火车站照片的聚光灯。艾玛在展厅那头，把一张说明卡按在展板上。
+“先写我一个。他下班过来帮我看暖气。”
 
-“他们把我的姓印错了，”她看见他说，“我举着，你帮我核对一下新卡片？”
+艾玛现在住的那间房，月底要收回去给房东的女儿。她在附近看了四间，这间最小，却是头一间能摆下两把椅子的。上星期吃早餐时，丹尼尔听说她要看房，问第二把钥匙能不能给他。她说，先看你能不能把暖气弄响。
 
-他核对了拼写。她的名字下面是作品标题《适合等待的地方》。这张拍的是桥。旁边的展板上，是她先征得他同意才投稿的那张照片。说明卡上写着《绝对放得稳》。
+暖气响了三声，随后没了动静。房东去楼下找总阀。艾玛拉开窗，面包店的后门就在斜对面，一个伙计正往台阶上倒水。她算过这间房到公司的路，步行十一分钟。到丹尼尔那儿，六分钟。如果抄面包店旁边的小巷，还能再省一点。
 
-“你还是把杯子留在画面边上了。”他说。
+手机在窗台上振了一下，把银钥匙往前推了半寸。丹尼尔说他到了，问她能不能下来一下。
 
-“只有半个杯子。我想过裁掉它，可那样就只剩你对着空气傻笑了。”
+他站在楼门外，手里拿着面包店的纸袋。雨不大，纸袋上已经有几个深色的点。他看见艾玛，先把袋子换到那只干一点的手里。
 
-策展人拿着一卷胶带走过来，请艾玛往后站一点，把说明卡固定在展板上。接着，她给两人各递了一张印好的活动单。上面简短致谢了为招待会提供茶点的面包店。丹尼尔翻到背面，看到有一块空白区域供观众留言。每把椅子旁边都有人放了一支铅笔。
+“公司今天开了个会，”他说，“北边的办公室要接走我们一半的业务。普丽娅明早会告诉大家。”
 
-开幕致辞结束后，一位拄拐杖的观众问丹尼尔，两张照片是不是同一天拍的。他说不是，给她讲了文化节，以及后来带着咖啡回到桥边的那个早晨。听完后，她走到有他入镜的那张照片前，又仔细看了一遍。丹尼尔原以为自己整个下午都会躲着那张照片，结果他一直站在旁边，直到艾玛来找他。
+“你怎么今天就知道了？”
 
-“我想介绍个人给你认识。”她说。
+“他们问我愿不愿意先过去。那边缺个带队的。”
 
-艾玛介绍的那位女士叫娜迪娅，是一家小型设计工作室的制作人。娜迪娅去年在一场社区活动上看过艾玛的作品。她说工作室正在为一个有报酬的项目找摄影师，问艾玛能不能把作品集发给她。这个项目需要出差，第一次拍摄定在六周后。
+有人从楼道出来。丹尼尔扶住门让那人过，手还搁在门把上。艾玛把楼门钥匙从锁孔里拔出来，他这才松手。
 
-“我想多了解一些。”艾玛说。娜迪娅递给她一张名片，然后去找策展人说话了。
+“你愿意去吗？”她问。
 
-丹尼尔一时想知道拍摄地点会有多远。他记起艾玛在会议室里跟他说过，要把心里想的告诉她。
+“我回到座位上，先查了那边的房租。”
 
-“我希望你发过去。要是哪个周日你不在，我想我会想你。”
+她等他说下去。纸袋底下洇出一圈油，两只点心大概已经挤在一起了。
 
-艾玛把名片翻了个面。“那我们先把下个周日留出来吧。”
+“我还想看看这间屋，”他说。
 
-快闭馆时，志愿者开始收集反馈表。丹尼尔和艾玛在门边的长椅上坐下，写下自己最喜欢的那张照片的标题。艾玛凑过来看，他用手挡住了那块空白栏。
+“你上去吧。房东在找总阀。”
 
-“是那座桥。”她说。
+“艾玛。”
 
-他移开手。他写的是《绝对放得稳》。
+“我在这儿。你可以把话说完。”
 
-“你笑吧，”他说，“我终于知道自己当时为什么笑了。”
+他说新岗位能多拿多少钱，说他每个月还在帮母亲还一笔款。那笔款还剩十四个月。他原本打算等只剩一年再告诉她。艾玛从没问过他是怎么付得起每个月两次回家的火车票的。她一直以为是他母亲不肯来看他。
 
-艾玛等他接着说。他低头看着长椅上两只手之间的那一点空隙。她把手覆在了他的手上。
+“星期五之前答复。”他说，“我想跟你商量。”
 
-“我以为你今晚来，是觉得欠我一个人情。”她说，“毕竟我请你替我接手了那么多工作。”
+“好。那就星期五之前。”
 
-“我到早了。还绕着图书馆走了两圈，怕第一个进去太显眼。”
+“我以为你会叫我留下。”
 
-艾玛一下笑出了声。她拉着丹尼尔走到出口旁安静的楼梯间。一个志愿者经过，他们只好靠近些让路。“可以吗？”她问。他点了头。初吻很短，那位志愿者还在和楼梯平台上的人说话，连话头都没停。两人回去拿外套时，艾玛还牵着丹尼尔的手。
+艾玛把钥匙握进手心。她确实想那样说。在楼上，她已经想过冬天丹尼尔会选哪把椅子。他总挑靠窗的，坐下才说冷。
 
-到了门口，娜迪娅又叫住她，说工作室的项目要拍人工作时的样子。艾玛问，被拍的人能不能先看到照片。娜迪娅说制作时间排得很紧。她顿了顿，拿出笔，在自己那张名片背面记下这个问题。“等我们坐下来谈，你再问我一次。”
+“我想让你留下，”她说，“你还想去吗？”
+
+他看着她，没马上回答。房东在楼梯上喊，暖气通了，屋里得开着窗再放一会儿。艾玛应了一声。她和丹尼尔一起上楼。到了二楼，他把纸袋递给她，她从底下托住，没让那块湿软的纸破掉。
+
+房东取出合同，问她还要不要租。艾玛问能不能把押金分成两次付。房东想了想，说第二笔得在拿钥匙前付清。她把日期写进合同，在租客一栏签了字。
+
+丹尼尔站在窗边等她。等房东下楼，他打开纸袋。两只点心贴在一起，掰开时，一只的杏酱全沾到了另一只上。他照旧把杏酱多的那只给她。
+
+“周四下班来找我，”她说，“你再告诉我，你到底想去多久。”
+
+丹尼尔说好。临走时他在窗台边站了一下，把银钥匙拨回离边沿远一点的地方。
 
 ## 03. New Vocabulary
 
-前 26 词出自正文（含词形变化），后 19 词补充展览组织、图像制作和职业交流场景。
+前 15 个词与租房场景相关，后 30 个词用于复习已规划的办公与活动主题。
 
 | No. | Word | IPA | POS | 中文 |
 |---|---|---|---|---|
-| 436 | badge | bædʒ | n. | 名牌；徽章 |
-| 437 | remark | rɪˈmɑːrk | n. | 讲话；评论 |
-| 438 | directory | dəˈrektəri | n. | 指示牌；名录 |
-| 439 | occupy | ˈɑːkjəpaɪ | v. | 占用；占据 |
-| 440 | folding | ˈfoʊldɪŋ | adj. | 可折叠的 |
-| 441 | stack | stæk | n. | 一摞；一叠 |
-| 442 | panel | ˈpænəl | n. | 展板；面板 |
-| 443 | curator | kjʊˈreɪtər | n. | 策展人；馆藏负责人 |
-| 444 | spotlight | ˈspɑːtlaɪt | n. | 聚光灯 |
-| 445 | caption | ˈkæpʃən | n. | 图片说明；图注 |
-| 446 | surname | ˈsɜːrneɪm | n. | 姓 |
-| 447 | spelling | ˈspelɪŋ | n. | 拼写 |
-| 448 | crop | krɑːp | v. | 裁切图像 |
-| 449 | tape | teɪp | n. | 胶带 |
-| 450 | mount | maʊnt | v. | 固定；安装 |
-| 451 | brief | briːf | adj. | 简短的；简要的 |
-| 452 | blank | blæŋk | adj. | 空白的 |
-| 453 | feedback | ˈfiːdbæk | n. | 反馈 |
-| 454 | cane | keɪn | n. | 手杖；拐杖 |
-| 455 | producer | prəˈduːsər | n. | 制作人；项目制作负责人 |
-| 456 | studio | ˈstuːdioʊ | n. | 工作室；摄影棚 |
-| 457 | paid | peɪd | adj. | 有报酬的；已付款的 |
-| 458 | portfolio | pɔːrtˈfoʊlioʊ | n. | 作品集；投资组合 |
-| 459 | involve | ɪnˈvɑːlv | v. | 涉及；需要 |
-| 460 | shoot | ʃuːt | n. | 拍摄活动 |
-| 461 | closing | ˈkloʊzɪŋ | adj. | 结束时的；闭馆前的 |
-| 462 | admission | ədˈmɪʃən | n. | 入场；入场费 |
-| 463 | restriction | rɪˈstrɪkʃən | n. | 限制；约束 |
-| 464 | exhibitor | ɪɡˈzɪbɪtər | n. | 参展者 |
-| 465 | installer | ɪnˈstɔːlər | n. | 安装人员 |
-| 466 | orientation | ˌɔːriənˈteɪʃən | n. | 方向；情况介绍 |
-| 467 | portrait | ˈpɔːrtrət | n. | 肖像 |
-| 468 | landscape | ˈlændskeɪp | n. | 风景；风景作品 |
-| 469 | resolution | ˌrezəˈluːʃən | n. | 分辨率 |
-| 470 | reproduction | ˌriːprəˈdʌkʃən | n. | 复制；复制品 |
-| 471 | consent | kənˈsent | n. | 同意；许可 |
-| 472 | publicity | pʌbˈlɪsəti | n. | 宣传；公众关注 |
-| 473 | brochure | broʊˈʃʊr | n. | 宣传册；小册子 |
-| 474 | layout | ˈleɪaʊt | n. | 布局；版式 |
-| 475 | aisle | aɪl | n. | 通道；过道 |
-| 476 | teardown | ˈterdaʊn | n. | 撤展；拆除工作 |
-| 477 | oversee | ˌoʊvərˈsiː | v. | 监督；负责 |
-| 478 | participate | pɑːrˈtɪsəpeɪt | v. | 参加；参与 |
-| 479 | endorse | ɪnˈdɔːrs | v. | 公开支持；认可 |
+| 436 | landlord | ˈlændlɔːrd | n. | 房东 |
+| 437 | landlady | ˈlændleɪdi | n. | 女房东 |
+| 438 | radiator | ˈreɪdieɪtər | n. | 暖气片 |
+| 439 | valve | vælv | n. | 阀门 |
+| 440 | viewing | ˈvjuːɪŋ | n. | 看房；参观 |
+| 441 | rental | ˈrentl | n./adj. | 租赁；租用的 |
+| 442 | alley | ˈæli | n. | 小巷 |
+| 443 | tenancy | ˈtenənsi | n. | 租住；租期 |
+| 444 | utilities | juːˈtɪlətiz | n. | 水电等公用服务 |
+| 445 | lease | liːs | n. | 租约 |
+| 446 | grease | ɡriːs | n. | 油脂；油污 |
+| 447 | tenant | ˈtenənt | n. | 租客 |
+| 448 | lock | lɑːk | n. | 锁 |
+| 449 | nudge | nʌdʒ | v. | 轻推 |
+| 450 | handle | ˈhændl | n. | 把手 |
+| 451 | badge | bædʒ | n. | 名牌；徽章 |
+| 452 | remark | rɪˈmɑːrk | n. | 讲话；评论 |
+| 453 | directory | dəˈrektəri | n. | 指示牌；名录 |
+| 454 | occupy | ˈɑːkjəpaɪ | v. | 占用；占据 |
+| 455 | folding | ˈfoʊldɪŋ | adj. | 可折叠的 |
+| 456 | stack | stæk | n. | 一摞；一叠 |
+| 457 | panel | ˈpænəl | n. | 展板；面板 |
+| 458 | caption | ˈkæpʃən | n. | 图片说明；图注 |
+| 459 | surname | ˈsɜːrneɪm | n. | 姓 |
+| 460 | spelling | ˈspelɪŋ | n. | 拼写 |
+| 461 | crop | krɑːp | v. | 裁切图像 |
+| 462 | tape | teɪp | n. | 胶带 |
+| 463 | mount | maʊnt | v. | 固定；安装 |
+| 464 | brief | briːf | adj. | 简短的；简要的 |
+| 465 | blank | blæŋk | adj. | 空白的 |
+| 466 | feedback | ˈfiːdbæk | n. | 反馈 |
+| 467 | paid | peɪd | adj. | 有报酬的；已付款的 |
+| 468 | portfolio | pɔːrtˈfoʊlioʊ | n. | 作品集；投资组合 |
+| 469 | involve | ɪnˈvɑːlv | v. | 涉及；需要 |
+| 470 | shoot | ʃuːt | n. | 拍摄活动 |
+| 471 | closing | ˈkloʊzɪŋ | adj. | 结束时的；闭馆前的 |
+| 472 | restriction | rɪˈstrɪkʃən | n. | 限制；约束 |
+| 473 | portrait | ˈpɔːrtrət | n. | 肖像 |
+| 474 | resolution | ˌrezəˈluːʃən | n. | 分辨率 |
+| 475 | consent | kənˈsent | n. | 同意；许可 |
+| 476 | brochure | broʊˈʃʊr | n. | 宣传册；小册子 |
+| 477 | layout | ˈleɪaʊt | n. | 布局；版式 |
+| 478 | oversee | ˌoʊvərˈsiː | v. | 监督；负责 |
+| 479 | participate | pɑːrˈtɪsəpeɪt | v. | 参加；参与 |
 | 480 | commission | kəˈmɪʃən | v. | 委托制作；委任 |
 
 ## 04. Vocabulary in Context
 
 | Word | Example | 中文 |
 |---|---|---|
+| landlord | The landlord will provide another key. | 房东会再配一把钥匙。 |
+| landlady | The landlady called about the lease. | 女房东就租约打来电话。 |
+| radiator | The radiator is making a noise. | 暖气片在响。 |
+| valve | Check the main valve before you leave. | 离开前请检查总阀。 |
+| viewing | We arranged a viewing for Thursday. | 我们约了周四看房。 |
+| rental | Read the rental agreement carefully. | 请仔细阅读租赁合同。 |
+| alley | Take the alley beside the bakery. | 从面包店旁的小巷走。 |
+| tenancy | The tenancy ends next month. | 租期下个月结束。 |
+| utilities | The monthly rent excludes utilities. | 月租不含水电等费用。 |
+| lease | The lease begins on the first of May. | 租约五月一日开始。 |
+| grease | Grease seeped through the paper bag. | 油渗过了纸袋。 |
+| tenant | The tenant signed the agreement. | 租客签了合同。 |
+| lock | The key would not turn in the lock. | 钥匙插进锁里拧不动。 |
+| nudge | The phone nudged the key toward the edge. | 手机把钥匙往边缘推了一点。 |
+| handle | Please replace the door handle. | 请更换门把手。 |
 | badge | Pick up your name badge at the entrance. | 请在入口处领取姓名牌。 |
 | remark | The opening remarks begin at four. | 开幕致辞四点开始。 |
 | directory | Check the building directory for the gallery. | 查看楼内指示牌，找到展厅的位置。 |
@@ -165,8 +200,6 @@ At the door, Nadia called back to say the studio's project would involve photogr
 | folding | We need ten folding chairs. | 我们需要十把折叠椅。 |
 | stack | A stack of forms is on the table. | 桌上有一叠表格。 |
 | panel | The photograph is on the last panel. | 照片在最后一块展板上。 |
-| curator | Ask the curator where to hang the print. | 请问策展人应该把照片挂在哪里。 |
-| spotlight | A spotlight illuminates the photograph. | 一盏聚光灯照亮了照片。 |
 | caption | Check the caption before printing it. | 印刷前请核对图片说明。 |
 | surname | Write your surname on the name badge. | 请把姓写在姓名牌上。 |
 | spelling | Please confirm the spelling of your name. | 请确认你的姓名拼写。 |
@@ -176,151 +209,114 @@ At the door, Nadia called back to say the studio's project would involve photogr
 | brief | Please keep the remarks brief. | 请把致辞控制得简短一些。 |
 | blank | Leave this box blank if you have no comments. | 如果没有意见，就把这一栏留空。 |
 | feedback | We collect feedback after each event. | 我们在每次活动后收集反馈。 |
-| cane | The visitor walked with a cane. | 那位访客拄着拐杖走路。 |
-| producer | The producer will confirm the shoot dates. | 制作人会确认拍摄日期。 |
-| studio | The design studio is hiring a photographer. | 这家设计工作室正在招摄影师。 |
 | paid | This is a paid assignment. | 这是一个有报酬的项目。 |
 | portfolio | Send a link to your portfolio. | 请发送作品集的链接。 |
 | involve | The assignment may involve travel. | 这项任务可能需要出差。 |
 | shoot | The first shoot is in six weeks. | 第一次拍摄在六周后。 |
 | closing | Please return your badge by closing time. | 请在闭馆前归还姓名牌。 |
-| admission | Admission to the exhibition is free. | 本次展览免费入场。 |
 | restriction | There is a size restriction on prints. | 展出的照片有尺寸限制。 |
-| exhibitor | Each exhibitor may bring one guest. | 每位参展者可带一位来宾。 |
-| installer | The installer will mount the larger prints. | 安装人员会固定较大的照片。 |
-| orientation | Check the orientation before printing. | 打印前请检查页面方向。 |
 | portrait | The portrait shows a visitor at the festival. | 这幅肖像拍的是文化节上的一位访客。 |
-| landscape | She submitted a landscape of the river. | 她投了一张河景作品。 |
 | resolution | The image resolution is too low for a large print. | 图像分辨率太低，无法印成大幅照片。 |
-| reproduction | The library asked for permission to make a reproduction. | 图书馆请求获准制作一份复制品。 |
 | consent | Obtain consent before displaying the portrait. | 展出肖像前请征得同意。 |
-| publicity | The library handled the publicity for the event. | 图书馆负责活动宣传。 |
 | brochure | The brochure lists the participating artists. | 宣传册列出了参展者。 |
 | layout | We changed the layout to leave a wider aisle. | 我们改变了布局，留出更宽的通道。 |
-| aisle | Please keep the central aisle clear. | 请保持中央通道畅通。 |
-| teardown | Teardown begins after the doors close. | 闭馆后开始撤展。 |
 | oversee | The curator will oversee the installation. | 策展人会负责展陈安装工作。 |
 | participate | Local photographers can participate in the exhibition. | 当地摄影师可以参加这次展览。 |
-| endorse | The neighborhood association endorsed the project. | 社区协会公开支持这个项目。 |
 | commission | The studio commissioned a series of portraits. | 工作室委托创作一组肖像。 |
 
 ## 05. Vocabulary Review
 
-括号内为词条首次纳入重点词表的章节。
-
-| 正文指定复习词 | 原文复现 |
+| 正文复现词 | 原文 |
 |---|---|
-| exhibition（第 6 章） | the exhibition opened |
-| volunteer（第 6 章） | A volunteer was arranging |
-| gallery（第 3 章） | her in the gallery |
-| permission（第 7 章） | his permission to submit |
-| program（第 6 章） | a printed program |
-| acknowledgment（第 7 章） | a brief acknowledgment |
-| refreshment（第 11 章） | provided refreshments |
-| reception（第 11 章） | for the reception |
-| assignment（第 2 章） | a paid assignment |
+| deposit（第 10 章） | paid the deposit |
+| bakery（第 11 章） | the bakery’s back steps |
+| pastry（第 11 章） | The two pastries |
+| payment（第 10 章） | the second payment |
+| building（第 1 章） | building |
+| nearby（第 3 章） | nearby |
+| apricot（第 11 章） | apricot |
+| jam（第 11 章） | jam |
 
-正文指定复习 9 词。下表补充复习 16 词。
-
-| 补充词与来源 | 复习句 | 中文 |
-|---|---|---|
-| attachment（第 7 章）、recipient（第 7 章）、confidential（第 7 章）、forward（第 7 章） | Check the recipient before you forward a confidential attachment. | 转发保密附件前，先核对收件人。 |
-| departure（第 8 章）、shuttle（第 8 章）、detour（第 8 章）、notice（第 8 章） | The notice gives the shuttle departure times and explains the detour. | 通知列出了接驳车发车时间，并说明了绕行路线。 |
-| sample（第 9 章）、proof（第 9 章）、label（第 9 章）、discrepancy（第 9 章） | We found a discrepancy between the label on the sample and the printed proof. | 我们发现样品标签与印刷校样不一致。 |
-| refund（第 10 章）、receipt（第 3 章）、caterer（第 11 章）、headcount（第 11 章） | Confirm the headcount with the caterer and keep the receipt in case you need a refund. | 与供餐方核实人数，并保留收据以备需要退款。 |
+| 补充复习词 | 例句 |
+|---|---|
+| appointment（第 1 章） | Please confirm the viewing appointment. |
+| confirm（第 6 章） | Please confirm the date by email. |
+| receipt（第 3 章） | Keep the receipt for the deposit. |
+| deadline（第 2 章） | The deadline is Friday. |
+| contact（第 7 章） | Contact the landlord before Friday. |
+| arrange（第 2 章） | Can we arrange a second viewing? |
+| forward（第 7 章） | Please forward the signed agreement. |
+| attachment（第 7 章） | The payment schedule is in the attachment. |
+| budget（第 2 章） | The rent is within my budget. |
+| approve（第 9 章） | The landlord needs to approve the payment plan. |
+| delivery（第 5 章） | Confirm the delivery date for the keys. |
+| estimate（第 4 章） | Can you estimate the cost of moving? |
+| detail（第 6 章） | Check the payment details. |
+| order（第 3 章） | I ordered a spare key. |
 
 ## 06. Collocations
 
-| Expression | 中文 |
+| Collocation | 中文 |
 |---|---|
-| pick up a name badge | 领取姓名牌 |
-| add someone to the guest list | 把某人加进来宾名单 |
-| deliver the opening remarks | 作开幕致辞 |
-| consult the building directory | 查阅楼内指示牌 |
-| occupy a meeting room | 占用会议室 |
-| set out folding chairs | 摆好折叠椅 |
-| mount a photograph on a panel | 把照片固定在展板上 |
-| adjust a spotlight | 调整聚光灯 |
-| write a caption | 写图片说明 |
-| check the spelling of a surname | 核对姓氏拼写 |
-| crop an image | 裁切图像 |
-| leave a box blank | 将一栏留空 |
-| collect visitor feedback | 收集观众反馈 |
-| accept a paid assignment | 接下一个有报酬的项目 |
-| send a portfolio | 发送作品集 |
-| involve travel | 需要出差 |
-| schedule a photo shoot | 安排拍摄 |
-| offer free admission | 提供免费入场 |
-| impose a size restriction | 设置尺寸限制 |
-| check the image resolution | 检查图像分辨率 |
-| obtain written consent | 取得书面同意 |
-| distribute a brochure | 分发宣传册 |
-| keep the aisle clear | 保持通道畅通 |
-| oversee the installation | 监督安装布置 |
-| commission a series of portraits | 委托创作一组肖像 |
+| pay the deposit | 支付押金 |
+| arrange a viewing | 预约看房 |
+| sign the agreement | 签署合同 |
+| hand over the keys | 交付钥匙 |
+| get another set cut | 另配一套钥匙 |
+| pay in two installments | 分两期付款 |
+| look up the rents | 查询租金 |
+| at the end of the month | 在月底 |
+| look for the main valve | 寻找总阀 |
+| take over an account | 接管客户业务 |
+| lead the team | 带领团队 |
+| give an answer by Friday | 最迟在周五答复 |
+| leave the window open | 让窗户开着 |
+| move back home | 搬回家 |
+| make a monthly payment | 按月付款 |
 
 ## 07. Word Families
 
-| 基础词 | 相关词形 | 常见用法 |
-|---|---|---|
-| occupy | occupied, occupancy | occupy the room / an occupied seat / maximum occupancy |
-| fold | folded, folding | fold a table / a folded card / folding chairs |
-| curate | curator, curation | curate an exhibition / a museum curator / exhibition curation |
-| spell | spelling, misspell | spell the surname / check the spelling / misspell a name |
-| crop | cropped, cropping | crop a photo / a cropped image / cropping tools |
-| mount | mounted, mounting | mount a print / a mounted photo / mounting tape |
-| produce | producer, production | produce a campaign / a studio producer / a production schedule |
-| pay | paid, unpaid | pay for the work / a paid assignment / unpaid work |
-| involve | involved, involvement | involve travel / get involved / community involvement |
-| admit | admission | admit visitors / free admission |
-| restrict | restriction, restricted | restrict access / a size restriction / a restricted area |
-| exhibit | exhibitor, exhibition | exhibit photos / a local exhibitor / a photo exhibition |
-| reproduce | reproduction, reproducible | reproduce a print / a high-quality reproduction / a reproducible result |
-| participate | participant, participation | participate in a show / a registered participant / encourage participation |
-| endorse | endorsement | endorse the project / a written endorsement |
+| Word Family | 中文 |
+|---|---|
+| rent → rental | 租用；租赁 |
+| tenant → tenancy | 租客；租住关系 |
+| sign → signature | 签署；签名 |
+| pay → payment → paid | 支付；款项；已付款的 |
+| lead → leader → leadership | 带领；负责人；领导能力 |
 
 ## 08. Confusing Words
 
-| 对比 | 用法与例句 |
+| Words | 用法区别 |
 |---|---|
-| caption / title | **caption** 给图片提供说明。**title** 是作品名称，可以印在说明卡上。*Write a caption for the photo.* / *The title is Perfectly Safe.* |
-| crop / resize | **crop** 去掉图像的部分区域。**resize** 改变图像的尺寸或像素大小，可以保留全部画面。*Crop the empty edge.* / *Resize the image for email.* |
-| admission / attendance | **admission** 指入场许可或入场费。**attendance** 表示出席或到场人数。*Admission is free.* / *Attendance exceeded fifty.* |
-| consent / acknowledgment | **consent** 是对某项行为的同意。**acknowledgment** 可指确认收到，也可指公开致谢。*Obtain consent to display the portrait.* / *The program includes an acknowledgment of the bakery's support.* |
-| portfolio / résumé | **portfolio** 是展示能力的作品集。**résumé** 概述工作经历、技能与教育背景。*Send three samples in your portfolio.* / *Attach your résumé to the application.* |
+| rent / deposit | rent 是租金，deposit 是押金。 |
+| tenant / landlord | tenant 是租客，landlord 是出租房屋的一方。 |
+| viewing / inspection | viewing 通常指租买前看房，inspection 强调按一定要求检查。 |
 
 ## 09. Grammar Focus
 
-### whether 引导间接的选择疑问
+### whether 和 if 引导间接问句
 
-*A visitor with a cane asked Daniel whether the two pictures had been taken on the same day.* **whether** 表示“是否”，后接陈述语序。**had been taken** 表示拍照先于提问，且照片是动作承受者。拓展：*She asked whether the prints had been delivered.*（她问照片是否已经送达。）
+*Emma asked if she could pay the deposit in two installments.* 这里的 *if* 表示“是否”，也可换成 *whether*。间接问句采用陈述语序。
 
-### was looking for 表示过去正在物色
+*The landlord asked whether she still wanted the flat.* 房东问她是否还想租那间房。
 
-*She said the studio was looking for a photographer for a paid assignment.* **was looking for** 表示娜迪娅当时提到一项正在进行的招聘或物色工作。拓展：*The curator said the library was looking for volunteers.*（策展人说图书馆正在招志愿者。）
+### by 表示最迟时间
 
-### if + 一般现在时表示将来条件
-
-*I think I'm going to miss you if you're away on a Sunday.* **if you're away** 表示未来某个周日可能发生的情况，条件从句用一般现在时。拓展：*We'll move the reception indoors if it rains.*（如果下雨，我们就把招待会移到室内。）
+*They need an answer by Friday.* 此处 *by Friday* 表示最迟在周五答复。*On Friday* 则把答复时间定在周五当天。
 
 ## 10. Business Dialogue
 
 | Speaker | English | 中文 |
 |---|---|---|
-| Producer | Would you send me a link to your portfolio? | 能发一个作品集链接给我吗？ |
-| Photographer | Of course. What kind of work are you looking for? | 当然。你们想找哪类作品？ |
-| Producer | We're commissioning portraits for a local campaign. The first shoot is in six weeks. | 我们要为一个本地宣传活动委托拍摄肖像。第一次拍摄在六周后。 |
-| Photographer | Will the assignment involve travel? | 这个项目需要出差吗？ |
-| Producer | Yes. I'll send you the shoot locations and the proposed dates. | 是的。我会把拍摄地点和拟定日期发给你。 |
-| Photographer | Great. I'll review the details and send my availability. | 好的。我会看一下详情，再把有空的时间发给你。 |
+| Emma | Can I pay the deposit in two installments? | 押金可以分两次付吗？ |
+| Landlord | Yes. The second payment is due before you collect the keys. | 可以。第二笔得在领钥匙前付清。 |
+| Emma | Could you write both dates into the agreement? | 能把两个付款日期都写进合同吗？ |
+| Landlord | Yes. Please check the dates before signing. | 可以。请在签字前核对日期。 |
 
 ## 11. Study Checklist
 
-- 不看译文，说明两张照片为何并排展出，以及娜迪娅想请艾玛做什么。
-- 用 **caption** 和 **consent** 写两句话，分别为展品写说明、申请展出许可。
-- 用 **if** 写一句包含条件的活动通知。
-- 完成[本章练习](../exercises/chapter-12-quiz.md)，再核对[答案与逐题解析](../answers/answer-key.md#chapter-12)。
-
-[第 7–12 章综合复习](../study/review-07-12.md)
+- 用英文复述押金的付款条件和丹尼尔的答复期限。
+- 练习用 *whether* 转述房东问过的一个问题。
+- 完成[本章练习](../exercises/chapter-12-quiz.md)。
 
 [← 上一章](chapter-11.md) · [章节目录](../README.zh-CN.md#章节) · [本章练习](../exercises/chapter-12-quiz.md) · [本章答案](../answers/answer-key.md#chapter-12) · [词汇索引](../vocabulary/vocabulary-index.md) · [学习进度](../study/progress.md) · [下一章 →](chapter-13.md)

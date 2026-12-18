@@ -19,7 +19,7 @@ Emma and Daniel meet while working on the same client project. A bicycle shop ph
 - [09 — The Sample on the Table](chapters/chapter-09.md)
 - [10 — A Place for the Photograph](chapters/chapter-10.md)
 - [11 — Bread for Two](chapters/chapter-11.md)
-- [12 — The Space Between Two Pictures](chapters/chapter-12.md)
+- [12 — The Second Key](chapters/chapter-12.md)
 - [13 — The Days in Pencil](chapters/chapter-13.md)
 - [14 — The Second Run](chapters/chapter-14.md)
 - [15 — Hands in the Frame](chapters/chapter-15.md)

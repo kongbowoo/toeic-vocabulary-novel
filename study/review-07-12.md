@@ -1,6 +1,6 @@
 # 第 7–12 章综合复习 · Getting Closer
 
-用同一场图书馆摄影展复习六类场景。先限时 15 分钟读材料、完成 6 题，再对照各章回顾。独立于第 12 章的 15 道练习。
+用前五题复习活动筹备，再转入第 12 章的租房场景。先限时 15 分钟读材料、完成 6 题，再对照各章回顾。独立于第 12 章的 15 道练习。
 
 ## 情境材料
 
@@ -16,7 +16,7 @@ The framing shop can exchange the unopened standard frame within fourteen days i
 
 The caterer needs our final headcount by noon on Thursday. We have ordered eighteen portions, including six vegetarian ones. Delivery is included in the quotation.
 
-Portraits will be mounted only after the exhibitors provide written consent from the people shown. If a consent form is missing, keep the portrait off the display panel until it arrives.
+Emma can pay the rental deposit in two installments. The landlord will hold the keys until the second payment arrives.
 
 ## 六道情境题
 
@@ -30,8 +30,8 @@ Portraits will be mounted only after the exhibitors provide written consent from
    哪个相框可以换？请说明期限、商品状态和所需凭证。
 5. **Chapter 11 · 餐饮**
    最迟何时确认人数？十八份里有多少份素食？配送另计费吗？
-6. **Chapter 12 · 展览**
-   缺少同意书时，照片该怎样处理？用 **until** 写一句英文。
+6. **Chapter 12 · 租房**
+   房东什么时候交钥匙？用 **until** 写一句英文。
 
 ## 参考答案
 
@@ -40,7 +40,7 @@ Portraits will be mounted only after the exhibitors provide written consent from
 3. **Verify the spelling of the surname against the entry form before approving the proof.** 错误在图注的姓氏，核对依据是投稿表。
 4. **The shop can exchange the unopened standard frame within fourteen days if we bring the receipt.** 适用的是未开封的标准款。定制款是另一笔订单，如有缺陷则联系店家。
 5. **Confirm the final headcount by noon on Thursday. Six of the eighteen portions are vegetarian. Delivery is included in the quotation.** 三个答案分别对应人数截止时间、餐点构成和报价范围。
-6. **Keep the portrait off the display panel until the written consent form arrives.** **until** 给出暂缓展出的终点，即收到书面同意。
+6. **The landlord will hold the keys until the second payment arrives.** 第二笔押金到账后才交钥匙。
 
 ## 回到原章
 
@@ -49,4 +49,4 @@ Portraits will be mounted only after the exhibitors provide written consent from
 - [第 9 章 · 标签、校样与质检](../chapters/chapter-09.md#03-new-vocabulary)
 - [第 10 章 · 零售与退换货](../chapters/chapter-10.md#03-new-vocabulary)
 - [第 11 章 · 餐饮预订与活动筹备](../chapters/chapter-11.md#03-new-vocabulary)
-- [第 12 章 · 展览与项目邀约](../chapters/chapter-12.md#03-new-vocabulary)
+- [第 12 章 · 租约与岗位调动](../chapters/chapter-12.md#03-new-vocabulary)
