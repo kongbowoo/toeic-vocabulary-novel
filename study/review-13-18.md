@@ -1,52 +1,47 @@
-# 第 13–18 章综合复习 · Love and Ambition
+# 第 13–18 章综合复习 · 竞聘与调任
 
-用一份摄影项目交接记录复习本单元。先限时 15 分钟阅读并回答 6 道情境题，再对照参考答案。综合复习独立于各章的 15 道练习。
+建议用时 15 分钟。先读六条记录，再用英文各答一句。
 
-## 情境材料
+## 阅读材料
 
-**Studio project handover — Workshop portraits**
+**A. Staffing notice**
 
-The proposal covers three shoots and twelve edited portraits at a flat rate. The weekday dates were tentative until the photographer arranged coverage at her agency. The studio will pay the hotel directly and reimburse train fares.
+The northern office will take over half the accounts on the first of next month. The local office will keep one coordinator. All current team members may apply.
 
-Priya will take the Tuesday morning client calls. Daniel will take the Thursday calls. The handover sheet links to the revised forecast. Refer any request for a lower price to the account manager for approval.
+**B. Relocation discussion**
 
-At the first workshop, take one preview from each sitting for the contact sheet. The pottery portrait should show the potter's face and hands. Keep the full-size originals in the project folder.
+Daniel asked for six months, but the northern office needs a team leader for at least a year. The meetings on Saturday run until noon.
 
-Saturday's train will terminate one stop early. Connect to the 8:40 p.m. bus at the west exit. Save the hotel check-in instructions offline in case you lose your connection.
+**C. Friday update**
 
-The approved portrait is for the campaign website and the printed brochure. Do not send the paid advertisement mock-up to the publisher. Keep the approved files in the delivery folder with the suffix `_final`.
+Daniel accepted the one-year assignment. He told Emma before the general announcement. Emma’s own interview was scheduled for Tuesday morning.
 
-Upload the twelve files by 11:45 a.m. Wednesday. List the project fee and train fares on the invoice. Submit a separate expense claim with the printing and postage receipts. Mail the potter's print by tracked service and retain the tracking number.
+**D. Rental viewing**
 
-## 六道情境题
+The room above the hardware shop includes utilities. The owner requires a deposit on Monday and allows weekend guests if the other tenants receive advance notice.
 
-1. **Chapter 13 · 项目条款**
-   固定费用包含多少场拍摄和多少张成片？用 **flat rate** 写一句英文。
-2. **Chapter 14 · 交接**
-   周四谁接客户电话？客户要求降价时，该把请求交给谁？用 **refer … to … for approval** 复述。
-3. **Chapter 15 · 现场拍摄**
-   一场拍摄要为样张选几张预览？陶艺师的照片要拍进什么？
-4. **Chapter 16 · 交通与入住**
-   末段改乘哪班车？在哪里上车？用 **in case** 说明为什么要把酒店入住说明存到本地。
-5. **Chapter 17 · 图片用途**
-   已批准的用途是哪两项？哪份样稿要暂缓发送？用 **suffix** 描述最终文件的命名规则。
-6. **Chapter 18 · 结算与寄送**
-   周三几点前上传？发票和单独的报销申请分别包括哪些费用？寄出照片后要保留什么编号？
+**E. Interview clarification**
+
+Paul checked the stock with the shift supervisor. The customer needed the first shipment for a weekend promotion. Emma sent both dates and waited for written confirmation.
+
+**F. Assessment feedback**
+
+Paul was offered the permanent position. Emma’s estimate excluded training time. Priya offered Emma a six-week assignment at the same pay.
+
+## 情境题
+
+1. [第 13 章](../chapters/chapter-13.md) · 哪些人可以申请本地协调岗位？
+2. [第 14 章](../chapters/chapter-14.md) · 丹尼尔希望外派多久？北边办公室要求多久？
+3. [第 15 章](../chapters/chapter-15.md) · 丹尼尔何时告诉艾玛他的决定？艾玛何时面试？
+4. [第 16 章](../chapters/chapter-16.md) · 哪天交押金？周末留客有什么条件？
+5. [第 17 章](../chapters/chapter-17.md) · 谁核查库存？艾玛如何确认交货日期？
+6. [第 18 章](../chapters/chapter-18.md) · 艾玛漏算了什么？临时工作持续多久？
 
 ## 参考答案
 
-1. **The flat rate covers three shoots and twelve edited portraits.** 两个数量都出现在方案首段。
-2. **Daniel will take the Thursday calls. Refer any request for a lower price to the account manager for approval.** 丹尼尔的职责是接听电话，改价仍须客户经理审批。
-3. **Choose one preview from each sitting. The pottery portrait should include the potter's face and hands.** **contact sheet** 把场次预览集中在一页，原始文件另行保留。
-4. **Take the 8:40 p.m. bus at the west exit. Save the hotel instructions offline in case you lose your connection.** **in case** 表示为可能断网提前准备。
-5. **The approved uses are the website and the printed brochure. Hold the paid ad mock-up. Use the suffix `_final` for the approved files.** 文件名后缀标识版本，广告样稿暂不交付。
-6. **Upload by 11:45 a.m. Wednesday. Invoice the project fee and train fares. Claim printing and postage separately and retain the tracking number.** 酒店费用由工作室直接支付，两份文件都不重复列支。
-
-## 回到原章
-
-- [第 13 章 · 档期与费用](../chapters/chapter-13.md#03-new-vocabulary)
-- [第 14 章 · 彩排与工作交接](../chapters/chapter-14.md#03-new-vocabulary)
-- [第 15 章 · 现场拍摄与样张](../chapters/chapter-15.md#03-new-vocabulary)
-- [第 16 章 · 接驳与晚到入住](../chapters/chapter-16.md#03-new-vocabulary)
-- [第 17 章 · 图片用途与交付文件](../chapters/chapter-17.md#03-new-vocabulary)
-- [第 18 章 · 结算与寄送](../chapters/chapter-18.md#03-new-vocabulary)
+1. All current team members may apply for the local position.
+2. Daniel asked for six months, but the northern office needs someone for at least a year.
+3. Daniel told Emma before the general announcement. Her interview was scheduled for Tuesday morning.
+4. The deposit is due on Monday. Weekend guests are allowed if the other tenants receive advance notice.
+5. Paul checked the stock with the shift supervisor. Emma sent both dates to the customer and waited for written confirmation.
+6. Emma excluded training time. The temporary assignment lasts six weeks.

@@ -1,110 +1,98 @@
-# Chapter 17 — The Thirteenth Photograph
+# Chapter 17 — Two Versions of the Order
 
-![Daniel prepares toast at the kitchen counter while Emma reviews photographs at the table](../assets/images/chapter-17.jpg)
+![Emma clarifies her account of an order during the interview](../assets/images/chapter-17.jpg)
 
 ## 01. Story
 
-On Monday after work, Emma brought a jar of honey to Daniel's apartment. The owner of the last workshop had given it to her after Sunday's shoot. Daniel took the bread out of the freezer. When he saw how thin the last slice was, he cut two thicker ones from a fresh loaf and put them under the grill. The frozen slice went back in the freezer.
+On Tuesday morning Paul held the door for Emma on his way out of the interview room. He had taken off his jacket. He was carrying it over one arm, with the lining turned out at the shoulder. She wanted to reach over and tuck it in. Instead she asked how it had gone.
 
-Emma opened her laptop at the kitchen table. Nadia had selected twelve photographs from the three shoots, exactly as agreed. June's portrait was first on the list. It was also the one the studio wanted to use in a paid advertisement. That request was in a separate email from the sales team, just below Nadia's approval of the selection.
+“They wanted to know what I’d change,” he said. “I’d change the heating in there.”
 
-Emma pulled up a scan of June's release form. It listed the campaign website and printed brochure. The sales team had attached a mock-up that put a price across the bottom of the portrait. The crop stopped just above June's fingers. The bowl was still there, but it seemed to be sitting on the wheel by itself.
+She laughed. When she stepped inside she found three empty glasses and a bottle of water with the cap screwed on tight. One of the interviewers was running late, so Priya asked her to sit and wait. Emma took off her own jacket. Paul had been right about the room.
 
-“You're looking at it the way you looked at the small frame in the shop,” Daniel said.
+The second interviewer came in carrying a printed copy of her application. He apologized for being late and asked her to talk through the delayed order she had written about. Emma started with the call she had made to the customer. He listened until she finished, then asked how she had known that the warehouse could send even half the stock.
 
-“Look at what they've taken out.”
+“Paul checked with the shift supervisor,” she said.
 
-He set a plate on the table and leaned over. “The hands.”
+The interviewer looked down at the page. The supervisor’s name was there. Paul’s was not. Emma had put back the name she remembered seeing in the dispatch note. She had not thought about the person who had got the note to her in time to make the call.
 
-Emma moved the mock-up aside. The studio had offered a supplement for the advertisement. It was enough to pay for a lens she had been renting. She looked at the amount again, then called Nadia.
+“He checked before I called,” she said. “Can I add that to the form?”
 
-“Have they already booked the ad space?” she asked.
+Priya uncapped her pen and asked her to say exactly what she wanted added. Emma did. The second interviewer asked what she had done next. This time she started with the customer’s answer. They had needed the first shipment for a weekend promotion; the rest could wait. The warehouse supervisor had found space on the evening truck. Emma had sent both dates to the customer and waited for a written confirmation.
 
-“They're holding a slot until Wednesday. We can still use a product image.”
+“What would you change next time?” he asked.
 
-“Then let's keep June's portrait in the brochure and on the website. If they want to use it in an ad, I'd like June to see the layout and decide separately. And I'd want them to keep her hands in.”
+“I’d ask the customer what they actually need by Friday before we promise to send everything.”
 
-Nadia was quiet for a moment. Then Emma heard the click of a keyboard. “I'll take the ad version out of the approval folder. Your twelve are still due Wednesday.”
+Outside, Paul was at the copier. The machine had taken two sheets at once. He opened the tray and tried to ease the top one loose. Emma told him what she had added to the form. He let go of the sheet.
 
-Emma asked about the copy for June's daughter. Nadia said she had checked with the studio. They could send June one print for her family, and the studio would cover the printing and postage. Emma wrote that down on the back of the train receipt.
+“I didn’t know they were asking you about that order.”
 
-After the call, she sorted the approved files into folders by town. One image had the same file name as an earlier preview, so she added a suffix to distinguish the final version. She ran an export, opened the first and last files to check them, and counted all twelve in the delivery folder. Then she duplicated June's image into a folder marked for printing. Nothing had been sent yet. She closed the lid.
+“Neither did I.”
 
-Daniel passed her the honey. “Thirteen?”
+He shut the tray. “The evening truck only had space because you called early. I put that in mine.”
 
-“Twelve for the studio. One print for June.”
+She looked at him. There was a curl in the sheet where he had pulled at it. She pressed it flat with the heel of her hand and fed it through again. This time it came out on its own.
 
-He took a spoonful for himself. “You could have bought the lens.”
+That evening Daniel called from the station. He had paid the deposit on the room, he said. The agent had sent him two copies of the receipt, one for himself and one for work. He could collect the keys on the first of the month.
 
-“I could have.” Emma tried the honey. She tasted something sharp under the sweetness. “I still might. I could use one that lets me stand a little farther back.”
+“Did you ask about the window?” Emma said.
 
-Daniel drew his fingers away from the edge of her plate. “I can move.”
+“Yes. It rattles when a train goes by. The owner says he’ll look at it.”
 
-“Not you,” she said.
+She could hear a train behind him. For a moment she thought she heard her own name in the announcement, then realized it was the name of a station they had passed on Saturday. She told him about Paul and the two versions of the order. Daniel asked what she would do if Paul got the job.
 
-For the first time that evening, he sat all the way back in his chair. Emma pushed the jar toward him. Outside, across the street, the baker was bringing in the sign. There was still a strip of light under the bakery door.
+“I’ll ask for my scores,” she said. “And then I’ll ask him if he wants a cup of tea.”
 
-“Will you be here Wednesday?” Emma asked.
-
-“I can be.”
-
-“I'll bring the envelope for June's print. I want to write her address by hand.”
-
-Daniel went to get a pen while there was still light at the window.
+The train came in. Daniel said he had to go. Before he hung up he asked if the first Saturday still worked. Emma opened her diary and found the circle he had drawn on the timetable tucked inside it. She wrote the time of the first train beside it, in pencil, and said that it did.
 
 ## 02. Chinese Translation
 
-周一下班后，艾玛带着一罐蜂蜜来到丹尼尔家。那是周日拍摄结束后，最后一家工坊的老板送给她的。丹尼尔从冷冻室里拿出面包，一看最后那片太薄，又从新面包上切了两片厚的，一起放到烤架下面。冻着的那片又放回了冷冻室。
+周二上午，保罗从面试室出来，顺手替艾玛扶了门。他已经把外套脱了，搭在胳膊上，肩头的里子翻在外面。艾玛想伸手替他掖回去，最后只问，面得怎么样。
 
-艾玛在厨房桌上打开电脑。娜迪娅按约从三场拍摄中选出了十二张照片。琼的肖像排在第一张，也是工作室想用在付费广告里的那张。销售团队另发了一封邮件，就在娜迪娅确认选片的邮件下面。
+“他们问我想改什么。”他说，“我想改改屋里的暖气。”
 
-艾玛调出琼签过的授权表扫描件。上面列的是宣传网站和印刷宣传册。销售团队的附件里有一张广告样稿，价格横排在肖像底部。裁切线停在琼的手指上方。碗还在画面里，却像是孤零零地搁在拉坯机上。
+她笑了。进去一看，桌上有三个空杯子和一瓶还没拧开的水。另一位面试官要晚一点到，普丽娅请她坐下等。艾玛也脱了外套。保罗说得对，屋里确实热。
 
-“你看它的眼神，跟在店里看那个小相框时一样。”丹尼尔说。
+另一位面试官拿着她的申请表进来，说了声抱歉，请她讲讲表里那笔延期的订单。艾玛从自己给客户打电话讲起。等她说完，他问，她怎么知道仓库能发出一半的货。
 
-“你看看他们裁掉了什么。”
+“保罗跟值班主管核对过。”她说。
 
-他把盘子放到桌上，探身看了看。“她的手。”
+面试官低头看纸。主管的名字在表上，保罗的名字不在。她当时把发货单上记得的名字补了回去，却没想到是谁赶在电话打出去之前把单子递给她。
 
-艾玛把样稿挪到一边。工作室愿意为广告另付一笔费用，足够她买下那只一直靠租用的镜头。她又看了一眼金额，打电话给娜迪娅。
+“他在我打电话前就核对了。”她说，“我能把这句补上吗？”
 
-“广告位已经订了吗？”她问。
+普丽娅拔开笔帽，请她说清楚要补哪一句。艾玛说了。另一位面试官问，接下来呢？这次她从客户的答复说起：首批货得赶上周末促销，余下的可以等。仓库主管在晚班货车上腾出了空位。她把两个交货日期发给客户，等到了书面确认。
 
-“对方把档期留到了周三。我们还可以换一张产品图。”
+“下次你会改什么？”他问。
 
-“那琼的肖像就按原计划放在宣传册和网站上吧。要是他们还想用在广告里，我希望让琼先看版式，再另作决定。我也希望他们把她的手留在画面里。”
+“在答应全发之前，我会先问清，周五前他们到底要用多少。”
 
-娜迪娅安静了一会儿。艾玛听到键盘响了一声。“我会把广告版本从审批文件夹里撤出来。你那十二张还是周三交。”
+出来时，保罗正在复印机旁。机器一口吞了两张纸。他拉开纸盒，想把上面那张慢慢抽出来。艾玛说起申请表上补的那句。保罗松开了手。
 
-艾玛又问能不能给琼的女儿留一份。娜迪娅说已经和工作室确认过，可以给琼寄一张，留给她家里人，印制和邮寄费用由工作室承担。艾玛把这件事记在火车票收据背面。
+“我不知道他们会问你那笔单子。”
 
-挂断电话后，她按镇把获批的文件分进不同文件夹。有一张和先前的预览图同名，她就在文件名末尾加了一个后缀，以便辨认最终版。导出之后，她打开第一张和最后一张检查了一遍，又数了数交付文件夹里的十二张照片。接着，她把琼的照片另存了一份，放进待打印的文件夹。东西还没发出去。她合上电脑。
+“我也不知道。”
 
-丹尼尔把蜂蜜递给她。“十三张？”
+他合上纸盒。“晚班车能腾出位置，是因为你电话打得早。我在表上写了。”
 
-“十二张给工作室，一张印给琼。”
+她看了看他。纸被他抽得卷了个边。她用掌根压平，再放进去。这回纸自己出来了。
 
-他给自己舀了一勺。“你本来能买下那只镜头。”
+那天晚上，丹尼尔从车站打来电话，说那间房的押金交了。中介发了两份收据，一份他自己留，一份交公司。下月一号就能领钥匙。
 
-“是啊。”艾玛尝了尝蜂蜜，甜里还带着一点刺激的味道。“以后也可能买。我正好需要一只让我能站远一点拍的镜头。”
+“问过窗户了吗？”艾玛说。
 
-丹尼尔把搭在她盘子边缘的手指收了回来。“我可以让开。”
+“问了。有火车经过就响。房东说会去看看。”
 
-“没说你。”她说。
+她听见他背后有火车声。一瞬间，她还以为广播念了自己的名字，随即听清是周六路过的一站。她说起保罗，还有两份申请表上那笔订单的两种讲法。丹尼尔问，要是保罗拿到岗位，她怎么办。
 
-那天晚上，他第一次把背完全靠在椅背上。艾玛把罐子往他那边推了推。街对面，面包师正在把招牌搬进店里，店门下还透着一线光。
+“先问我的分数。”她说，“再问他喝不喝茶。”
 
-“你周三在家吗？”艾玛问。
-
-“我可以在。”
-
-“我会把装琼照片的信封带来。我想亲手写地址。”
-
-窗边还有些光，丹尼尔起身去拿笔。
+车进站了。丹尼尔说得走了，挂电话前又问，第一个周六还行吗？艾玛翻开记事本，找到夹在里面的时刻表和他画的那个圈。她用铅笔在旁边写下头班车的时间，说行。
 
 ## 03. New Vocabulary
 
-前 26 词出自正文（含词形变化），后 19 词补充广告素材、文件交付和照片寄送场景。
+本节保留本章的重点词表，正文场景词另见搭配与复习。
 
 | No. | Word | IPA | POS | 中文 |
 |---|---|---|---|---|
@@ -206,119 +194,96 @@ Daniel went to get a pen while there was still light at the window.
 
 ## 05. Vocabulary Review
 
-括号内为词条首次纳入重点词表的章节。
-
-| 正文指定复习词 | 原文复现 |
+| 正文复习词 | 原文复现 |
 |---|---|
-| freezer（第 16 章） | out of the freezer |
-| shoot（第 12 章） | Sunday's shoot |
-| portrait（第 12 章） | June's portrait |
-| brochure（第 12 章） | printed brochure |
-| crop（第 12 章） | The crop stopped |
-| lens（第 15 章） | a lens she had been renting |
-| layout（第 12 章） | see the layout |
-| preview（第 15 章） | an earlier preview |
-| receipt（第 3 章） | the train receipt |
+| order（第 3 章） | order |
+| receipt（第 3 章） | receipt |
+| shift（第 5 章） | shift |
+| shipment（第 5 章） | shipment |
+| warehouse（第 5 章） | warehouse |
+| supervisor（第 5 章） | supervisor |
+| copy（第 7 章） | copy |
+| timetable（第 8 章） | timetable |
+| confirmation（第 9 章） | confirmation |
+| dispatch（第 9 章） | dispatch |
+| deposit（第 10 章） | deposit |
+| tray（第 11 章） | tray |
+| paid（第 12 章） | paid |
+| flat（第 13 章） | flat |
+| announcement（第 16 章） | announcement |
+| exactly（第 16 章） | exactly |
 
-正文指定复习 9 词，下表补充复习 16 词。
-
-| 补充词与来源 | 复习句 | 中文 |
-|---|---|---|
-| consent（第 12 章）、usage（第 13 章）、license（第 13 章）、credit（第 13 章） | Confirm consent for the intended usage, check the license, and include a photo credit. | 确认拟议用途已获同意，检查使用授权，并标注摄影者姓名。 |
-| resolution（第 12 章）、format（第 7 章）、attachment（第 7 章）、compress（第 7 章） | Check the resolution and format before you compress the attachment. | 压缩附件前先检查分辨率和格式。 |
-| invoice（第 13 章）、itemize（第 13 章）、reimburse（第 10 章）、fee（第 4 章） | Itemize the printing fee on the invoice so we can reimburse the full amount. | 在发票中逐项列明印制费，以便我们报销全额费用。 |
-| archive（第 15 章）、retain（第 15 章）、metadata（第 15 章）、backup（第 14 章） | Archive a backup of the files and retain their metadata. | 归档文件备份并保留其元数据。 |
+| 补充复习词 | Example |
+|---|---|
+| appointment（第 1 章） | Confirm your appointment by email. |
+| deadline（第 2 章） | The deadline is on Friday. |
+| confirm（第 6 章） | Could you confirm the date? |
+| landlord（第 12 章） | The landlord has issued two keys. |
+| tenant（第 12 章） | The tenant signed the lease. |
+| lease（第 12 章） | The lease starts on Monday. |
+| arrange（第 2 章） | Can we arrange a viewing? |
+| approval（第 4 章） | The new date is awaiting approval. |
+| attachment（第 7 章） | Check the attachment before forwarding it. |
 
 ## 06. Collocations
 
-| Expression | 中文 |
+| Collocation | 中文 |
 |---|---|
-| bring a jar of honey | 带来一罐蜂蜜 |
-| toast bread under the grill | 把面包放在烤炉下烤 |
-| use a portrait in a paid advertisement | 把肖像用于付费广告 |
-| open a scan of a signed form | 打开已签字表格的扫描件 |
-| review an ad mock-up | 审阅广告样稿 |
-| put the price across the bottom | 把价格横排在底部 |
-| offer a supplement | 提议加付一笔费用 |
-| rent a lens | 租用镜头 |
-| book ad space | 预订广告位 |
-| hold a slot until Wednesday | 将版位保留到周三 |
-| decide separately | 另作决定 |
-| remove a version from the approval folder | 从审批文件夹撤出一个版本 |
-| cover printing and postage | 承担印制和邮寄费用 |
-| sort files by town | 按镇整理文件 |
-| add a suffix | 添加后缀 |
-| distinguish the final file from a preview | 区分最终文件和预览图 |
-| check the delivery folder | 核对交付文件夹 |
-| confirm ad placement | 确认广告位置 |
-| add a price overlay | 叠加价格图层 |
-| extend the use to other channels | 扩展到其他渠道使用 |
-| proofread the caption | 校对图注 |
-| finalize the file list | 敲定文件清单 |
-| follow a naming convention | 遵循命名约定 |
-| confirm the mailing address | 确认邮寄地址 |
-| send a print by courier | 用快递寄送照片 |
+| attend an interview | 参加面试 |
+| talk through an example | 逐步说明一个例子 |
+| check with a supervisor | 向主管核对 |
+| check the available stock | 核查现货 |
+| amend an application | 补充或修改申请 |
+| send the first shipment | 发出首批货 |
+| run a weekend promotion | 开展周末促销 |
+| find space on a truck | 在货车上腾出空位 |
+| wait for written confirmation | 等书面确认 |
+| ask a follow-up question | 进一步追问 |
+| open the paper tray | 打开纸盒 |
+| feed a sheet through | 把纸送进去 |
+| pay a deposit | 交押金 |
+| keep a copy of the receipt | 留一份收据 |
+| collect the keys | 领钥匙 |
 
 ## 07. Word Families
 
-| 基础词 | 相关形式 | 常见用法 |
-|---|---|---|
-| advertise | advertisement, advertising | advertise a product / a paid advertisement / advertising space |
-| scan | scanned, scanner | scan the form / a scanned copy / use a scanner |
-| supplement | supplemental, supplementary | offer a supplement / supplemental charges / supplementary materials |
-| rent | rental, rented | rent a lens / a lens rental / rented equipment |
-| decide | decision, decisive | decide separately / make a decision / a decisive factor |
-| post | postage, postal | post a print / cover postage / a postal address |
-| sort | sorted, sorting | sort the files / sorted by town / file sorting |
-| distinguish | distinguishable, distinguished | distinguish two versions / clearly distinguishable / a distinguished artist |
-| place | placement, placed | place the price below / ad placement / placed on the website |
-| create | creation, creative | create a layout / content creation / review the creative |
-| extend | extension, extended | extend the use / a license extension / extended use |
-| edit | edition, edited | edit the copy / the spring edition / edited photographs |
-| proofread | proofread, proofreading | proofread the caption / has proofread the caption / allow time for proofreading |
-| final | finalize, finalization | final selection / finalize the list / finalization of the agreement |
-| mail | mailing, mailed | mail the print / a mailing address / mailed yesterday |
+| Word Family | 中文 |
+|---|---|
+| apply → application → applicant | 申请；申请人 |
+| appoint → appointment | 任命；任命或预约 |
+| decide → decision | 决定 |
+| confirm → confirmation | 确认 |
+| assess → assessment | 评估；考核 |
 
 ## 08. Confusing Words
 
-| 对比 | 用法与例句 |
+| Words | 用法区别 |
 |---|---|
-| mock-up / proof | **mock-up** 用来展示效果或布局。**proof** 在印刷场景中指正式输出前供核对的校样。*Review the ad mock-up.* / *Check the proof before printing.* |
-| ad space / slot | **ad space** 指供广告使用的版面或位置。**slot** 指其中一次可预订的位置或时段。*They booked ad space in the magazine.* / *The publisher can hold one slot until noon.* |
-| suffix / file extension | **suffix** 是附在名称末尾的标记，如 `_final`。**file extension** 通常指 `.jpg` 这样的格式扩展名。*Add a suffix to mark the version.* / *Keep the .jpg extension.* |
-| postage / courier | **postage** 指邮寄的费用。**courier** 指快递员或快递服务。*The studio will pay the postage.* / *A courier will collect the parcel.* |
-| addressee / sender | **addressee** 是邮寄件上写明的收件人。**sender** 是寄出物件的人。*Check the addressee's name.* / *Write the sender's address on the envelope.* |
+| apply / accept | apply for a position 是申请岗位，accept an offer 是接受邀约。 |
+| by / until | by 指最迟时间，until 指动作或状态持续到某时。 |
+| fare / fee | fare 常指交通票价，fee 常指服务费用。 |
 
 ## 09. Grammar Focus
 
-### the one + 定语从句
+### how 引导间接问句
 
-*It was also the one the studio wanted to use in a paid advertisement.* **the one** 代指琼的肖像。**the studio wanted to use** 修饰 **one**，被省略的关系词是 **use** 的宾语。拓展：*This is the version we approved yesterday.*（这是我们昨天批准的版本。）
+*He asked how she had known that the warehouse could send even half the stock.* *how* 引导间接问句，从句采用陈述语序。
 
-### want + 人 + to do
-
-*And I'd want them to keep her hands in.* **want them to keep** 指希望对方采取某项做法。**keep … in** 在这里指把手保留在画面中。拓展：*We want the designer to show the price below the picture.*（我们希望设计师把价格放在图片下方。）
-
-### could have + 过去分词
-
-*You could have bought the lens.* **could have bought** 表示过去存在一种未采用的选择。丹尼尔指的是加收广告用途费用后买镜头的可能。拓展：*We could have sent the preview yesterday.*（我们原本可以昨天发预览。）
+- *Show me how to submit the form.* 请告诉我怎样提交表格。
 
 ## 10. Business Dialogue
 
 | Speaker | English | 中文 |
 |---|---|---|
-| Producer | The sales team would like to use the portrait in a paid advertisement. | 销售团队想把这张肖像用在付费广告里。 |
-| Photographer | The approved use lists the campaign website and the printed brochure. | 获准用途列的是宣传网站和印刷宣传册。 |
-| Producer | What would you need before considering the ad? | 考虑用于广告前，你需要哪些条件？ |
-| Photographer | Please show the subject the exact layout and ask for separate approval. | 请把确切版式给拍摄对象看，并另行征得同意。 |
-| Producer | Can we still use the selected image in the brochure? | 宣传册还能用这张入选照片吗？ |
-| Photographer | Yes. I'll deliver the twelve approved files by Wednesday. | 可以。十二个获批文件会在周三前交付。 |
+| Interviewer | How did you confirm the available stock? | 你是怎么确认现货的？ |
+| Emma | Paul checked the stock with the shift supervisor. | 保罗跟值班主管核对了库存。 |
+| Interviewer | What did you do after speaking to the customer? | 和客户谈过后，你做了什么？ |
+| Emma | I sent both delivery dates and asked for written confirmation. | 我发了两个交货日期，请对方书面确认。 |
 
 ## 11. Study Checklist
 
-- 不看译文，说明艾玛为什么同意原定的两项用途，又为何暂缓广告版本。
-- 用 **mock-up**、**approval folder** 和 **suffix** 写三句关于文件交付的消息。
-- 用 **could have + 过去分词** 写一句话，说明一个过去没有采用的选项。
-- 完成[本章练习](../exercises/chapter-17-quiz.md)，再核对[答案与逐题解析](../answers/answer-key.md#chapter-17)。
+- 用英文复述两人的决定和各自的截止时间。
+- 从本章挑三个搭配写一条工作消息。
+- 完成[本章练习](../exercises/chapter-17-quiz.md)。
 
 [← 上一章](chapter-16.md) · [章节目录](../README.zh-CN.md#章节) · [本章练习](../exercises/chapter-17-quiz.md) · [本章答案](../answers/answer-key.md#chapter-17) · [词汇索引](../vocabulary/vocabulary-index.md) · [学习进度](../study/progress.md) · [下一章 →](chapter-18.md)

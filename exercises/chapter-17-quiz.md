@@ -4,127 +4,121 @@
 
 ## Part 5 — Incomplete Sentences (Questions 1–8)
 
-**1. Please review the advertisement ____ before the design team proceeds.**
+**1. The interviewer apologized ___ arriving late.**
 
-- A. postage
-- B. mock-up
-- C. addressee
-- D. spoonful
+- A. for
+- B. at
+- C. into
+- D. onto
 
-**2. Add a ____ such as _final to distinguish this file from earlier versions.**
+**2. Paul checked the stock before Emma ___ the customer.**
 
-- A. slot
-- B. parcel
-- C. folder
-- D. suffix
+- A. calling
+- B. calls yesterday
+- C. called
+- D. to call
 
-**3. We want the designer ____ the full image in the brochure.**
+**3. The application was already ___ when the interview began.**
 
-- A. to keep
-- B. keep
-- C. keeping
-- D. kept
+- A. print
+- B. printed
+- C. prints
+- D. printing by
 
-**4. The studio will cover printing and ____ when it mails the photograph.**
+**4. The supervisor found space ___ the evening truck.**
 
-- A. placement
-- B. overlay
-- C. postage
-- D. keyboard
+- A. on
+- B. between
+- C. as
+- D. next
 
-**5. You could have ____ the lens if you had accepted the extra assignment.**
+**5. We are waiting for written ___.**
 
-- A. buy
-- B. bought
-- C. buying
-- D. buys
+- A. confirm
+- B. confirms
+- C. confirmed
+- D. confirmation
 
-**6. Use the naming convention to ____ approved files from drafts.**
+**6. Emma asked whether she ___ add a note.**
 
-- A. extend
-- B. rent
-- C. mail
-- D. distinguish
+- A. could
+- B. must to
+- C. would to
+- D. had to can
 
-**7. Check the ____ address before putting the envelope in the outgoing tray.**
+**7. Daniel paid the deposit ___ the room.**
 
-- A. mailing
-- B. sweetness
-- C. supplement
-- D. slot
+- A. through
+- B. across
+- C. on
+- D. along
 
-**8. The publisher is holding an advertising ____ for us until Wednesday.**
+**8. The owner promised ___ at the window.**
 
-- A. lid
-- B. finger
-- C. slot
-- D. plate
+- A. looked
+- B. to look
+- C. looks
+- D. look
 
 ## Part 6 — Text Completion (Questions 9–12)
 
-**Subject:** Approved portrait files
+**Follow-up to the interview**
 
-Add the **(1) ____** `_approved` to each final file before uploading it. **(2) ____** the files by town and place them in the matching folders.
+Emma has (9) ___ a clarification in her record. Paul checked the stock (10) ___ she called the customer. After the call, Emma sent two dates (11) ___ waited for confirmation. (12) ___
 
-The existing **(3) ____** covers the campaign website and the printed brochure. Keep other versions out of the delivery folder for now. **(4) ____**
+**9. Choose the best option for blank (9).**
 
-**9. Blank 1**
+- A. include
+- B. includes
+- C. included
+- D. including
 
-- A. courier
-- B. suffix
-- C. portrait
-- D. advertisement
+**10. Choose the best option for blank (10).**
 
-**10. Blank 2**
+- A. before
+- B. owing to
+- C. despite
+- D. except for
 
-- A. proofread
-- B. rent
-- C. extend
-- D. sort
+**11. Choose the best option for blank (11).**
 
-**11. Blank 3**
+- A. and
+- B. during
+- C. the
+- D. of
 
-- A. postage
-- B. overlay
-- C. permission
-- D. lid
+**12. Choose the best sentence for blank (12).**
 
-**12. Blank 4**
-
-- A. Please tell me when the upload is complete.
-- B. The train will terminate one stop early.
-- C. Add a teaspoon of honey to the bowl.
-- D. The bakery is closed on Saturdays.
+- A. The shop closes at five.
+- B. The deposit is overdue.
+- C. The train will arrive on platform three.
+- D. Please attach the amended note to the application.
 
 ## Part 7 — Reading Comprehension (Questions 13–15)
 
-**Email thread — Portrait usage**
+**Interview record**
 
-**Sales · 10:00 a.m.** Can we use the pottery portrait in a paid advertisement? The publisher is holding a slot for us until Wednesday.
+Paul checked the stock with the shift supervisor. The customer needed the first shipment for a weekend promotion; the remainder could arrive later. Once the warehouse confirmed space on the truck, Emma sent the customer both delivery dates.
 
-**Photographer · 10:26 a.m.** Please wait until the person photographed has reviewed and separately approved the ad layout. The current approval covers the website and the printed brochure.
+**13. Who checked the available stock?**
 
-**Producer · 10:44 a.m.** We can hold the ad version for now. The twelve approved images are still due Wednesday at noon.
+- A. The letting agent.
+- B. Paul.
+- C. Daniel.
+- D. The customer.
 
-**13. What extra use does the sales team request?**
+**14. What did the customer need for the promotion?**
 
-- A. A family print
-- B. The printed brochure
-- C. The campaign website
-- D. A paid advertisement
+- A. The first shipment.
+- B. All staff on site.
+- C. The application form.
+- D. A deposit receipt.
 
-**14. Why does the photographer ask the team to wait?**
+**15. What did Emma send afterward?**
 
-- A. The ad layout needs separate approval from the person photographed.
-- B. The portrait file has been deleted.
-- C. The brochure is missing its price.
-- D. The print has already been mailed.
+- A. Two keys.
+- B. A job offer.
+- C. Both delivery dates.
+- D. A new timetable.
 
-**15. What will happen to the delivery deadline?**
-
-- A. It will move to Friday.
-- B. It will move to next Monday.
-- C. It will stay at Wednesday noon.
-- D. It will depend on the ad booking.
-
-[答案与解析](../answers/answer-key.md#chapter-17)
+[返回本章](../chapters/chapter-17.md) · [查看答案](../answers/answer-key.md#chapter-17)

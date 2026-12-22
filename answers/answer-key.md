@@ -520,67 +520,67 @@
 
 ## [Chapter 17](../exercises/chapter-17-quiz.md)
 
-1. **B** — mock-up 指广告样稿，可在团队继续制作前审阅。其他选项分别指邮资、收件人和一勺的量。
+1. **A** — apologize for doing 表示为某事道歉。
 
-2. **D** — suffix 指附加在文件名尾部的标记。slot 和 parcel 分别是可用位置与包裹，folder 指文件夹。
+2. **C** — 此处叙述过去发生的动作。
 
-3. **A** — want someone to do something 表示希望某人做某事，故用 to keep。
+3. **B** — was printed 是被动语态。
 
-4. **C** — postage 指邮寄费用，与 mails the photograph 呼应。其他选项是放置位置、叠加层和键盘。
+4. **A** — on the truck 表示在货车上。
 
-5. **B** — could have 后接过去分词，buy 的过去分词是 bought。
+5. **D** — for 后接名词 confirmation。
 
-6. **D** — distinguish A from B 指区分 A 与 B。其余三个动词不能表达该含义。
+6. **A** — could 在此表示能否获准修改。
 
-7. **A** — mailing address 是邮寄地址，与信封语境一致。
+7. **C** — pay a deposit on a room 表示支付房间押金。
 
-8. **C** — slot 可以指可预订的版位，hold a slot until Wednesday 即保留至周三。
+8. **B** — promise to do 表示承诺做某事。
 
-9. **B** — _approved 是加在文件名末尾的后缀，用来标识获批版本，故选 suffix。
+9. **C** — has included 用过去分词。
 
-10. **D** — sort the files by town 指按镇分类，与后面 place them in the matching folders 一致。
+10. **A** — before 表示核查发生在打电话之前。
 
-11. **C** — permission 是许可。后文列出网站和宣传册两项已获准的用途。
+11. **A** — and 连接两项后续动作。
 
-12. **A** — 前文在安排文件上传，确认上传完成是最贴切的收尾。其他选项与邮件无关。
+12. **D** — 补充说明应随申请表归档。
 
-13. **D** — 销售团队首封邮件提出把肖像用于 paid advertisement。网站与宣传册是已有用途。
+13. **B** — 记录说明保罗核查了现货。
 
-14. **A** — 摄影师明确请团队暂停广告用途，等拍摄对象看过具体版式并另行同意。
+14. **A** — 客户需要首批货。
 
-15. **C** — 制作人最后指出十二张获批图片仍在周三中午交付，广告审批不会推迟原定交付。
+15. **C** — 艾玛发给客户两个交货日期。
 
 ## [Chapter 18](../exercises/chapter-18-quiz.md)
 
-1. **C** — payee 是收款人。转账前要核对收款人姓名。postcode、vendor address 和 subtotal 分别指邮编、供应商地址和小计。
+1. **A** — a 后接单数名词 copy。
 
-2. **A** — arrived 给出过去参照点，清理更早完成，故用过去完成时 had cleared。
+2. **C** — offer something to someone。
 
-3. **D** — whether 后用陈述语序 they wanted。A、B 使用疑问语序，C 缺少限定动词。
+3. **B** — will 后接动词原形。
 
-4. **B** — directly 是副词，修饰 paid。direct 常作形容词或动词，另两项为名词。
+4. **D** — account for 表示把某因素计算在内。
 
-5. **A** — expense claim 是报销申请，与印制和邮寄费用的语境相符。
+5. **C** — in writing 表示以书面形式。
 
-6. **C** — 已过付款期限且尚未付清，称为 overdue。pending 仅表示待处理，不能明确表明已经逾期。
+6. **A** — until 表示可以等到某时。
 
-7. **D** — trace the parcel 指追踪包裹。称重、扣除和对账不符合用查件编号的目的。
+7. **A** — for 表示一段时长。
 
-8. **B** — cardboard 是硬纸板，适合保护照片。其余选项分别指汇款、查件和人员配备。
+8. **B** — could 后直接接动词原形。
 
-9. **C** — 前面说明选片已收齐，后文涉及开票编号、项目费和火车票，因此指发票。
+9. **B** — to 后接动词原形。
 
-10. **A** — paid the hotel directly 说明工作室直接付款，摄影师无需把酒店费用列入请款。
+10. **B** — current 是修饰 pay rate 的形容词。
 
-11. **D** — 印制和邮寄的 receipts 是报销所需凭据。其他选项不表示付款凭证。
+11. **D** — by 表示回复期限。
 
-12. **B** — 邮件安排提交发票和报销申请，用同一个项目编号便于核对两份文件。其余选项与结算流程无关。
+12. **C** — 与临时工作安排直接相关。
 
-13. **B** — 财务邮件明确要求将 printing and postage receipts 与单独的报销申请一起提交。
+13. **C** — 记录说明保罗获得正式岗位。
 
-14. **C** — 娜迪娅要求通过可追踪的邮寄服务寄出琼的照片。其余方式没有列出。
+14. **B** — 评分表指出没有计入培训时间。
 
-15. **D** — 财务说明工作室已直接支付酒店费用，因此发票和报销申请都不应再列该项。项目费与火车票上发票，邮寄费用另走报销。
+15. **A** — 临时工作薪酬维持原标准。
 
 ## [Chapter 19](../exercises/chapter-19-quiz.md)
 

@@ -4,127 +4,121 @@
 
 ## Part 5 — Incomplete Sentences (Questions 1–8)
 
-**1. Check the name of the ____ before transferring the money to the photographer.**
+**1. Emma asked for a printed ___ of the score sheet.**
 
-- A. postcode
-- B. vendor address
-- C. payee
-- D. subtotal
+- A. copy
+- B. copied
+- C. copies
+- D. copying
 
-**2. By the time Emma arrived, Daniel ____ the kitchen table.**
+**2. The panel offered the position ___ another candidate.**
 
-- A. had cleared
-- B. clears
-- C. has cleared
-- D. will clear
+- A. on
+- B. by
+- C. to
+- D. along
 
-**3. The clerk asked whether ____ tracking for the envelope.**
+**3. The current rate of pay will ___ the same.**
 
-- A. did they want
-- B. do they want
-- C. they wanting
-- D. they wanted
+- A. remaining
+- B. remain
+- C. remains
+- D. remained
 
-**4. The studio paid the hotel ____, so the photographer did not claim that cost.**
+**4. The estimate did not account ___ training time.**
 
-- A. direct
-- B. directly
-- C. direction
-- D. directness
+- A. of
+- B. at
+- C. into
+- D. for
 
-**5. Please submit an expense ____ for the printing and postage.**
+**5. Please specify the end date ___ writing.**
 
-- A. claim
-- B. postcode
-- C. payee
-- D. browser
+- A. at
+- B. onto
+- C. in
+- D. from
 
-**6. The invoice is ____ because the due date passed last week and it has not been paid.**
+**6. Priya agreed to give Emma ___ the next morning to reply.**
 
-- A. pending
-- B. tracked
-- C. overdue
-- D. registered
+- A. until
+- B. since
+- C. across
+- D. because
 
-**7. Use the tracking number to ____ the parcel.**
+**7. The temporary assignment lasts ___ six weeks.**
 
-- A. weigh
-- B. deduct
-- C. reconcile
-- D. trace
+- A. for
+- B. into
+- C. onto
+- D. since
 
-**8. The print was protected by a stiff sheet of ____ inside the envelope.**
+**8. Emma considered which expenses she ___ postpone.**
 
-- A. remittance
-- B. cardboard
-- C. tracking
-- D. staffing
+- A. can to
+- B. could
+- C. ought
+- D. was able
 
 ## Part 6 — Text Completion (Questions 9–12)
 
-**Subject:** Your portrait project payment
+**Temporary assignment**
 
-We have received all twelve files. Please send your **(1) ____** for the project fee and train fares. Add its number and due date before submitting it.
+We would like you to (9) ___ the handover for six weeks. Your (10) ___ pay rate will remain in effect. Please reply (11) ___ tomorrow morning. (12) ___
 
-We paid the hotel **(2) ____**, so leave that cost off the invoice. Submit a separate expense claim for printing and postage and attach the **(3) ____**. **(4) ____**
+**9. Choose the best option for blank (9).**
 
-**9. Blank 1**
+- A. supporting
+- B. support
+- C. supports
+- D. supported
 
-- A. claim
-- B. browser
-- C. invoice
-- D. postcode
+**10. Choose the best option for blank (10).**
 
-**10. Blank 2**
+- A. recent
+- B. current
+- C. currently
+- D. currents
 
-- A. directly
-- B. upstairs
-- C. underneath
-- D. overnight
+**11. Choose the best option for blank (11).**
 
-**11. Blank 3**
+- A. within of
+- B. onto
+- C. along
+- D. by
 
-- A. staffing
-- B. tracking
-- C. collection
-- D. receipts
+**12. Choose the best sentence for blank (12).**
 
-**12. Blank 4**
-
-- A. The card was damaged in transit.
-- B. Please include the project reference on both documents.
-- C. The next train leaves at seven.
-- D. The brochure was printed in green.
+- A. The kettle is in the kitchen.
+- B. The last train has departed.
+- C. We will confirm the end date in writing.
+- D. The locks were changed last weekend.
 
 ## Part 7 — Reading Comprehension (Questions 13–15)
 
-**Project closeout — message thread**
+**Staffing and assessment record**
 
-**Nadia · Wednesday, 12:05 p.m.** The advertisement will use our photograph of a finished bowl. Please send June's print by tracked mail and keep the postage receipt.
+Paul accepted the permanent coordinator position. Emma performed well on the customer scenario but lost marks because her workload estimate did not include training time. She was offered a six-week assignment at her existing pay rate.
 
-**Finance · Wednesday, 12:24 p.m.** Include the agreed project fee and the train fares on your invoice. Attach the printing and postage receipts to a separate expense claim. As we paid the hotel directly, leave the hotel charge off both documents.
+**13. Who received the permanent position?**
 
-**Emma · Wednesday, 12:39 p.m.** Understood. I'll send the invoice this afternoon and submit the claim once I have both receipts.
+- A. Emma.
+- B. Daniel.
+- C. Paul.
+- D. Priya.
 
-**13. What should Emma send with her separate expense claim?**
+**14. Why did Emma lose marks?**
 
-- A. The hotel booking reference
-- B. The receipts for printing and postage
-- C. A new copy of every photograph
-- D. The supplier's staffing schedule
+- A. She missed the interview.
+- B. She omitted training time.
+- C. She refused the assignment.
+- D. She used the wrong address.
 
-**14. How will June's copy be sent?**
+**15. What happened to Emma’s rate of pay during the assignment?**
 
-- A. It will be collected at the agency.
-- B. It will be emailed as a preview.
-- C. It will go by tracked mail.
-- D. It will be delivered by Nadia in person.
+- A. It stayed the same.
+- B. It doubled.
+- C. It was paid only in advance.
+- D. It was reduced.
 
-**15. Which cost should stay off Emma's invoice and her claim?**
-
-- A. The agreed project fee
-- B. The train fares
-- C. The postage
-- D. The hotel charge
-
-[答案与解析](../answers/answer-key.md#chapter-18)
+[返回本章](../chapters/chapter-18.md) · [查看答案](../answers/answer-key.md#chapter-18)
