@@ -584,67 +584,67 @@
 
 ## [Chapter 19](../exercises/chapter-19-quiz.md)
 
-1. **C** — reduce 后需要名词或名词性成分。spending 表示开支，符合客户冻结预算的语境。
+1. **A** — early shift 指早班。
 
-2. **A** — merger 指合并，与 combine two teams 相呼应。其他选项分别是邮编、津贴、面试。
+2. **A** — by 表示截止时刻。
 
-3. **B** — 间接疑问采用陈述语序 you would be。would be willing to consider 表示愿意考虑。
+3. **C** — 过去的订单用一般过去时 listed。
 
-4. **D** — 六个月的明确期限支持 temporary。permanent 指长期，eligible 指符合条件，indefinite 表示没有确定的截止时间。
+4. **B** — ask someone to do something。
 
-5. **B** — by Friday 表示最迟在周五提交。until 通常表示状态或活动持续至某时点。
+5. **D** — whether 引导间接问句。
 
-6. **C** — requires relocation 表示需要搬迁。此处需要表示搬迁这一事项的名词，复数不符合单次派驻语境，后两项为动词形式。
+6. **C** — if notified 是 if they are notified 的省略。
 
-7. **A** — vacancies 是空缺岗位，与 two positions are open 一致。另三项指合并、季度或记录。
+7. **A** — discuss something with someone。
 
-8. **D** — travel allowance 表示用于差旅支出的补贴。其余三项不表示款项。
+8. **B** — 过去叙事用 waited。
 
-9. **A** — 下文说两个团队将合成一组，故提出的是 merger。
+9. **C** — a substitute 表示替代品。
 
-10. **C** — state your preference 表示说明自己的意向。其他动词不符合句中搭配。
+10. **A** — before noon 表示中午之前。
 
-11. **D** — by next Friday 说明最迟提交时间。其余词不能在此处引出截止日期。
+11. **B** — if 引导拒收的条件。
 
-12. **B** — 该邮件说明团队合并和员工填报意向，后续确认面谈时间承接流程。
+12. **D** — 与避免发票货号错误相符。
 
-13. **C** — 通知明确说区域派驻含差旅补贴，本地规划岗不含补贴。
+13. **A** — 说明写明替代品须提前通知。
 
-14. **A** — 通知要求附至少两项现有职责的例子。其余材料未被要求。
+14. **B** — 货号不符时顾客拒收整批货。
 
-15. **D** — 通知明确写入围申请人将于下周二收到联系。周五中午是申请截止时间。
+15. **C** — 她要核对周六的接电话安排。
 
 ## [Chapter 20](../exercises/chapter-20-quiz.md)
 
-1. **B** — consecutive 表示连续，周二与周三相邻。其他选项分别表示可变、未动过和远程。
+1. **A** — too late 表示太晚。
 
-2. **A** — wording 指措辞。让句子更清楚需要修改措辞，另外三个选项分别是坐垫、住宿和走廊。
+2. **B** — by email 表示通过邮件。
 
-3. **D** — if 从句用 stayed 表示假设，主句用 would spend 表示假设结果。
+3. **A** — could 后接动词原形。
 
-4. **C** — cite an example 指举出例子以支持申请。omit 表示省略，与要求提供佐证的申请语境不符。
+4. **C** — can 后接动词原形。
 
-5. **B** — Please 后两个并列的动词原形是 submit 和 include。
+5. **D** — ask someone to do something。
 
-6. **A** — lodging expenses 指住宿费用，后半句明确提及酒店需自付。
+6. **C** — ready for dispatch 表示准备发货。
 
-7. **D** — did not realize … until … 表示直到查询时刻表才意识到路程很长。其他选项不能直接接该完整从句。
+7. **C** — mind 后接动名词。
 
-8. **C** — 可以在七点到十点之间任选，故为 flexible。fixed 表示固定，与多个可选时间矛盾。
+8. **B** — Both job listings 作复数主语。
 
-9. **D** — 下一句讨论申请酒店房间，因此关心的是住宿费用。
+9. **C** — will 后接动词原形。
 
-10. **A** — 前文提到连续两天到岗，consecutive on-site days 指相邻的到岗日。
+10. **B** — after noon 表示过中午之后。
 
-11. **C** — 能否移动半天安排是在问灵活程度，因此用 flexibility。
+11. **A** — urgent 是修饰 orders 的形容词。
 
-12. **B** — 邮件在确认岗位安排，最后说明申请前需要确认信息，承接前面的问题。
+12. **D** — 和周六下午的接听安排相衔接。
 
-13. **A** — 经理明确说艾玛可以提出固定留半天拍照，最终需另行协商。
+13. **A** — 原货周四才到，晚了一天。
 
-14. **B** — 招聘协调员规定申请陈述要附两项当前职责的例子。
+14. **C** — 保罗负责接听到中午。
 
-15. **C** — 最后一条邮件明确写截止时间为 Friday at noon。
+15. **B** — 录音会告知紧急号码。
 
 ## [Chapter 21](../exercises/chapter-21-quiz.md)
 

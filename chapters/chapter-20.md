@@ -1,122 +1,94 @@
-# Chapter 20 — The Terms of Staying
+# Chapter 20 — The Blank Column
 
-![Emma and Daniel talk over coffee in her kitchen on Sunday](../assets/images/chapter-20.jpg)
+![Earlier edition illustration showing a conversation at a kitchen table](../assets/images/chapter-20.jpg)
 
 ## 01. Story
 
-At ten on Sunday, Daniel rang Emma's bell with a paper bag from the bakery. She had already bought bread. They stood in the hallway comparing the two bags until a neighbor came out to collect the newspaper, and then Emma stepped aside to let him in.
+On Monday the warehouse sent Paul a question about the substitute. There was enough stock of a slightly larger box, but it would push the delivery over the customer's usual price. Paul forwarded the message to Emma and asked if she could make the call. She printed the two prices, walked to his desk and set the sheet between them.
 
-The kitchen window looked onto a brick wall, just as she had said. Daniel took the stool. Emma offered him the chair with the cushion, but he had promised to take the stool, and there was something pleasant about keeping a promise that small.
+“Tell me what you’d say,” she said.
 
-He had brought a printout from his consultation with human resources. He put it face down on the table. Emma poured the coffee and asked him to tell her what the sheet didn't say.
+He read the message again. “I’d say we can offer the substitute if they’re willing to pay the difference.”
 
-“The regional office is ninety minutes away by train,” he said. “They expect me on site three days a week. They cover the fare, but I would still spend nine hours a week getting there and back. If I stayed overnight between two consecutive days, it would be less.”
+“What if we cover the difference?”
 
-“Would they cover the room?”
+“We could. I’d have to ask Priya.”
 
-“I didn't ask.”
+Emma pointed to the telephone. “That’s the whole call. Find out whether the larger box works for them before we ask Priya for money.”
 
-She slid the butter toward him. “You should.”
+Paul did not pick up the receiver right away. He asked if she would stay until the customer answered. She said yes. As it happened, the customer only needed the boxes for storage and did not mind the size. Paul wrote the name of the person who approved the change and asked them to confirm it by email. Then he called Priya himself.
 
-He nodded. The answer was so ordinary that he had to look down at the table for a moment. On Thursday, when he had asked whether he should come, he had expected her to say Sunday was a bad time.
+At eleven they walked to the warehouse to see why the original boxes had not come in. A pallet was waiting by the loading bay, wrapped and ready for dispatch. The supervisor showed them the supplier's note: the stock would arrive on Thursday, a day too late. Paul copied the arrival date into the order file. Emma wrote Thursday on the sheet she was carrying. There was enough room below it for a column she had not drawn yet.
 
-“What about your role?” he asked.
+Back in the office she opened the rota. Her name was still on three Saturdays. She turned the screen toward Paul.
 
-Emma went to the shelf above the kettle and brought down two pages of notes. She had spoken to the manager responsible for the local planning role. The work would include reviewing bids and building schedules for the regional team. The manager expected the planner to be available during the week, but said she could propose a fixed half day for photography and discuss how to make up the hours. It was a possibility, not an agreed arrangement.
+“I can answer questions during the week,” she said. “I’m not available on those Saturdays.”
 
-“I asked about Monday afternoons,” Emma said. “I hadn't realized how much I wanted to keep doing it until I had to give her an actual day.”
+“You covered one last month.”
 
-“Will you apply?”
+“Yes. I knew about that one before I said yes.”
 
-“Yes. I'd like you to read my statement.”
+Paul clicked on the first Saturday and deleted her name. Then he stopped. The northern office would be closed that afternoon, he said. There would be only one number for urgent orders. Emma opened the handover sheet and showed him the blank column. They could mark which calls had to be returned the same day and which could wait. On the first Saturday he would take the phone until noon. After noon they would leave a recorded message with the emergency number.
 
-Daniel turned her pages over. The opening paragraph described the retail forecast and the presentation. It mentioned that Emma had prepared the figures, but said nothing about Priya taking the calls.
+“And the other two?” she asked.
 
-“Would it help to include how you handled the handover?” he asked.
+He looked at the rota. “Let me sort out the cover this week.”
 
-Emma read the paragraph again. “I left that out. It sounded like I was trying to claim the work she did.”
+“Until you do, leave my name off.”
 
-“You can say what she did.”
+He deleted the other two entries. She printed another copy of the rota and left it on his desk. After lunch he wrote his initials by the first Saturday. Emma saw them when she went back to give him the approval email.
 
-Emma put a mark beside the paragraph. In her second example she changed *I kept the client informed* to *Priya kept the client informed using the handover I prepared*. She read the sentence quietly, then passed Daniel his own printout.
+That evening Daniel sent her a screenshot of two tickets. He had booked the evening train for Saturday. The cheap ticket was for one direction only; the return was open, so he could choose the hour without buying another fare. He asked whether she still wanted supper.
 
-He folded it along the margin. “I want to apply,” he said. “I was waiting to see how you'd feel about it.”
+She wrote back that she did. Then she told him about the call she had let Paul make. Daniel replied that a man on his team had just come in, coat on, to ask him about a deadline. He had shut the file he was reading and listened. Emma put her phone down and washed the two cups from Saturday. She had left them in the sink longer than she meant to.
 
-“I'd miss seeing you at work,” she said. “I'd still like you to apply.”
-
-The kettle clicked as it cooled. Daniel pulled a pen from his pocket and wrote *overnight expenses* on the top of the sheet. Underneath it he wrote *which three days*. Emma leaned over and added a third question: *Can the days change from week to week?*
-
-He looked at the line in her handwriting. “You make it sound as if I'm allowed to ask.”
-
-“You are. And I'd like to know, too.”
-
-He placed both drafts side by side. The bread between them was untouched. Emma broke off a piece from each loaf, gave him one, and took a bite of the other.
-
-“Next Sunday,” she said, “only one of us buys bread.”
-
-“Which one?”
-
-“We can decide that after Friday.”
+Before bed she opened the job listings a colleague had sent her. There was a role in the northern town and another ten minutes from the flat. Applications for both closed on Friday. This time she read the two job descriptions before looking at the train times.
 
 ## 02. Chinese Translation
 
-周日上午十点，丹尼尔拎着面包店的纸袋按响了艾玛家的门铃。艾玛已经买了面包。两人站在走廊里比对手里的袋子，直到邻居出门取报纸，艾玛才侧身让他进来。
+周一，仓库发消息问保罗，能不能换货。略大一点的箱子有现货，但用了它，价格就比客户平时付的高。保罗把邮件转给艾玛，问她能不能打电话。她打印出两种报价，走到他桌边，把纸放在两人中间。
 
-厨房窗户正对一面砖墙，和她说的一样。丹尼尔坐上了凳子。艾玛提议把有坐垫的椅子让给他，但他答应过坐凳子。这么小的约定，守着也让人觉得高兴。
+“你会怎么说？”她问。
 
-他带来了跟人力资源部面谈时拿到的一张打印件，正面朝下放在桌上。艾玛倒了咖啡，请他先说说纸上没写的事。
+他又看了一遍邮件。“我会说，如果愿意补差价，我们可以给他们换大一点的。”
 
-“坐火车到区域办公室要九十分钟。”他说，“他们希望我每周到岗三天。车费由公司承担，可光来回路上每周就要花九个小时。要是碰上连续两天到岗，中间在那边住一晚，路上花的时间就会少一些。”
+“要是差价由我们补呢？”
 
-“公司出房费吗？”
+“也行。得问普丽娅。”
 
-“我没问。”
+艾玛指了指电话。“这通电话就问一件事。先弄清大箱子他们能不能用，再去问普丽娅要钱。”
 
-她把黄油推过去。“你该问问。”
+保罗没立刻拿起听筒，问她能不能等客户接了再走。她说能。原来客户只用箱子存东西，不介意大小。保罗记下批准换货的人，请对方邮件确认，然后自己打给了普丽娅。
 
-他点头。这个回答太平常了，他一时只好低头看着桌面。周四问她自己还该不该来时，他原以为她会说周日不方便。
+十一点，他们去仓库看看原来那批箱子为什么没到。装卸区旁边停着一个托盘，货已裹好，可以发走。主管给他们看供应商的便条：库存周四到，刚好晚一天。保罗把到货日期抄进订单档案。艾玛把周四写到手里的纸上，下面还有空，可以再画一栏。
 
-“你那个岗位呢？”他问。
+回办公室后，她打开排班表。三个周六还有她的名字。她把屏幕转向保罗。
 
-艾玛从水壶上方的架子上拿下两页笔记。她已经找负责本地规划岗的经理谈过。这份工作包括审核投标方案，为区域团队排日程。经理希望规划人员在工作日能联系上，不过她可以提议固定留半天拍照，再商量怎么补上工时。这只是一个可以讨论的安排，还没有定下来。
+“平时有问题我可以答。”她说，“那三个周六我没空。”
 
-“我问了周一下午行不行。”艾玛说，“直到必须说出具体哪天，我才发现自己有多想继续拍。”
+“上个月你替过一次。”
 
-“那你会申请吗？”
+“对。那次是我先知道哪天，才答应的。”
 
-“会。我想请你看看我的申请陈述。”
+保罗点了第一个周六，把她的名字删了，随后停下。他说北边办公室那天下午关门，紧急订单只能打一个号码。艾玛打开交接表，指给他看空白的一栏。哪些电话当天必须回，哪些能等，可以在这里标明。第一个周六由他接电话到中午。过了中午，就留录音，报紧急号码。
 
-丹尼尔把她的纸翻过来。开头一段写的是零售客户的预测和演示。上面提到艾玛准备了数据，却没提普丽娅接过那些电话。
+“另外两个呢？”她问。
 
-“要不要写上你是怎么交接的？”他问。
+他看了看排班表。“我这周找人替。”
 
-艾玛又读了一遍。“我把那段省了。写上去像是把她做的事算在我头上。”
+“找到人之前，也先别填我的名字。”
 
-“你可以写清楚哪些是她做的。”
+他删掉另外两项。她又打了一份排班表，放在他桌上。午饭后，保罗在第一个周六旁签了自己的姓名缩写。艾玛回来递批准邮件时看见了。
 
-艾玛在段落旁做了个记号。在第二个例子里，她把“我持续向客户通报情况”改成了“普丽娅用我准备的交接材料向客户通报情况”。她轻声读了一遍，再把丹尼尔那张打印件递回去。
+晚上，丹尼尔发来两张车票的截图。他订了周六晚班车。便宜的只买了一个方向，回程票时间不限，可以挑班次，不用另付一笔车费。他问还吃不吃晚饭。
 
-他沿页边折了一下纸。“我想申请。”他说，“我一直在等，想看看你是什么感觉。”
+艾玛回他说吃，又说起今天让保罗自己打了那通电话。丹尼尔回她，刚才有个同事穿着外套进来，问他一个交货期限。他合上正看的文件，听对方讲完。艾玛放下手机，去洗周六留下的两只杯子。搁在水槽里的时间，比她原来打算的久了些。
 
-“以后在公司见不到你，我会想你的。”她说，“我还是希望你申请。”
-
-水壶冷下来，轻轻响了一声。丹尼尔从口袋里掏出笔，在纸顶写上“过夜费用”，下面又写“具体是哪三天”。艾玛凑过去，加了第三个问题：“这几天会每周变化吗？”
-
-他看着那行她手写的字。“听你这么说，倒像是我也可以问似的。”
-
-“当然可以。我也想知道。”
-
-他把两份草稿并排放好。中间的面包还没人动过。艾玛从两个面包上各掰下一块，递给他一块，自己咬了一口另一块。
-
-“下周日，”她说，“我们只要一个人买面包。”
-
-“谁买？”
-
-“等周五过了再决定。”
+临睡前，她打开同事发来的招聘信息。一个岗位在北边那座小城，另一个离公寓十分钟路程。两个都在周五截止。这回她先读完两份职位说明，才去看列车时刻。
 
 ## 03. New Vocabulary
 
-前 23 词出自正文（含词形变化），后 22 词补充岗位申请、通勤和工作安排场景。
+本节保留本章的重点词表。正文场景用语见词汇复习与搭配。
 
 | No. | Word | IPA | POS | 中文 |
 |---|---|---|---|---|
@@ -218,119 +190,91 @@ He placed both drafts side by side. The bread between them was untouched. Emma b
 
 ## 05. Vocabulary Review
 
-括号内为词条首次纳入重点词表的章节。
-
-| 正文指定复习词 | 原文复现 |
+| 正文复习词 | 原文复现 |
 |---|---|
-| consultation（第 19 章） | his consultation |
-| fare（第 8 章） | cover the fare |
-| regional（第 19 章） | The regional office |
-| responsible（第 13 章） | responsible for the local planning role |
-| role（第 19 章） | the local planning role |
-| statement（第 18 章） | read my statement |
-| forecast（第 6 章） | the retail forecast |
-| handover（第 14 章） | handled the handover |
-| expense（第 4 章） | overnight expenses |
-
-正文指定复习 9 词，下表补充复习 16 词。
-
-| 补充词与来源 | 复习句 | 中文 |
-|---|---|---|
-| assignment（第 2 章）、secondment（第 19 章）、temporary（第 19 章）、allowance（第 19 章） | The temporary assignment is a six-month secondment with a travel allowance. | 这项临时工作是为期六个月的借调，附带差旅补贴。 |
-| applicant（第 19 章）、eligibility（第 19 章）、criteria（第 19 章）、shortlist（第 19 章） | Review eligibility criteria before adding an applicant to the shortlist. | 把申请人加入入围名单前，先核对资格标准。 |
-| coverage（第 14 章）、clarify（第 7 章）、arrange（第 2 章）、backup（第 14 章） | Clarify the coverage for Monday and arrange a backup if needed. | 弄清周一的代班安排，必要时再安排一名后备人员。 |
-| reimburse（第 10 章）、receipt（第 3 章）、accommodation（第 13 章）、finance（第 18 章） | Keep the receipt for accommodation so finance can reimburse the expense. | 保留住宿收据，以便财务报销费用。 |
+| colleague（第 1 章） | colleague |
+| deadline（第 2 章） | deadline |
+| offer（第 3 章） | offer |
+| order（第 3 章） | order |
+| urgent（第 4 章） | urgent |
+| supplier（第 4 章） | supplier |
+| approval（第 4 章） | approval |
+| delivery（第 5 章） | delivery |
+| warehouse（第 5 章） | warehouse |
+| supervisor（第 5 章） | supervisor |
+| confirm（第 6 章） | confirm |
+| copy（第 7 章） | copy |
+| arrival（第 8 章） | arrival |
+| fare（第 8 章） | fare |
+| dispatch（第 9 章） | dispatch |
+| blank（第 12 章） | blank |
+| leave（第 13 章） | leave |
+| cover（第 13 章） | cover |
+| flat（第 13 章） | flat |
+| handover（第 14 章） | handover |
+| storage（第 15 章） | storage |
+| sort（第 17 章） | sort |
+| column（第 19 章） | column |
+| role（第 19 章） | role |
+| willing（第 19 章） | willing |
 
 ## 06. Collocations
 
-| Expression | 中文 |
+| Collocation | 中文 |
 |---|---|
-| ring the bell | 按铃 |
-| wait in the hallway | 在走廊等候 |
-| keep a promise | 遵守承诺 |
-| bring a printout | 带一份打印件 |
-| pour a cup of coffee | 倒一杯咖啡 |
-| work on site | 在办公地点工作 |
-| stay overnight | 住一晚 |
-| work on consecutive days | 连续几天工作 |
-| cover overnight expenses | 承担过夜费用 |
-| review a bid | 审核投标方案 |
-| keep a fixed afternoon free | 固定留出一个下午 |
-| make up the hours | 补足工时 |
-| discuss a possibility | 讨论一种可能性 |
-| draft an application statement | 起草申请陈述 |
-| revise the opening paragraph | 修改开头一段 |
-| keep the client informed | 向客户及时通报情况 |
-| recognize someone's handwriting | 认出某人的笔迹 |
-| make a counteroffer | 提出反提议 |
-| offer a flexible start time | 提供灵活的开始时间 |
-| follow a hybrid schedule | 按混合办公日程工作 |
-| calculate the round-trip fare | 计算往返票价 |
-| clarify the wording | 澄清措辞 |
-| describe a colleague's contribution | 说明同事的贡献 |
-| cite a relevant example | 举一个相关例子 |
-| reach a mutual agreement | 达成双方共识 |
+| offer a replacement | 提出替换方案 |
+| pay the difference | 补差价 |
+| cover the difference | 承担差价 |
+| confirm a change by email | 邮件确认变更 |
+| inspect the loading bay | 查看装卸区 |
+| prepare stock for dispatch | 备货待发 |
+| check the supplier’s note | 核对供应商留言 |
+| mark a call as urgent | 把电话标为紧急 |
+| handle customer exceptions | 处理客户的例外情况 |
+| remove a name from the rota | 从排班表移除名字 |
+| record an outgoing message | 录制电话留言 |
+| give an emergency number | 提供紧急号码 |
+| arrange shift cover | 安排替班 |
+| book an open return | 购买不限班次的回程票 |
+| compare job descriptions | 比较职位说明 |
 
 ## 07. Word Families
 
-| 基础词 | 相关形式 | 常见用法 |
-|---|---|---|
-| promise | promised, promising | keep a promise / the promised start date / a promising candidate |
-| print | printed, printout | print the form / a printed notice / bring a printout |
-| pour | poured, pouring | pour coffee / poured water / pouring milk |
-| bid | bids, bidder | review a bid / invite bids / a prospective bidder |
-| plan | planner, planning | plan the work / a project planner / a planning role |
-| fix | fixed, fixing | fix a date / a fixed date / fixing a rate |
-| possible | possibility, impossible | a possible date / discuss a possibility / an impossible journey |
-| inform | informed, information | inform the team / keep the client informed / share information |
-| touch | touched, untouched | touch the paper / touched the edge / leave the bread untouched |
-| vary | variable, variation | the costs vary / variable costs / a variation in the schedule |
-| flex | flexible, flexibility | flex the schedule / a flexible start time / allow flexibility |
-| commute | commuter, commuting | commute by train / a commuter train / commuting costs |
-| contribute | contribution, contributor | contribute to a report / her contribution / a key contributor |
-| omit | omitted, omission | omit a line / the omitted name / correct an omission |
-| supervise | supervision, supervisor | supervise staff / work under supervision / contact a supervisor |
+| Word Family | 中文 |
+|---|---|
+| approve → approval | 批准；批准结果 |
+| deliver → delivery | 交付；交货 |
+| substitute → substitution | 替换；替代 |
+| notify → notification | 通知；通知事项 |
+| confirm → confirmation | 确认；确认信息 |
 
 ## 08. Confusing Words
 
-| 对比 | 用法与例句 |
+| Words | 用法区别 |
 |---|---|
-| consecutive / regular | **consecutive** 表示相邻且不中断。**regular** 强调重复或按规律进行。*We are on site for two consecutive days.* / *We have regular meetings on Tuesdays.* |
-| on site / onsite | **on site** 常用于动词之后。**onsite** 或 **on-site** 常作前置定语。*I work on site on Tuesdays.* / *We have an onsite meeting.* |
-| overnight / round-trip | **overnight** 说明是否过夜或跨夜。**round-trip** 说明去程和返程都包括在内。*We stayed overnight.* / *The round-trip ticket includes both trains.* |
-| omit / exclude | **omit** 指不写入或漏写内容，可以是有意或无意。**exclude** 常表示把某项排除在范围之外。*I omitted her name by mistake.* / *The fare excludes lodging.* |
-| contribution / competency | **contribution** 是某人在具体工作中作出的贡献。**competency** 是可展示或评估的能力。*Priya's contribution was client coverage.* / *Planning is a key competency for this role.* |
+| order / shipment | order 是订单，shipment 是发出的那批货物。 |
+| substitute / replacement | substitute 指功能相近的代用品，replacement 更侧重替换原件。 |
+| by / until | by 给出截止时间，until 表示某动作持续到一个时点。 |
 
 ## 09. Grammar Focus
 
-### expect + 人 + to do / expect + 人 + 地点
+### until 和 after 描述交接时点
 
-*They expect me on site three days a week.* **expect me on site** 表示对方希望本人按安排到岗。也可用 **expect me to be on site** 明确写出动作。拓展：*The manager expects us to attend the first briefing.*（经理希望我们参加第一次简报会。）
-
-### if + 一般过去时，主句用 would
-
-*If I stayed overnight between two consecutive days, it would be less.* **stayed** 构成假设条件，**would be less** 表示估计的结果，此处 **it** 指总通勤时间。拓展：*If I worked remotely on Thursday, I would save three hours of travel.*（如果周四远程办公，我就能省下三个小时的路程。）
-
-### not realize … until …
-
-*I hadn't realized how much I wanted to keep doing it until I had to give her an actual day.* **hadn't realized … until …** 把真正意识到的时点落在需要说出具体日期时。拓展：*I didn't realize how long the trip was until I checked the timetable.*（查了时刻表，我才发现路程这么长。）
+*On the first Saturday he would take the phone until noon.* *until noon* 表示接听持续到中午。*After noon they would leave a recorded message.* *after noon* 表示录音在中午过后启用。
 
 ## 10. Business Dialogue
 
 | Speaker | English | 中文 |
 |---|---|---|
-| Applicant | Which three days does the role require me to work on site? | 这个岗位要求我每周哪三天到岗？ |
-| HR coordinator | Monday through Wednesday are the proposed days. | 拟定的是周一到周三。 |
-| Applicant | Are those days fixed, or can they change from week to week? | 这几天是固定的，还是会每周变化？ |
-| HR coordinator | They may change when the client schedule changes. | 客户日程调整时，到岗日期也可能变。 |
-| Applicant | Would the allowance cover lodging between consecutive days? | 如果连续到岗，中间过夜的住宿费能用补贴支付吗？ |
-| HR coordinator | I will check the terms and confirm them in writing. | 我会核对相关条款，再书面确认。 |
+| Emma | Can the customer use a larger box? | 客户能用大一号的箱子吗？ |
+| Paul | Yes. They confirmed it by email. | 可以。他们已经邮件确认。 |
+| Emma | Who will cover the price difference? | 差价由谁承担？ |
+| Paul | I’ll ask Priya to approve it. | 我会请普丽娅批准。 |
 
 ## 11. Study Checklist
 
-- 不看译文，说明丹尼尔有哪三个待确认的问题，以及艾玛怎样准确写出普丽娅的贡献。
-- 用 **consecutive**、**lodging** 和 **fixed** 写三句询问到岗安排的话。
-- 写一句 **if … would …**，比较两种通勤方案。
-- 完成[本章练习](../exercises/chapter-20-quiz.md)，再核对[答案与逐题解析](../answers/answer-key.md#chapter-20)。
+- 用英文说明本章的交接安排。
+- 从搭配表选三项写一条工作消息。
+- 完成[本章练习](../exercises/chapter-20-quiz.md)。
 
 [← 上一章](chapter-19.md) · [章节目录](../README.zh-CN.md#章节) · [本章练习](../exercises/chapter-20-quiz.md) · [本章答案](../answers/answer-key.md#chapter-20) · [词汇索引](../vocabulary/vocabulary-index.md) · [学习进度](../study/progress.md) · [下一章 →](chapter-21.md)

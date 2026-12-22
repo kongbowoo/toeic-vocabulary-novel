@@ -1,83 +1,94 @@
-# Chapter 19 — The Empty Column
+# Chapter 19 — The First Ring
 
-![Emma and Daniel attend the Thursday staffing meeting](../assets/images/chapter-19.jpg)
+![Earlier edition illustration showing an office meeting](../assets/images/chapter-19.jpg)
 
 ## 01. Story
 
-On Thursday morning, Emma found Priya outside the meeting room, holding a cup she had forgotten to drink from. Through the glass, someone from human resources was putting a single sheet at each seat. No one had drawn the blinds. Outside, delivery trucks were already turning into the lane, one after another. Daniel was inside already. He had left the chair beside him empty, but Emma sat next to Priya.
+On the first Saturday after Daniel moved, Emma put two potatoes in the oven at half past six. Their skins were still wet. Her mother had always dried them before rubbing them with salt, but Emma liked the sound they made when the water struck the hot tray. She set the timer and went upstairs to look for a second towel.
 
-The director began with the retail account. On Tuesday the client had frozen spending on its next campaign. The current order would go ahead, but the agency could no longer count on the work it had planned for the next quarter. Management was proposing a merger of the retail and regional teams. The sheet showed the proposed reporting lines, with a blank column for names.
+The doorbell rang at ten past seven. Daniel had a key and could have come straight in, but he was standing on the step with a loaf of bread under his coat. He held it out to her. Rain had soaked the paper at both ends. In the middle it was still warm.
 
-“Is anyone losing their job?” Priya asked.
+“You rang,” she said.
 
-“We haven't made decisions about individual roles,” the director said. “We'll start with private meetings. Please tell us which work you're doing now and which roles you'd be willing to consider.”
+“You said to.”
 
-There were two vacancies on the regional team. One was a six-month assignment in another city. The other was local, with fewer client meetings and more planning work. Applications would close the following Friday. A temporary assignment would come with a travel allowance, but nobody could say how often the person would be expected back at the agency.
+She had imagined saying something else when he arrived. She had imagined it while carrying one plate at a time upstairs from the old flat. Now she stood aside. He put the bread on the table and opened the bag without tearing it. She went to turn the potatoes.
 
-Daniel turned the sheet over. Emma knew he had been asking for regional work since before they met. She had assumed he would bring it up if the right opportunity came. She had never thought about what she would say when it did.
+He told her about his first week. There were two desks near his, both empty after four because the staff worked an early shift. One man had asked him to approve a change to an order. Daniel had said he would look at it in the morning; the man had gone back to his desk, put on his coat and worked another forty minutes. Daniel had only learned about the delivery deadline when he opened the order the next day.
 
-Back at her desk, she opened the week's forecast. One order still had a yellow note beside it. The question had been answered during the presentation, but nobody had removed the note. She took it off and went looking for Priya.
+“Did you tell him what happened?” Emma asked.
 
-“I've got my meeting at eleven,” Priya said. “They asked me to list the things I cover when people are away. I can remember the calls I took for you. I can't remember all the ones I took in March.”
+“I went in early on Friday and told him I’d like him to interrupt me next time.”
 
-Emma opened the handover folder and found the old call records. Together they made a list, with dates and the action Priya had taken each time. Emma asked whether Priya wanted her to come to the meeting. Priya said she'd rather go in alone, but asked Emma to leave the file open.
+“Will he?”
 
-Just before lunch, Daniel stopped at Emma's desk. “I'm going to ask about the six-month assignment,” he said.
+Daniel put his coat on the back of the chair. “I don’t know. I did it to him once on Friday, about something he knew more about. He didn't seem to mind.”
 
-“Are you going to apply?”
+At the table, Emma opened the folder Paul had given her on Monday. In the first week of the handover she had written instructions for three customers with unusual delivery arrangements. One would accept a substitute if told before noon, another would reject the whole shipment if the invoice showed a different item number. The third had called Paul that afternoon, though her notes said their office closed at twelve on Saturdays.
 
-“I don't know yet. I wanted you to hear it from me.”
+“Did he answer?” Daniel asked.
 
-Emma closed the forecast. “I'd like to hear what you find out. But I can't have this conversation here.”
+“He did. Then he sent me a message asking if I'd answer next Saturday.”
 
-Daniel glanced at the empty desk behind hers. He took a step back. “Do you still want me to come on Sunday?”
+She closed the folder. The point of the temporary assignment was to teach someone else what she knew. Yet every time a new detail surfaced, Paul had put her name next to it. She had wanted to be helpful. On Friday she had opened the team rota and found that helpful already meant three Saturdays.
 
-“Yes,” she said. Then she realized how quickly she had said it. “Come at ten. The bakery near me doesn't open until nine.”
+Daniel took a bite of potato and waited. Emma could tell he was waiting because he had stopped cutting the rest of it.
 
-After he left, Emma checked the post office receipt. June's envelope had reached the sorting office that morning. The tracking page said delivery was expected on Friday. She put the receipt away and opened the staffing sheet again.
+“I’ll talk to him on Monday,” she said. “I’ll teach him what I know. I can’t promise the rest of my Saturdays.”
 
-Next to the local role, the column was still empty. She took out a pencil and wrote one question, small enough to fit: *Would there be time to keep taking photographs?* She didn't write her name. At eleven fifty, Priya returned and sat beside her without taking off her coat. Emma moved the sheet aside and asked how the meeting had gone.
+“I can make the next one a Sunday,” he said.
+
+She shook her head. “Keep Saturday. I want to see what happens when I tell him I have something else to do.”
+
+Later she walked Daniel to the corner. He had missed the cheap train by deciding to stay for supper; the next one was an hour away. He could wait at the station, or she could ask him back for another cup of tea. She asked how much time he had. He checked his watch and said forty minutes, if they left the cups in the sink.
+
+At the door, he took the key out of his pocket and waited. Emma moved her hand away from the lock. The key turned easily. From the kitchen, with the door open now, she could hear the oven fan still running.
 
 ## 02. Chinese Translation
 
-周四早晨，艾玛在会议室外遇见普丽娅。她手里端着一杯忘了喝的饮料。透过玻璃，可以看见人力资源部的一位同事在每个座位上放一张纸。百叶窗没拉上。外面，送货卡车一辆接一辆拐进小巷。丹尼尔已经到了，把身旁的椅子留空了，艾玛却坐到了普丽娅旁边。
+丹尼尔搬走后的第一个周六，艾玛六点半把两个土豆放进烤箱。皮还湿着。她母亲总把土豆擦干才抹盐，但她喜欢水落在热烤盘上的声音。她调好计时器，上楼找第二条毛巾。
 
-总监先谈了零售客户。周二，客户冻结了下一轮营销活动的支出。眼下这笔订单会照常推进，但公司原先指望下个季度开展的业务，已经不能算数了。管理层提议合并零售团队和区域团队。纸上列出了拟议的汇报关系，填姓名的那一栏还是空的。
+七点十分，门铃响了。丹尼尔有钥匙，本来可以直接进来，却站在台阶上，外套底下护着一条面包。他递给她。纸袋两头都让雨淋透了，中间还是温的。
 
-“会有人失业吗？”普丽娅问。
+“你按铃了。”她说。
 
-“个人岗位还没有定。”总监说，“我们会先单独面谈。请告诉我们你目前负责什么，也说说你愿意考虑哪些岗位。”
+“你让我按的。”
 
-区域团队有两个空缺。一个是在外地做六个月的项目。另一个在本地，客户会议更少，规划工作更多。申请将在下周五截止。临时派驻有差旅补贴，但没人能说清，接下工作的人要多久回公司一趟。
+她想过见面时该说句别的。从旧公寓一只只往楼上搬盘子时，她就想过。现在她只是侧身让路。他把面包放在桌上，没扯破袋子就把它打开了。她去给土豆翻面。
 
-丹尼尔把纸翻过来。艾玛知道，早在他们认识之前，他就在争取区域业务的机会。她以为遇到合适的机会时，他自然会提起。她从没想过，等他说出口时，自己要怎么回答。
+他说起头一周。他旁边有两张桌子，四点以后都空着，那两个同事上早班。有个人请他批准一笔订单的改动。他说早晨再看。那人回到座位，外套已经穿上，又多干了四十分钟。丹尼尔第二天打开订单才知道交货期限。
 
-回到座位后，她打开本周的预测表。有一笔订单旁还贴着一张黄色便签。上面的问题在演示时已经答过，只是没人把便签拿掉。她取下便签，去找普丽娅。
+“你跟他说清楚了吗？”艾玛问。
 
-“我十一点面谈。”普丽娅说，“他们让我列一列，别人不在的时候，我都接手过什么。我记得替你接的电话，但三月份的没法全想起来。”
+“星期五我去得早，跟他说，下次直接打断我。”
 
-艾玛打开交接文件夹，找到了以前的通话记录。她们一起列了张清单，记下日期以及普丽娅每次采取的处理办法。艾玛问普丽娅要不要自己陪她去。普丽娅想一个人进去，但请艾玛先别关文件。
+“他会吗？”
 
-快到午饭时间，丹尼尔来到艾玛桌边。“我打算问问那个六个月的项目。”他说。
+丹尼尔把外套搭在椅背上。“不知道。星期五有件事他比我懂，我先去打断了他一次。他看着倒不介意。”
 
-“你要申请吗？”
+到了桌边，艾玛打开保罗周一给她的文件夹。交接第一周，她写了三份说明，各是交货有特别要求的客户。一家只要中午前知会，肯收替代货；另一家看见发票货号不符，就整批退回。第三家当天下午打给了保罗，尽管她的笔记写着他们周六中午关门。
 
-“还不知道。我想先亲口告诉你。”
+“他接了吗？”丹尼尔问。
 
-艾玛关掉预测表。“你问到了什么，我想听。但我们不能在这儿谈。”
+“接了。后来发消息问我，下周六能不能由我接。”
 
-丹尼尔朝她身后空着的办公桌看了一眼，往后退了一步。“你还想让我周日过去吗？”
+她合上文件夹。临时工作是让别人学会她做的事。可每多出一条细节，保罗就把她的名字写在旁边。她本来愿意帮忙。星期五打开排班表时，她才发现，帮忙已经排进了三个周六。
 
-“想。”她说完才发现自己答得有多快，“十点来吧。我那儿附近的面包店九点才开。”
+丹尼尔吃了一口土豆，等她接着说。艾玛看得出来，因为他没再往下切。
 
-丹尼尔走后，艾玛查了邮局收据上的单号。寄给琼的信封当天早晨已到达邮件分拣中心，查询页面显示预计周五送达。她收起收据，又打开那张人员安排表。
+“周一我会跟他谈。”她说，“我知道的会交给他。剩下几个周六，我不能都答应下来。”
 
-本地岗位旁的姓名栏依然空白。她拿出铅笔，把字写得很小，刚好塞下一个问题：“还能留出时间继续拍照吗？”她没写自己的名字。十一点五十分，普丽娅回来了，外套也没脱，就坐到她身边。艾玛把表挪到一旁，问她面谈怎么样。
+“下次我可以改周日来。”
 
+她摇头。“周六照旧。我想看看，我告诉他那天还有别的事，他怎么说。”
+
+后来她陪丹尼尔走到街角。他留下吃饭，错过了便宜的那班车，下一班还要等一小时。他可以去车站等，她也可以叫他回来喝杯茶。她问还剩多少时间。他看了看表，说要是杯子留在水槽里不洗，还有四十分钟。
+
+走到门前，他从口袋里掏出钥匙，等了一下。艾玛把手从锁上移开。钥匙拧得很顺。门开着，厨房里传来烤箱风扇转动的声音。
 
 ## 03. New Vocabulary
 
-前 21 词出自正文（含词形变化），后 24 词补充团队重组、岗位申请与调动场景。
+本节保留本章的重点词表。正文场景用语见词汇复习与搭配。
 
 | No. | Word | IPA | POS | 中文 |
 |---|---|---|---|---|
@@ -179,118 +190,94 @@ Next to the local role, the column was still empty. She took out a pencil and wr
 
 ## 05. Vocabulary Review
 
-括号内为词条首次纳入重点词表的章节。
-
-| 正文指定复习词 | 原文复现 |
+| 正文复习词 | 原文复现 |
 |---|---|
-| retail（第 10 章） | the retail account |
-| staffing（第 18 章） | the staffing sheet |
-| vacancy（第 16 章） | two vacancies |
-| campaign（第 2 章） | its next campaign |
-| private（第 7 章） | private meetings |
-| forecast（第 6 章） | the week's forecast |
-| handover（第 14 章） | the handover folder |
-| tracking（第 18 章） | The tracking page |
-| presentation（第 13 章） | during the presentation |
+| assignment（第 2 章） | assignment |
+| deadline（第 2 章） | deadline |
+| order（第 3 章） | order |
+| delivery（第 5 章） | delivery |
+| shift（第 5 章） | shift |
+| shipment（第 5 章） | shipment |
+| detail（第 6 章） | detail |
+| approve（第 9 章） | approve |
+| tray（第 11 章） | tray |
+| loaf（第 11 章） | loaf |
+| doorbell（第 11 章） | doorbell |
+| lock（第 12 章） | lock |
+| accept（第 13 章） | accept |
+| flat（第 13 章） | flat |
+| invoice（第 13 章） | invoice |
+| handover（第 14 章） | handover |
+| plate（第 17 章） | plate |
+| folder（第 17 章） | folder |
+| upstairs（第 18 章） | upstairs |
 
-正文指定复习 9 词，下表补充复习 16 词。
+| 补充复习词 | Example |
+|---|---|
+| confirm（第 6 章） | Confirm the change by email. |
+| contact（第 7 章） | Contact the warehouse before noon. |
+| receipt（第 3 章） | Keep the receipt for your records. |
+| approval（第 4 章） | We are waiting for approval. |
+| arrange（第 2 章） | We can arrange a second delivery. |
+| account（第 14 章） | Paul will take over the account. |
 
-| 补充词与来源 | 复习句 | 中文 |
-|---|---|---|
-| proposal（第 13 章）、tentative（第 13 章）、assignment（第 2 章）、deadline（第 2 章） | The proposal gives a tentative start date and a deadline for accepting the assignment. | 方案列出了暂定的开始日期以及接受项目的最后期限。 |
-| coverage（第 14 章）、clarify（第 7 章）、calendar（第 13 章）、attachment（第 7 章） | Check the attachment and clarify any gaps in the coverage calendar. | 查看附件，弄清代班计划中的空档。 |
-| invoice（第 13 章）、reimburse（第 10 章）、fare（第 8 章）、receipt（第 3 章） | Keep the receipt and list the fare on the invoice so we can reimburse you. | 保留收据，并在发票上列出车费，以便报销。 |
-| confirm（第 6 章）、accommodation（第 13 章）、booking（第 13 章）、reference（第 16 章） | Confirm the booking reference before changing the accommodation. | 更改住宿前，请确认预订编号。 |
 ## 06. Collocations
 
-| Expression | 中文 |
+| Collocation | 中文 |
 |---|---|
-| freeze campaign spending | 冻结营销活动支出 |
-| plan for the next quarter | 为下个季度作规划 |
-| propose a merger | 提议合并 |
-| join a regional team | 加入区域团队 |
-| change the reporting lines | 调整汇报关系 |
-| leave a column blank | 将一栏留空 |
-| discuss individual roles | 讨论个人岗位 |
-| be willing to travel | 愿意出差 |
-| apply for a local role | 申请本地岗位 |
-| close applications on Friday | 周五截止申请 |
-| take a temporary assignment | 接受一项临时派驻 |
-| receive a travel allowance | 领取差旅补贴 |
-| be expected to return | 按安排需要回来 |
-| consider a new opportunity | 考虑一个新机会 |
-| remove an old note | 移除旧便签 |
-| keep a record of calls | 保存通话记录 |
-| track a parcel to the sorting office | 查询包裹是否到达分拣中心 |
-| restructure a department | 重组一个部门 |
-| redeploy staff | 重新调配员工 |
-| require relocation | 要求异地搬迁 |
-| appoint an interim manager | 任命过渡期经理 |
-| hold a consultation | 召开意见征询会 |
-| check your eligibility | 核对自己是否符合条件 |
-| draw up a shortlist | 拟订入围名单 |
-| state a location preference | 说明工作地点意向 |
+| ring the doorbell | 按门铃 |
+| work an early shift | 上早班 |
+| approve a change | 批准变更 |
+| meet a delivery deadline | 赶上交货期限 |
+| accept a substitute | 接受替代品 |
+| notify someone in advance | 提前通知 |
+| reject a shipment | 拒收整批货 |
+| check the item number | 核对货号 |
+| close at noon | 中午关门 |
+| answer a call | 接电话 |
+| review the team rota | 查阅团队排班表 |
+| cover a Saturday shift | 替人上周六的班 |
+| miss the cheaper train | 错过较便宜的列车 |
+| leave the cups in the sink | 把杯子留在水槽里 |
+| turn the key in the lock | 在锁里拧动钥匙 |
 
 ## 07. Word Families
 
-| 基础词 | 相关形式 | 常见用法 |
-|---|---|---|
-| direct | director, direction | direct a team / the department director / a change of direction |
-| freeze | froze, frozen | freeze spending / froze the budget / a frozen account |
-| spend | spending, spent | spend the budget / reduce spending / money spent |
-| manage | management, manager | manage a team / senior management / a regional manager |
-| merge | merger, merged | merge two teams / a proposed merger / a merged team |
-| region | regional, regionally | a new region / regional work / operate regionally |
-| report | reporting, reported | report to a manager / reporting lines / a reported change |
-| apply | application, applicant | apply for a role / send an application / each applicant |
-| temporarily | temporary | close temporarily / a temporary assignment |
-| expect | expected, expectation | expect a reply / expected delivery / clarify expectations |
-| organize | reorganization, reorganize | organize the records / team reorganization / reorganize a department |
-| relocate | relocation | relocate to another city / offer relocation support |
-| consult | consultation, consulted | consult staff / hold a consultation / staff were consulted |
-| eligible | eligibility, ineligible | be eligible to apply / check eligibility / an ineligible applicant |
-| transfer | transferable, transferred | transfer to another team / a transferable skill / transferred last month |
+| Word Family | 中文 |
+|---|---|
+| approve → approval | 批准；批准结果 |
+| deliver → delivery | 交付；交货 |
+| substitute → substitution | 替换；替代 |
+| notify → notification | 通知；通知事项 |
+| confirm → confirmation | 确认；确认信息 |
 
 ## 08. Confusing Words
 
-| 对比 | 用法与例句 |
+| Words | 用法区别 |
 |---|---|
-| role / vacancy | **role** 指岗位或承担的职责。**vacancy** 指尚未有人填补的岗位。*The role involves planning.* / *There are two vacancies.* |
-| merger / reorganization | **merger** 指把原来分开的团队或机构合在一起。**reorganization** 涵盖更广，可以涉及合并、拆分或汇报关系的调整。*A merger would create one regional team.* / *The reorganization may change several reporting lines.* |
-| assignment / secondment | **assignment** 指分派的一项工作，可以是一项任务或一段派驻。**secondment** 特指在一段时间内借调到其他团队或机构工作。*The assignment lasts six months.* / *She is on secondment to the regional office.* |
-| allowance / reimbursement | **allowance** 指按政策给的补贴。**reimbursement** 指报销已支付的费用。*The role includes a travel allowance.* / *Attach the receipts for reimbursement.* |
-| applicant / candidate | **applicant** 强调已经提交申请。**candidate** 指正在被考虑的人选，也可能由组织主动提名。*Every applicant submits a statement.* / *The panel will interview three candidates.* |
+| order / shipment | order 是订单，shipment 是发出的那批货物。 |
+| substitute / replacement | substitute 指功能相近的代用品，replacement 更侧重替换原件。 |
+| by / until | by 给出截止时间，until 表示某动作持续到一个时点。 |
 
 ## 09. Grammar Focus
 
-### could no longer + 动词原形
+### if 引导条件从句
 
-*The agency could no longer count on the work it had planned for the next quarter.* **no longer** 指原先的状态已经结束。**count on** 在这里是“指望、依赖”。拓展：*We can no longer use the previous forecast.*（我们不能再用之前那版预测。）
-
-### would be willing to + 动词原形
-
-*Please tell us which work you're doing now and which roles you'd be willing to consider.* **would be willing to** 表示在提出的条件下愿意做某事。后半句仍用间接疑问的陈述语序。拓展：*Please tell us whether you'd be willing to work in another city.*（请告诉我们你是否愿意到另一座城市工作。）
-
-### by + 截止时间 / until + 持续终点
-
-正文的 *The bakery near me doesn't open until nine* 表示九点之前都不开门。**by** 用来说明最迟完成时间。拓展：*Apply by Friday. The office is open until six.*（最迟周五申请。办公室开放到六点。）
+*One would accept a substitute if told before noon.* 这里的 *if told* 可展开成 *if they were told*。
 
 ## 10. Business Dialogue
 
 | Speaker | English | 中文 |
 |---|---|---|
-| Employee | Is the regional assignment temporary or permanent? | 区域项目是临时的还是长期的？ |
-| HR coordinator | It is a six-month secondment. | 这是为期六个月的借调。 |
-| Employee | Does it require relocation, or can I commute? | 需要搬家，还是可以通勤？ |
-| HR coordinator | The regional manager will explain the expected on-site schedule. | 区域经理会说明预计的到岗安排。 |
-| Employee | When should I state my location preference? | 我需要什么时候说明对工作地点的意向？ |
-| HR coordinator | Please include it in your application by next Friday. | 请在下周五前提交申请时一并注明。 |
+| Paul | Can you cover the phone next Saturday? | 下周六你能接电话吗？ |
+| Emma | I’m not available that day. | 那天我没空。 |
+| Paul | Can we review the exceptions before Friday? | 我们能在周五之前核对例外情况吗？ |
+| Emma | Yes. Let’s put them on the handover sheet. | 可以。我们把它们列进交接表。 |
 
 ## 11. Study Checklist
 
-- 不看译文，说明客户支出冻结后，公司提议了什么，以及两个岗位有什么区别。
-- 用 **temporary assignment**、**relocation** 和 **travel allowance** 写三句向人力资源部询问安排的话。
-- 分别用 **by** 和 **until** 表达申请截止时间与办公室开放时间。
-- 完成[本章练习](../exercises/chapter-19-quiz.md)，再核对[答案与逐题解析](../answers/answer-key.md#chapter-19)。
+- 用英文说明本章的交接安排。
+- 从搭配表选三项写一条工作消息。
+- 完成[本章练习](../exercises/chapter-19-quiz.md)。
 
 [← 上一章](chapter-18.md) · [章节目录](../README.zh-CN.md#章节) · [本章练习](../exercises/chapter-19-quiz.md) · [本章答案](../answers/answer-key.md#chapter-19) · [词汇索引](../vocabulary/vocabulary-index.md) · [学习进度](../study/progress.md) · [下一章 →](chapter-20.md)

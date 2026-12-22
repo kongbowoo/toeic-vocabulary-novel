@@ -4,127 +4,121 @@
 
 ## Part 5 — Incomplete Sentences (Questions 1–8)
 
-**1. The two meetings are on Tuesday and Wednesday, two ____ days.**
+**1. The supplier’s stock will arrive one day too ___.**
 
-- A. variable
-- B. consecutive
-- C. untouched
-- D. remote
+- A. late
+- B. later than
+- C. latest
+- D. lately
 
-**2. Before sending the statement, revise the ____ of the first sentence to make it clearer.**
+**2. Please confirm the substitution ___ email.**
 
-- A. wording
-- B. cushion
-- C. lodging
-- D. hallway
+- A. during
+- B. by
+- C. along
+- D. under
 
-**3. If I stayed overnight between the two meetings, I ____ less time traveling.**
+**3. Paul asked whether he could ___ the difference in price.**
 
-- A. spend
-- B. will spend
-- C. spent
-- D. would spend
+- A. cover
+- B. covering
+- C. covered
+- D. covers
 
-**4. To demonstrate your coordination skills, please ____ one example of an effective handover in your application.**
+**4. Calls that are not urgent can ___ until Monday.**
 
-- A. cushion
-- B. pour
-- C. cite
-- D. omit
+- A. waited
+- B. waits
+- C. wait
+- D. waiting
 
-**5. Please submit your statement and ____ an example of your colleague's contribution.**
+**5. Emma asked Paul ___ her name off the rota.**
 
-- A. includes
-- B. include
-- C. included
-- D. including
+- A. left
+- B. leaving
+- C. leaves
+- D. to leave
 
-**6. The allowance covers rail fares but excludes ____ expenses, so you must pay for the hotel yourself.**
+**6. The pallet is ready ___ dispatch.**
 
-- A. lodging
-- B. paragraph
-- C. handwriting
-- D. cushion
-
-**7. I did not realize how long the trip was ____ I checked the timetable.**
-
-- A. despite
-- B. during
-- C. because of
+- A. on
+- B. from
+- C. for
 - D. until
 
-**8. The manager agreed to a ____ start time. Employees may begin between seven and ten.**
+**7. The customer did not mind ___ larger boxes.**
 
-- A. consecutive
-- B. fixed
-- C. flexible
-- D. untouched
+- A. receive
+- B. received
+- C. receiving
+- D. receives
+
+**8. Both job listings ___ on Friday.**
+
+- A. closes
+- B. close
+- C. closing
+- D. is closing
 
 ## Part 6 — Text Completion (Questions 9–12)
 
-**Subject:** Travel arrangements for the regional role
+**Saturday cover**
 
-Could you confirm whether the allowance covers **(1) ____**? If I work two **(2) ____** on-site days, I may need to book a room between them.
+Paul will (9) ___ calls until noon on the first Saturday. (10) ___ noon, callers will hear a recorded message. The message gives a separate number for (11) ___ orders. (12) ___
 
-Could you also clarify how much **(3) ____** there is in the weekly schedule? For example, could I move one on-site afternoon to another day if the client agrees? **(4) ____**
+**9. Choose the best option for blank (9).**
 
-**9. Blank 1**
+- A. takes
+- B. taking
+- C. take
+- D. took
 
-- A. brick
-- B. hallway
-- C. cushion
-- D. lodging
+**10. Choose the best option for blank (10).**
 
-**10. Blank 2**
+- A. before for
+- B. after
+- C. beside
+- D. inside
 
-- A. consecutive
-- B. remote
-- C. untouched
-- D. variable
+**11. Choose the best option for blank (11).**
 
-**11. Blank 3**
+- A. urgent
+- B. urgency
+- C. urgently
+- D. urges
 
-- A. counteroffer
-- B. newspaper
-- C. flexibility
-- D. postage
+**12. Choose the best sentence for blank (12).**
 
-**12. Blank 4**
-
-- A. The kettle is on the shelf.
-- B. Please confirm these details before I submit my application.
-- C. The bakery sold out of bread.
-- D. The parcel is at the sorting office.
+- A. Lunch is at one.
+- B. The cardboard order is blue.
+- C. The job interviews were postponed.
+- D. Routine calls will be returned on Monday.
 
 ## Part 7 — Reading Comprehension (Questions 13–15)
 
-**Email thread — Local planning role**
+**Stock and rota update**
 
-**Emma · 9:00 a.m.** Before I apply, could you tell me whether I can request the same half day off each week?
+The original boxes will arrive on Thursday, one day after the delivery deadline. The customer can use the larger substitute. Paul will handle the phone until noon on Saturday. After that, a recorded message will give callers the emergency number for urgent orders.
 
-**Planning manager · 9:35 a.m.** You may propose a fixed half day for photography outside the agency. The arrangement would depend on coverage, and we would agree on how you would make up the hours.
+**13. Why can the original boxes not be sent on time?**
 
-**Recruitment coordinator · 10:10 a.m.** Please submit a short statement with two examples of your current duties. The statement is due Friday at noon.
+- A. The supplier’s stock arrives too late.
+- B. The invoice has no customer name.
+- C. The customer wants a different address.
+- D. All pallets are damaged.
 
-**13. What may Emma propose for the local role?**
+**14. Who handles the phone on the first Saturday morning?**
 
-- A. A fixed half day for outside photography
-- B. An overnight stay on every Monday
-- C. A transfer to a different department
-- D. A six-month regional assignment
+- A. Emma.
+- B. Daniel.
+- C. Paul.
+- D. The supplier.
 
-**14. What must the application include?**
+**15. What should customers use for an urgent order after noon?**
 
-- A. Hotel receipts
-- B. Two examples of current duties
-- C. A train schedule
-- D. A photograph of the office
+- A. Emma’s private number.
+- B. The recorded emergency number.
+- C. An order form sent by post.
+- D. The supplier’s desk phone.
 
-**15. When must the statement be submitted?**
-
-- A. Sunday at ten
-- B. Thursday at nine
-- C. Friday at noon
-- D. Monday afternoon
-
-[答案与解析](../answers/answer-key.md#chapter-20)
+[返回本章](../chapters/chapter-20.md) · [查看答案](../answers/answer-key.md#chapter-20)
