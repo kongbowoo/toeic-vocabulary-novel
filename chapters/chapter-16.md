@@ -1,86 +1,98 @@
-# Chapter 16 — A Seat by the Window
+# Chapter 16 — The Street He Looked Up
 
-![Emma checks her phone in a nearly empty train carriage, with her camera case beside her](../assets/images/chapter-16.jpg)
+![Emma and Daniel compare train times at a café near the station](../assets/images/chapter-16.jpg)
 
 ## 01. Story
 
-By Saturday evening, two shoots were done. Daniel had covered Emma's second morning away, and they had given the client presentation on Friday. The forecast slide had prompted exactly one question. Daniel had pointed to the right row. Emma had watched his finger come to rest on the number and had thought of the folded sheet in the meeting room.
+The train reached the northern town at twelve twenty-four. Emma was the last person through the ticket barrier. On the other side, a man was holding two coffees and looking at the departure board. Daniel always stood that way when he was trying to read something at a distance, with his chin in the air and his mouth slightly open.
 
-Now she was on the seven o'clock train for the last shoot, with a camera case on the seat beside her. The carriage was almost empty. Rain gathered at the bottom of the window every time the train slowed. Nadia had sent her a hotel confirmation with a booking reference and an address a short walk from the station. She had planned on a nine o’clock check-in, a quick meal, and an early start at the workshop the next morning.
+“You bought coffee before you knew I’d turn up,” she said.
 
-Twenty minutes into the trip, an announcement said the train would terminate one stop short of Emma's destination. A signal fault had closed the final stretch of track. At the next station, travelers were to consult a member of staff about onward travel.
+“One is for me. I was hoping you’d want the other.”
 
-Emma looked up the hotel number. The front desk clerk said the lobby closed at ten. She could arrange a late arrival, but she would need Emma's name exactly as it appeared on the booking. The booking was under the studio's name. Emma had a reference number, but she couldn't change the reservation herself.
+They ate in a café with a cracked yellow tile on the table. Daniel told her that the morning meeting had ended twenty minutes early. The new team had shown him an empty desk and asked if he wanted it by the window. He said yes before he remembered what he had promised himself about the draft in Emma's flat.
 
-“Can you keep the room while I contact the person who booked it?” Emma asked.
+“What did you promise yourself?”
 
-“Of course. Ask them to add your name and send us an email. Then I can give you the instructions for the key box.”
+“That if it was cold, I would say so.”
 
-At the next stop, an attendant was directing people across the footbridge. There was one last connection, a bus from the west exit at eight forty. The driver would accept train tickets. Emma had eleven minutes. She took the stairs with her camera case in one hand and her phone in the other. Nadia called back before she reached the exit.
+She moved the sugar bowl to the crack in the tile. “You can start with me.”
 
-“I've added your name,” Nadia said. “The hotel will send you the details. Do you need me to arrange a taxi?”
+After lunch they walked to the street he had looked up. It ran down toward the river, past a closed chemist and an open laundrette. The room was over a hardware shop. The letting agent was late. They waited under the awning and read the advertisement taped inside the door. It said the bills were included and that the rent was payable a month in advance.
 
-“I can see the bus. Could you confirm where I'm meeting the workshop owner in the morning?”
+When the agent arrived, he led them up a narrow staircase. The room was clean. It had a bed, a small wardrobe and one chair with arms. Daniel tried the window. From there he could see the café where they had eaten, with its sign facing the station.
 
-“At the side entrance, just before eight. I'll text you the address in case I lose you.”
+“How much is it if I take it for a year?” he asked.
 
-On the bus, Emma opened the hotel's email. It gave the access code for the key box and asked her to settle any incidental charges at checkout. She saved the instructions so she could read them without a connection and sent Nadia a short message confirming the morning arrangements.
+The agent said the figure was the same, but the owner wanted a deposit the following Monday. He asked whether Daniel would be the only occupant.
 
-Then she opened the conversation with Daniel. Her last message was a photograph of the two coffee cups they had left beside the projector. She took a picture of the bus window. In it, the faint reflection of her face was just visible over the lights of a petrol station.
+“Yes,” Daniel said. Then he asked about overnight visitors.
 
-*You don't have to send me breakfast tomorrow,* she wrote. *I think I'm going to be looking at my phone enough as it is.*
+The agent looked at his clipboard. Visitors were allowed for a weekend if the other tenants were told in advance. Emma went to the window. Across the roofs she could see a train coming in, its carriages seeming to slow one by one.
 
-He replied a few minutes later. *All right. I can tell you what it tastes like on Monday instead.*
+On the pavement, Daniel asked if the room looked all right. Emma said it did. He asked whether she thought he should take it. She put both hands into her pockets.
 
-The bus dropped her at the station at ten past nine. A sign pointed toward the covered walkway. As she put her phone away, a second message came in.
+“I already chose a room this week,” she said. “I can tell you I’d visit. You have to decide if you’d like to live there on a Wednesday when nobody’s coming.”
 
-*I've got a spare slice of bread in the freezer. I was going to save it for the next Sunday, but Monday's closer.*
+They went back to the café. Daniel took a timetable from the rack near the door and flattened it on the table. He drew a small circle around the first Saturday after his start date. Under it Emma wrote *interview Tuesday*, then crossed it out. It was a different week. Her mind had been putting all the dates together, as if they belonged to one decision.
 
-Emma looked for a spot out of the rain long enough to type.
+“When do you have to go back today?” he asked.
 
-*Keep it frozen. I'll bring something to go with it.*
+“I haven’t bought that ticket yet.”
+
+He asked if she would stay for supper. She looked at the afternoon trains, then at the evening ones. The evening fare was higher. He waited without pulling out his phone to check for her.
+
+“Six thirty,” she said. “I can stay until then.”
+
+Daniel folded the timetable into quarters and gave it to her. On the back, under her thumb, was the street address of the room. He had written it over lunch, before either of them knew whether she would ever need it.
 
 ## 02. Chinese Translation
 
-到了周六傍晚，两场拍摄已经结束。艾玛第二个上午外出时，丹尼尔替她接了客户电话。周五，他们也给客户做了演示。客户只问了预测那页一个问题。丹尼尔指对了行。艾玛看着他的手指停在那个数字上，想起了会议室里那张折起来的表格。
+十二点二十四分，列车抵达北边的小城。艾玛最后一个过检票闸。闸外有个人拿着两杯咖啡，正抬头看发车屏。丹尼尔要看远处的字时总是那个样子，下巴扬着，嘴微微张开。
 
-此刻，她坐在晚七点的火车上，去赶最后一场拍摄。相机包放在旁边的座位上，车厢里几乎没人。火车每次减速，雨水就顺着玻璃淌到窗沿。娜迪娅发来了酒店确认单，上面有预订编号和地址，离车站只走一小段路。原计划九点左右入住，吃点东西，第二天早晨早点到工坊。
+“还不知道我来不来，就买咖啡了？”她说。
 
-发车二十分钟后，广播说火车会在离艾玛目的地还差一站的地方结束运行。信号故障导致最后一段轨道关闭。乘客应在下一站找工作人员询问后续行程。
+“有一杯是我的。另一杯，我希望你想喝。”
 
-艾玛查了酒店电话。前台说大堂十点关门。晚到可以安排，但她需要艾玛提供与预订记录完全一致的姓名。房间是以工作室的名义订的。艾玛有预订编号，却不能自己改预订。
+他们去了家咖啡馆，桌面有块裂开的黄瓷砖。丹尼尔说，上午的会提前二十分钟结束。新团队指给他一张空桌，问要不要靠窗的。他立刻说好，这才想起自己曾为艾玛公寓里那股穿堂风发过的小小誓。
 
-“我联系订房的人时，能先替我留着房间吗？”艾玛问。
+“你发的什么誓？”
 
-“当然。请对方把您的名字加进去，再给我们发封邮件。我就能把钥匙盒的使用说明发给您。”
+“要是冷，就说冷。”
 
-到了下一站，一名工作人员正引导乘客走过天桥。还有最后一班接驳车，八点四十从西出口发车，可以凭火车票乘坐。艾玛还有十一分钟。她一手提相机包，一手拿手机走上楼梯。还没到出口，娜迪娅就回了电话。
+她把糖罐挪到瓷砖裂缝上。“先在我这儿试试。”
 
-“我把你的名字加上了，”娜迪娅说，“酒店会把详情发给你。需要我叫辆出租车吗？”
+饭后，他们走到丹尼尔查过的那条街。街道朝河边下去，路过一家关门的药房和一家开着的自助洗衣店。房间在五金店楼上。中介迟到了，两人在遮雨棚下等，读门里贴着的招租启事。水电包含在租金里，房租要提前一个月交。
 
-“我能看到那辆巴士了。你能确认一下，明早我在哪儿和工坊老板碰面吗？”
+中介到了，领他们上一道窄楼梯。房间干净，有一张床、一只小衣柜和一把扶手椅。丹尼尔试了试窗户。从这里能看见刚吃过饭的咖啡馆，招牌朝着车站。
 
-“快到八点时在侧门见。万一电话断了，我会把地址发给你。”
+“租一年多少钱？”他问。
 
-上了巴士，艾玛打开酒店邮件。里面有钥匙盒的密码，还请她在退房时结清额外杂费。她把说明存好，没网也能看，又给娜迪娅发了条消息，确认早上的安排。
+中介说价钱一样，但房东要求下周一交押金，又问是不是只有丹尼尔一个人住。
 
-然后，她点开了和丹尼尔的对话。上一条是她拍的照片，投影仪旁摆着他们留下的两只咖啡杯。她对着巴士窗户拍了一张。加油站的灯光上，隐约映出她的脸。
+“对。”丹尼尔接着问，能不能留客人过夜。
 
-“明天不用给我发早餐照片。”她写道，“我明天看手机的次数，大概已经够多了。”
+中介看了眼夹板。周末可以留宿，事先告诉其他租客就行。艾玛走到窗前，越过屋顶看见一列火车进站，一节一节的车厢像是各自慢了下来。
 
-几分钟后，他回道：“行。那我周一再告诉你早餐是什么味道。”
+走到人行道上，丹尼尔问这屋看着怎么样。艾玛说挺好。他又问，她觉得他该租吗？她把两只手都插进口袋。
 
-九点十分，巴士把她送到了车站。指示牌指向一条有顶棚的走道。她正要收起手机，第二条消息到了。
+“我这星期已经挑过一间屋了。”她说，“我能告诉你，我会来。可要是到了周三，没人来看你，你愿不愿意住这儿，得你来决定。”
 
-“冰箱冷冻室里还有一片面包。本想留到下个周日，可周一更近。”
+两人回到咖啡馆。丹尼尔从门边架子上拿了一张时刻表，在桌上摊平，圈出到任后的第一个周六。艾玛在下面写了「周二面试」，又划掉。那是另一个星期。她脑子里一直把这些日子堆在一起，好像只消做一个决定就能全都办妥。
 
-艾玛找了个能避雨的地方，停下来打了几个字。
+“你今天得几点回去？”他问。
 
-“先冻着吧。我会带点东西来配。”
+“回程票还没买。”
+
+他问她能不能留下来吃晚饭。她看了看下午的车，又看晚上的。晚上那班贵些。丹尼尔等着，没有拿出手机替她查。
+
+“六点半，”她说，“我能留到那时候。”
+
+丹尼尔把时刻表叠成四折，递给她。背面她拇指压着的地方，写着那间房的地址。他午饭时就写好了，那时两个人都还不知道她以后用不用得上。
 
 ## 03. New Vocabulary
 
-前 25 词出自正文（含词形变化），后 20 词补充交通中断、酒店入住和费用处理场景。
+本节保留本章的重点词表，正文场景词另见搭配与复习。
 
 | No. | Word | IPA | POS | 中文 |
 |---|---|---|---|---|
@@ -182,119 +194,95 @@ Emma looked for a spot out of the rain long enough to type.
 
 ## 05. Vocabulary Review
 
-括号内为词条首次纳入重点词表的章节。
-
-| 正文指定复习词 | 原文复现 |
+| 正文复习词 | 原文复现 |
 |---|---|
-| shoot（第 12 章） | two shoots |
-| cover（第 13 章） | had covered |
-| presentation（第 13 章） | the client presentation |
-| forecast（第 6 章） | The forecast slide |
-| projector（第 14 章） | beside the projector |
-| confirmation（第 9 章） | a hotel confirmation |
-| destination（第 8 章） | Emma's destination |
-| reservation（第 3 章） | change the reservation |
-| spare（第 9 章） | a spare slice |
+| draft（第 7 章） | draft |
+| departure（第 8 章） | departure |
+| timetable（第 8 章） | timetable |
+| fare（第 8 章） | fare |
+| board（第 8 章） | board |
+| deposit（第 10 章） | deposit |
+| flat（第 13 章） | flat |
+| figure（第 14 章） | figure |
+| clipboard（第 15 章） | clipboard |
 
-正文指定复习 9 词，下表补充复习 16 词。
-
-| 补充词与来源 | 复习句 | 中文 |
-|---|---|---|
-| itinerary（第 13 章）、fare（第 8 章）、receipt（第 3 章）、reimburse（第 10 章） | Check the fare on the itinerary and keep the receipt so the studio can reimburse you. | 核对行程单上的车费，并保留收据，方便工作室报销。 |
-| replacement（第 8 章）、depart（第 8 章）、route（第 8 章）、timetable（第 8 章） | The timetable shows when replacement buses depart and which route they follow. | 时刻表列出了接驳车的发车时间和行驶路线。 |
-| accommodation（第 13 章）、reserve（第 13 章）、booking（第 13 章）、arrangement（第 13 章） | The studio reserved accommodation and sent the booking arrangements by email. | 工作室订了住宿，还通过邮件发来了预订安排。 |
-| authorize（第 13 章）、invoice（第 13 章）、balance（第 10 章）、deadline（第 2 章） | Only the producer can authorize payment of the balance on the invoice before the deadline. | 只有制作人可以批准在截止前付清发票上的余款。 |
+| 补充复习词 | Example |
+|---|---|
+| appointment（第 1 章） | Confirm your appointment by email. |
+| deadline（第 2 章） | The deadline is on Friday. |
+| confirm（第 6 章） | Could you confirm the date? |
+| landlord（第 12 章） | The landlord has issued two keys. |
+| tenant（第 12 章） | The tenant signed the lease. |
+| lease（第 12 章） | The lease starts on Monday. |
+| receipt（第 3 章） | Please retain the payment receipt. |
+| arrange（第 2 章） | Can we arrange a viewing? |
+| approval（第 4 章） | The new date is awaiting approval. |
+| attachment（第 7 章） | Check the attachment before forwarding it. |
+| budget（第 2 章） | The journey is within our budget. |
+| estimate（第 4 章） | Ask for a written estimate. |
+| contact（第 7 章） | Contact the office before you travel. |
+| paid（第 12 章） | The deposit has been paid. |
+| valve（第 12 章） | The engineer checked the valve. |
 
 ## 06. Collocations
 
-| Expression | 中文 |
+| Collocation | 中文 |
 |---|---|
-| board the rear carriage | 登上后部车厢 |
-| quote a booking reference | 报出预订编号 |
-| arrange a late check-in | 安排晚到入住 |
-| listen for an announcement | 留意广播通知 |
-| terminate one stop early | 提前一站结束运行 |
-| repair a signal fault | 修复信号故障 |
-| close a stretch of track | 封闭一段轨道 |
-| arrange onward travel | 安排后续行程 |
-| wait in the hotel lobby | 在酒店大堂等候 |
-| call the front desk | 给前台打电话 |
-| appear on the booking | 显示在预订记录上 |
-| cross the footbridge | 走过人行天桥 |
-| make the connection | 赶上接驳班次 |
-| use the west exit | 走西出口 |
-| take the stairs | 走楼梯 |
-| settle incidental charges | 结清额外杂费 |
-| pay at checkout | 退房时付款 |
-| follow a covered walkway | 沿有顶棚的走道前行 |
-| keep bread in the freezer | 把面包存入冷冻室 |
-| experience a delay | 遭遇延误 |
-| follow a temporary diversion | 按临时路线改道 |
-| use the overhead compartment | 使用头顶行李格 |
-| check for vacancies | 查询有无空房 |
-| prepay for a room | 预付房费 |
-| request an itemized bill | 索取分项账单 |
+| pass through a ticket barrier | 通过检票闸 |
+| check the departure board | 看发车屏 |
+| arrive on time | 准时到达 |
+| show someone a desk | 带某人看座位 |
+| wait under an awning | 在遮雨棚下等 |
+| read a rental advertisement | 看招租启事 |
+| pay a month in advance | 预付一个月 |
+| include the utility bills | 包含水电费 |
+| view a room | 看房间 |
+| pay a deposit | 交押金 |
+| allow overnight visitors | 允许访客过夜 |
+| inform tenants in advance | 提前告知其他租客 |
+| compare train fares | 比较火车票价 |
+| flatten a timetable | 摊平时刻表 |
+| buy a return ticket | 买回程票 |
 
 ## 07. Word Families
 
-| 基础词 | 相关形式 | 常见用法 |
-|---|---|---|
-| refer | reference, referenced | refer to a booking / booking reference / referenced in the email |
-| check in | check-in | check in after nine / late check-in |
-| announce | announcement | announce a delay / hear an announcement |
-| terminate | termination | terminate at West Station / early termination of service |
-| signal | signaling | check a signal / a signaling fault |
-| fault | faulty | report a fault / a faulty signal |
-| exact | exactly | the exact name / exactly as written |
-| attend | attendant, attendance | attend to a traveler / station attendant / attendance record |
-| connect | connection, connecting | connect at West Station / miss a connection / a connecting bus |
-| exit | exited, exiting | exit the building / exited the train / passengers exiting on the left |
-| settle | settlement | settle a bill / settlement of charges |
-| reflect | reflection | reflect light / a reflection in the window |
-| freeze | frozen, freezer | freeze the bread / frozen bread / a freezer bag |
-| occupy | occupant, occupancy | occupy a room / list each occupant / double occupancy |
-| reimburse | reimbursement | reimburse a fare / request reimbursement |
+| Word Family | 中文 |
+|---|---|
+| apply → application → applicant | 申请；申请人 |
+| appoint → appointment | 任命；任命或预约 |
+| decide → decision | 决定 |
+| confirm → confirmation | 确认 |
+| assess → assessment | 评估；考核 |
 
 ## 08. Confusing Words
 
-| 对比 | 用法与例句 |
+| Words | 用法区别 |
 |---|---|
-| check in / check-in | **check in** 是动词短语。**check-in** 可作名词或置于另一名词前作定语。*We can check in after nine.* / *Late check-in is available.* |
-| terminate / stop | **terminate** 指某班交通服务结束运行。**stop** 可以指中途停靠。*The train terminates at West Station.* / *The train stops at Central Station.* |
-| connection / diversion | **connection** 在出行场景中可以指衔接下一段行程的班次。**diversion** 指因故采用另一条路线。*We made the bus connection.* / *The road closure caused a diversion.* |
-| booking reference / keycard | **booking reference** 用于查找预订。**keycard** 用于开门或进入指定区域。*Quote your booking reference at reception.* / *Use your keycard to open the room.* |
-| prepaid / refundable | **prepaid** 说明费用已提前支付。**refundable** 说明在约定条件下可以退款。一个预付房价也可能可退款。*The room is prepaid.* / *The rate is refundable until Friday.* |
+| apply / accept | apply for a position 是申请岗位，accept an offer 是接受邀约。 |
+| by / until | by 指最迟时间，until 指动作或状态持续到某时。 |
+| fare / fee | fare 常指交通票价，fee 常指服务费用。 |
 
 ## 09. Grammar Focus
 
-### had planned on + 名词
+### whether 引导间接问句
 
-*She had planned on a nine o’clock check-in, a quick meal, and an early start at the workshop the next morning.* **plan on** 可接名词或动名词，表示原先的安排或预期。这里用 **had planned** 从行程受阻之前回顾原计划。拓展：*We had planned on taking the last train.*（我们本来打算搭末班火车。）
+*The agent asked whether Daniel would be the only occupant.* *whether* 表示“是否”，从句采用陈述语序。
 
-### exactly as + 从句
-
-*She would need Emma's name exactly as it appeared on the booking.* **exactly as** 表示完全按照某个来源的写法或状态。拓展：*Enter the reference exactly as it appears on the confirmation.*（请按确认单上显示的编号原样输入。）
-
-### in case + 从句
-
-*I'll text you the address in case I lose you.* **in case** 表示为某种可能性提前做准备。**lose you** 在打电话时可以指失去通话连接。拓展：*Save the instructions in case you lose your connection.*（把说明存好，以防断网。）
+- *He asked whether utilities were included.* 他问房租是否包含水电。
 
 ## 10. Business Dialogue
 
 | Speaker | English | 中文 |
 |---|---|---|
-| Traveler | My train terminated early. Can I check in after ten? | 我的火车提前结束运行了。我能在十点后入住吗？ |
-| Clerk | Yes. Could you give me your booking reference and the name on the reservation? | 可以。请提供预订编号和预订记录上的姓名。 |
-| Traveler | The booking is under the studio's name. I'll ask them to add mine. | 预订用的是工作室的名字。我会让他们把我的名字加上。 |
-| Clerk | Once we receive the update, I'll send you instructions for the key box. | 收到预订更新后，我会把钥匙盒的使用说明发给您。 |
-| Traveler | Has the room already been paid for? | 房费已经付过了吗？ |
-| Clerk | Yes. You can settle any incidental charges at checkout. | 已经付过了。其他杂费可在退房时结清。 |
+| Daniel | Are utilities included in the rent? | 房租包含水电吗？ |
+| Agent | Yes. The deposit is due on Monday. | 包含。押金周一到期。 |
+| Daniel | May I have visitors for a weekend? | 周末能留客人过夜吗？ |
+| Agent | Yes, if you inform the other tenants in advance. | 可以，事先通知其他租客就行。 |
 
 ## 11. Study Checklist
 
-- 不看译文，按顺序说出艾玛如何处理列车停运、换乘和酒店晚到。
-- 用 **booking reference**、**late check-in** 和 **incidental charges** 写一段三句酒店对话。
-- 用 **in case** 写一句出行前的预防性安排，再用 **exactly as** 写一句查验预订信息的指示。
-- 完成[本章练习](../exercises/chapter-16-quiz.md)，再核对[答案与逐题解析](../answers/answer-key.md#chapter-16)。
+- 用英文复述两人的决定和各自的截止时间。
+- 从本章挑三个搭配写一条工作消息。
+- 完成[本章练习](../exercises/chapter-16-quiz.md)。
 
 [← 上一章](chapter-15.md) · [章节目录](../README.zh-CN.md#章节) · [本章练习](../exercises/chapter-16-quiz.md) · [本章答案](../answers/answer-key.md#chapter-16) · [词汇索引](../vocabulary/vocabulary-index.md) · [学习进度](../study/progress.md) · [下一章 →](chapter-17.md)

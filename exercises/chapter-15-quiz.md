@@ -4,125 +4,121 @@
 
 ## Part 5 — Incomplete Sentences (Questions 1–8)
 
-**1. Mount the camera on a ____ to keep it stable during the exposure.**
+**1. Emma submitted the form ___ lunch.**
 
-- A. tray
-- B. tripod
-- C. clipboard
-- D. backdrop
+- A. toward of
+- B. during
+- C. despite of
+- D. since of
 
-**2. Would you rather ____ by the window or stand next to the wheel?**
+**2. The order was larger ___ the available stock.**
 
-- A. sat
-- B. sitting
-- C. to sit
-- D. sit
+- A. as
+- B. than
+- C. then
+- D. from
 
-**3. The assistant moved the backdrop closer to the window ____ the photographer could use daylight.**
+**3. The appointment letter ___ sent ten minutes ago.**
 
-- A. so that
-- B. even if
-- C. unless
-- D. as if
+- A. was
+- B. has
+- C. is being
+- D. would have
 
-**4. Wait until the subject ____ before taking the photograph.**
+**4. Paul found an error in ___ own address.**
 
-- A. will look up
-- B. looking up
-- C. looks up
-- D. to look up
+- A. he
+- B. him
+- C. his
+- D. himself
 
-**5. The original files are safe because the assistant made a ____ before leaving the studio.**
+**5. The start date is three weeks ___.**
 
-- A. watermark
-- B. backup
-- C. backdrop
-- D. preview
+- A. ahead of
+- B. away
+- C. before of
+- D. above
 
-**6. There is enough storage ____ a copy of each original image.**
+**6. Please bring a copy of the application ___ the interview.**
 
-- A. to retain
-- B. retained
-- C. retains
-- D. retention
+- A. atop
+- B. into of
+- C. to
+- D. during of
 
-**7. Before sending the portraits outside the team, check whether the agreement ____ distribution.**
+**7. If the train is late, Emma ___ call.**
 
-- A. restriction
-- B. restricting
-- C. restrict
-- D. restricts
+- A. will
+- B. has
+- C. had
+- D. was
 
-**8. Click any ____ on the contact sheet to view the image at full size.**
+**8. The interview has been ___ for Tuesday morning.**
 
-- A. kiln
-- B. adapter
-- C. thumbnail
-- D. apron
+- A. schedule
+- B. scheduled
+- C. schedules
+- D. scheduling
 
 ## Part 6 — Text Completion (Questions 9–12)
 
-**Subject:** Portrait selections
+**Interview email**
 
-I have attached a low-resolution **(1) ____** of each portrait for you to review. Please **(2) ____** the full-size originals in the project folder until the campaign is complete.
+We have (9) ___ your application. Your interview is scheduled (10) ___ Tuesday morning. Please bring a printed copy of the form (11) ___ you. (12) ___
 
-The brochure should include **(3) ____**. Please place the photographer's name beside each published portrait. **(4) ____**
+**9. Choose the best option for blank (9).**
 
-**9. Blank 1**
+- A. receive
+- B. receives
+- C. received
+- D. receiving
 
-- A. clipboard
-- B. kiln
-- C. tripod
-- D. preview
+**10. Choose the best option for blank (10).**
 
-**10. Blank 2**
+- A. on
+- B. at
+- C. within of
+- D. into
 
-- A. retouch
-- B. retain
-- C. restrict
-- D. annotate
+**11. Choose the best option for blank (11).**
 
-**11. Blank 3**
+- A. although
+- B. with
+- C. unless
+- D. onto
 
-- A. watermark
-- B. charger
-- C. attribution
-- D. aperture
+**12. Choose the best sentence for blank (12).**
 
-**12. Blank 4**
-
-- A. Please send your final selection by Wednesday at noon.
-- B. The train usually arrives on platform six.
-- C. Put the wooden stool back in the corner.
-- D. The bowls are ready to go into the kiln.
+- A. The warehouse is out of mustard.
+- B. Contact us if you need to reschedule.
+- C. The train runs past the river.
+- D. The account has already been closed.
 
 ## Part 7 — Reading Comprehension (Questions 13–15)
 
-**Email thread — Workshop portraits**
+**Staff notice and interview confirmation**
 
-**Emma · 2:10 p.m.** June would like a copy of her portrait for her daughter. Can I send her a separate file after you approve the selection?
+Daniel has accepted a one-year assignment in the northern office. His new position starts in three weeks. Emma has received a separate confirmation stating that her interview for the local position is on Tuesday morning.
 
-**Nadia · 2:35 p.m.** The existing approval covers the campaign website and the printed brochure. I will check the arrangements for giving June a copy. Please wait for my reply before sending one. You can upload the previews to our internal project folder this afternoon.
+**13. How long is the relocation assignment?**
 
-**13. Which uses are covered by the existing approval?**
+- A. Ten days.
+- B. Three weeks.
+- C. One year.
+- D. Two years.
 
-- A. The workshop's own social media and website
-- B. The printed brochure only
-- C. The campaign website and printed brochure
-- D. All uses by everyone photographed
+**14. When will Daniel start in the new role?**
 
-**14. Why does Emma ask about a separate file?**
+- A. In three weeks.
+- B. This afternoon.
+- C. On Tuesday morning.
+- D. In ten months.
 
-- A. June wants a copy for her daughter.
-- B. The brochure needs a smaller image.
-- C. Nadia lost the originals.
-- D. The assistant needs a new contact sheet.
+**15. When is Emma’s interview?**
 
-**15. What will Nadia do next regarding June's request?**
+- A. Friday at noon.
+- B. Saturday afternoon.
+- C. Monday evening.
+- D. Tuesday morning.
 
-- A. Print a copy immediately.
-- B. Check the arrangements before Emma sends a copy.
-- C. Ask the workshop to send the image.
-- D. Remove the portrait from both approved uses.
-
-[答案与解析](../answers/answer-key.md#chapter-15)
+[返回本章](../chapters/chapter-15.md) · [查看答案](../answers/answer-key.md#chapter-15)

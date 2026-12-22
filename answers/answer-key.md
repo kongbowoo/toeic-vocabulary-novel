@@ -456,67 +456,67 @@
 
 ## [Chapter 15](../exercises/chapter-15-quiz.md)
 
-1. **B** — tripod 是安装相机的三脚架。tray、clipboard 和 backdrop 分别是托盘、写字板和背景布，无法完成题中的支撑任务。
+1. **B** — during 表示在午休期间。
 
-2. **D** — would rather 后接动词原形。这里 sit 与后面的 stand 并列。
+2. **B** — 比较级 larger 后用 than。
 
-3. **A** — so that 引导目的从句，表示移动背景布是为了利用日光。其他选项分别表达让步、例外和假设性的相似。
+3. **A** — ago 表示过去，letter 用被动语态。
 
-4. **C** — until 引导时间从句，这里用一般现在时描述下一步动作。subject 为单数，所以用 looks up。
+4. **C** — 形容词性物主代词 his 修饰 address。
 
-5. **B** — make a backup 表示制作备份，解释原始文件为何有保护。水印、背景布、预览不具备这种作用。
+5. **B** — three weeks away 表示还有三周。
 
-6. **A** — enough + 名词 + to do 表示达到做某事的程度，因此用 to retain。其余选项不符合结构。
+6. **C** — bring something to the interview 表示带到面试现场。
 
-7. **D** — agreement 是单数主语，谓语用 restricts。A 是名词，B 为非限定形式，C 缺少单数词尾。
+7. **A** — if 条件从句用一般现在时，主句可用 will。
 
-8. **C** — thumbnail 是可点击的缩略图，与查看原尺寸的操作匹配。
+8. **B** — has been scheduled 是现在完成时的被动语态。
 
-9. **D** — 下文说这些文件用于选片，所以发的是低分辨率预览。其他三个选项都是器物。
+9. **C** — have 后接过去分词 received。
 
-10. **B** — retain the full-size originals 指保留原尺寸原件。retouch 是修饰，restrict 是限制，annotate 是添加标注。
+10. **A** — on Tuesday 用 on。
 
-11. **C** — attribution 指署名。后文明确要求在刊用的作品旁标摄影者姓名。
+11. **B** — with you 表示随身带来。
 
-12. **A** — 邮件发送预览是为了选片，结尾告知最终选片截止时间最合适。其余选项与选片无关。
+12. **B** — 面试通知适合附改期联系方式。
 
-13. **C** — 制作人明确写道，两种渠道获准：宣传网站和印刷宣传册。
+13. **C** — 通知明确任期一年。
 
-14. **A** — 首封邮件说明琼想给女儿一份，所以艾玛问能否另发一份。
+14. **A** — 通知写明三周后到任。
 
-15. **B** — 娜迪娅说会先核对安排，要求艾玛等她回复后再发送。
+15. **D** — 申请通知明确周二上午面试。
 
 ## [Chapter 16](../exercises/chapter-16-quiz.md)
 
-1. **B** — will 后需要动词原形。terminate 表示在该站结束运行，与最后一段轨道关闭相符。
+1. **B** — be included in 表示包含在内。
 
-2. **D** — exactly as 表示按原样，exactly 为副词。A 是名词，B 是动词，C 为形容词。
+2. **A** — 具体到某天用 on。
 
-3. **A** — in case 后接完整从句，表示提前保存说明以防断网。其余选项通常后接名词或名词性结构。
+3. **C** — in advance 表示提前。
 
-4. **C** — settle charges 指结清费用。其他动词表示结束、报出和穿过，均不适合这里的付费情境。
+4. **D** — across the street from 表示在街对面。
 
-5. **B** — west exit 指西出口，符合站内引导场景。故障、布制用品和空房都不表示出口。
+5. **B** — than 前需要比较级 later。
 
-6. **D** — plan on 后接名词或动名词，taking 符合结构。
+6. **B** — whether 引导间接的是非问句。
 
-7. **A** — quote a reference 是报出编号，方便前台查找预订。其余动词不适用于该宾语。
+7. **A** — 用 higher 比较票价。
 
-8. **C** — itemized bill 指逐项列出费用的账单，与 each charge separately 相呼应。
+8. **D** — has not 后接过去分词 made。
 
-9. **B** — 房间为晚到住客保留，因此 late check-in 指晚到入住。其他选项不表示入住手续。
+9. **C** — are included 是被动语态。
 
-10. **D** — retain a copy 指保留一份说明。其他动词表示预付、终止和改道。
+10. **A** — by 表示最后期限。
 
-11. **A** — incidental charges 指额外杂费，按文意在退房时结清。
+11. **C** — are informed 是被动语态。
 
-12. **C** — 邮件说明密码入住，结尾交代密码无效时的联系方式最自然。其余三句与酒店入住无关。
+12. **A** — 与房间租赁邮件的目的相符。
 
-13. **D** — 广播明确说信号故障关闭了最后一段轨道，列车将在 West Station 结束运行。
+13. **A** — 招租记录写明房间在五金店楼上。
 
-14. **A** — 广播明确说 replacement bus leaves from the west exit。四号站台是列车抵达处。
+14. **C** — 须提前告知其他租客。
 
-15. **B** — 广播要求需要无台阶通道的旅客向四号站台工作人员求助。其他情况没有列入该指示。
+15. **D** — 碰面记录写明她能留到六点半。
 
 ## [Chapter 17](../exercises/chapter-17-quiz.md)
 

@@ -4,125 +4,121 @@
 
 ## Part 5 — Incomplete Sentences (Questions 1–8)
 
-**1. Because the last section of track is closed, the train will ____ at West Station.**
+**1. Utilities are ___ in the rent.**
 
-- A. occupant
-- B. terminate
-- C. footbridge
-- D. refundable
+- A. including
+- B. included
+- C. includes
+- D. include
 
-**2. Enter your name ____ as it appears on the booking confirmation.**
+**2. The deposit is due ___ Monday.**
 
-- A. exactness
-- B. exacts
-- C. exact
-- D. exactly
+- A. on
+- B. from of
+- C. above
+- D. along
 
-**3. Keep a copy of the access instructions ____ your phone loses its connection.**
+**3. Overnight guests may stay if the tenants are informed in ___.**
 
-- A. in case
-- B. because of
-- C. despite
-- D. regardless of
+- A. advancing
+- B. advanced
+- C. advance
+- D. advances
 
-**4. The company prepaid for the room, but guests must ____ any incidental charges themselves.**
+**4. The station is just across the street ___ the café.**
 
-- A. terminate
-- B. quote
-- C. settle
-- D. cross
+- A. at
+- B. as
+- C. by of
+- D. from
 
-**5. A station attendant directed travelers to the footbridge, which led to the west ____.**
+**5. Emma arrived one minute ___ than expected.**
 
-- A. fault
-- B. exit
-- C. linen
-- D. vacancy
+- A. late
+- B. later
+- C. latest
+- D. lately
 
-**6. We had planned on ____ the seven o’clock service before it was canceled.**
+**6. The letting agent asked ___ Daniel would live alone.**
 
-- A. take
-- B. took
-- C. to take
-- D. taking
+- A. when of
+- B. whether
+- C. which of
+- D. during
 
-**7. Please ____ your booking reference when you call the hotel.**
+**7. The evening fare is ___ than the afternoon fare.**
 
-- A. quote
-- B. prepay
-- C. disembark
-- D. settle
+- A. higher
+- B. highest
+- C. height
+- D. highly
 
-**8. Ask for a(n) ____ bill so you can see each charge separately.**
+**8. Daniel has not ___ a decision about the room.**
 
-- A. onward
-- B. incidental
-- C. itemized
-- D. frozen
+- A. did
+- B. done
+- C. make
+- D. made
 
 ## Part 6 — Text Completion (Questions 9–12)
 
-**Subject:** Arrival after 10:00 p.m.
+**Email from the letting agent**
 
-We have added your name to the reservation and arranged a late **(1) ____**. Your room key is in the box beside the entrance. Please **(2) ____** a copy of these instructions in case you cannot open this email later.
+Utility bills are (9) ___ in the quoted rent. Please pay the deposit (10) ___ next Monday. Weekend visitors are permitted if the other tenants are (11) ___ in advance. (12) ___
 
-The room is prepaid. Settle any incidental **(3) ____** at checkout. **(4) ____**
+**9. Choose the best option for blank (9).**
 
-**9. Blank 1**
+- A. including
+- B. includes
+- C. included
+- D. include
 
-- A. track
-- B. check-in
-- C. freezer
-- D. fault
+**10. Choose the best option for blank (10).**
 
-**10. Blank 2**
+- A. by
+- B. despite
+- C. between
+- D. along
 
-- A. prepay
-- B. terminate
-- C. divert
-- D. retain
+**11. Choose the best option for blank (11).**
 
-**11. Blank 3**
+- A. inform
+- B. informing
+- C. informed
+- D. information
 
-- A. charges
-- B. carriages
-- C. vacancies
-- D. footbridges
+**12. Choose the best sentence for blank (12).**
 
-**12. Blank 4**
-
-- A. Both carriages are out of service.
-- B. Our train departs from the west platform.
-- C. Please contact the front desk if the code does not work.
-- D. The fare is refundable until Friday.
+- A. We can arrange another viewing if needed.
+- B. The next train is already full.
+- C. The soup is served at noon.
+- D. Our office merger was announced on Friday.
 
 ## Part 7 — Reading Comprehension (Questions 13–15)
 
-**Service announcement**
+**Viewing and travel notes**
 
-Tonight's train will terminate at West Station because a signal fault has closed the final stretch of track. The train will arrive at Platform Four.
+The room is above a hardware shop. The agent explained that weekend visitors are allowed if the other tenants are notified beforehand. Emma and Daniel then went back to the café. Emma said she could stay until 6:30 p.m.
 
-A replacement bus leaves from the west exit at 8:40 p.m. Your train ticket is valid on the bus. Please use the footbridge to reach the exit. If you need step-free access, speak to the attendant on Platform Four before leaving the platform.
+**13. Where is the room?**
 
-**13. Why do travelers need to get off at West Station?**
+- A. Above a hardware shop.
+- B. Beside the ticket barrier.
+- C. Inside a laundrette.
+- D. Across from the chemist’s counter.
 
-- A. The hotel lobby is closing.
-- B. The next train is fully booked.
-- C. The bus cannot take luggage.
-- D. The final stretch of track is closed.
+**14. What condition applies to visitors?**
 
-**14. Where will the replacement bus depart?**
+- A. They must leave before supper.
+- B. They must pay for the room.
+- C. The other tenants must be notified beforehand.
+- D. The agent must accompany each visitor.
 
-- A. The west exit
-- B. Platform four
-- C. The hotel lobby
-- D. The east ticket office
+**15. What time does Emma say she can stay until?**
 
-**15. Which travelers should speak to the attendant?**
+- A. 12:24.
+- B. 4:20.
+- C. 5:15.
+- D. 6:30.
 
-- A. Those paying hotel charges
-- B. Those who need step-free access
-- C. Those waiting for a taxi
-- D. Those without a room booking
-
-[答案与解析](../answers/answer-key.md#chapter-16)
+[返回本章](../chapters/chapter-16.md) · [查看答案](../answers/answer-key.md#chapter-16)

@@ -1,102 +1,102 @@
-# Chapter 15 — Hands in the Frame
+# Chapter 15 — Before the Announcement
 
-![Emma crouches with her camera as June shapes a bowl on the pottery wheel](../assets/images/chapter-15.jpg)
+![Emma and Daniel talk at a bus shelter outside their office](../assets/images/chapter-15.jpg)
 
 ## 01. Story
 
-Five weeks after Emma had penciled the dates into Daniel's calendar, the first shoot took her to a pottery workshop. Priya had agreed to cover the agency's calls that morning. Emma sent her the final handover sheet from the train, then put her work phone on silent. She tucked Nadia's business card into the camera case in case she needed to find it quickly.
+On Friday, Emma stayed at her desk through lunch. She had found a better example for the application: a customer had ordered twice as much stock as the warehouse could send, and she had called the customer before anyone could promise a date. The first draft made it sound as though she had solved the problem alone. She put the warehouse supervisor's name back in. Then she submitted the form.
 
-The studio had booked six people for the morning, twenty minutes each. When Emma arrived, the owner, Ruth, was lifting a tray of bowls onto a shelf. She pointed to a corner where an assistant had already set up a backdrop and a stool. The light there was even, but the first portrait subject, a potter named June, looked over her shoulder at the wheel by the window.
+Across the aisle, Paul took a sandwich out of a paper bag. He waved the bag at her to ask if she wanted half. She could smell mustard from where she sat. She took the half with the smaller crust and asked how his application was going.
 
-“Would you rather sit there?” Emma asked.
+“I sent it at eleven,” he said. “Then I found a spelling mistake.”
 
-“Am I allowed to keep working?”
+“Where?”
 
-The brief called for a portrait of each person at work. Emma had assumed that meant a pose with a tool in hand. She looked at the clean stool and then at June's apron, which was already streaked with clay.
+“In my own address.”
 
-“Please do,” she said.
+They both laughed. When Priya came past, Paul folded the bag twice and put it into his drawer. Emma almost told him that her address was about to change anyway, but he was already asking Priya how many people had applied.
 
-She moved the tripod toward the window. There was enough daylight to leave the lamp switched off. The workshop was quiet enough for Emma to hear the wheel turning. June leaned forward and steadied the rim of a bowl with two fingers. Emma waited until she lifted her eyes. The first exposure was too dark, so Emma adjusted the camera and waited again.
+At four twenty, a message from Daniel appeared. *Can you come down for a minute?* Emma put on her coat. She had expected to have this conversation after work, with the pressure of the day behind them. Outside, the office clock was still visible through the glass.
 
-“Do you want my hands in it?” June asked.
+Daniel had walked to the bus shelter. He sat at the far end, away from a puddle in the middle of the bench. She sat on the other side.
 
-“Yes. Can I come a little closer?”
+“I accepted it,” he said. “A year. They sent the letter ten minutes ago.”
 
-June nodded. Emma crouched beside the wheel. The second photograph showed June's face and both hands. In the background, two shelves were out of focus, but the flecks of dry clay on her sleeve were sharp. Emma showed her the preview. June pointed at the bowl.
+“Did you ask if you could come back after the year?”
 
-“That'll be smaller by the time it comes out of the kiln.”
+“I did. They said we’d review it in ten months. They wouldn’t promise a job here.”
 
-“Then this is how it looks today,” Emma said.
+Emma drew her folder closer against her knees. She had been picturing a date when she could put the spare key into his hand. She could still do it. It would mean something different now.
 
-At nine, the next person arrived. The assistant brought a clipboard with the release forms. June had agreed to be photographed, but she asked where the images would appear. Emma explained that the commission was for the studio's campaign, then checked the approved uses on the form with Nadia by phone. The form covered the campaign website and printed brochure. June read the form and signed it. She asked whether she could also have a copy for her daughter. Emma wrote down the request and promised to check with Nadia before sending anything.
+“Thank you for telling me before the email goes round,” she said.
 
-During a short break, Emma found a message from Priya. The client had asked about the forecast. Priya had explained the smaller order using the handover sheet and had sent the question about pricing to the account manager. Emma typed a reply thanking her, then put the phone away. The assistant was already opening the door for the next appointment.
+Daniel nodded. He started to get up, then sat again. “Can I ask you about Saturday now?”
 
-At the station that afternoon, Emma backed up the files and sent Nadia a contact sheet with one image from each sitting. She kept June's portrait in the middle of the page. It was the only one taken without the backdrop, and it was the first one Nadia asked to see at full size.
+“You can.”
 
-Daniel called just before Emma's train arrived. “How did it go?”
+“Lunch. At twelve thirty. I’ll find somewhere near the station.”
 
-“You know how you folded the table so I could only see the first row?”
+She had taken a Saturday shift for a colleague who needed to take his daughter to the dentist. The colleague had found someone else for the afternoon, but Emma would not be off until eleven. She told Daniel she could catch the eleven forty and get in at twelve twenty-three if the train ran on time.
 
-“Did you have to do that with the brief?”
+“What if it doesn’t?”
 
-“A little. I kept the part that said ‘at work.’”
+“Then I’ll call. I’m not booking two trains just to make sure I can keep one promise.”
 
-Over the phone, she could hear him setting a cup on the table.
+A bus drew up. Daniel stood to let an elderly passenger through, and afterward he came back to the side of the bench where Emma was sitting. He did not ask what she thought of his decision again. Instead, he asked where she wanted to go after lunch.
 
-“How's the bridge?” she asked.
+“The street you looked up,” she said. “I want to know what you’ll see when you go out for bread.”
 
-“Still crooked,” he said. “I thought I'd leave you something to do.”
+Back upstairs, the official announcement was waiting in her inbox. It gave Daniel's new title and a start date three weeks away. Under it was an acknowledgment of her own application. Emma opened that one first. The interview was on Tuesday morning. The acknowledgment asked her to bring a printed copy of the application. For once she was glad she had saved the final draft. She marked it in her diary, then bought a single train ticket for Saturday and put the confirmation in her coat pocket.
 
 ## 02. Chinese Translation
 
-艾玛把拍摄日期用铅笔写进丹尼尔家的日历，已经是五周前那顿早餐的事了。第一场拍摄把她带到一家陶艺工坊。普丽娅答应在这天上午代接公司的电话。艾玛在火车上把最终版交接单发给她，然后把工作手机调成静音。她把娜迪娅的名片塞进相机包，以备需要时能马上找到。
+周五午休，艾玛没离开座位。她给申请表找到了一个更合适的例子：有位客户订的货是仓库能发出的两倍，她赶在有人许下交期之前先打了电话。初稿读起来像是她一个人解决的。她把仓库主管的名字添回去，交了表。
 
-工作室为这天上午约了六个人，每人二十分钟。艾玛到的时候，工坊老板露丝正把一托盘碗搬上架子，随后指了指角落。助手已经在那里布置好背景布和凳子。那里的光线很均匀，可第一位拍摄对象、陶艺师琼，却回头看着窗边的拉坯机。
+过道另一边，保罗从纸袋里摸出三明治，举起袋子问她要不要一半。艾玛隔着过道就闻见了芥末味。她拿了面包边较窄的那半块，问他的申请怎么样了。
 
-“你想坐那儿吗？”艾玛问。
+“十一点交了。”他说，“交完才发现拼错了一个词。”
 
-“我能一边做手上的活儿吗？”
+“哪儿？”
 
-任务说明要求拍下每个人工作时的肖像。艾玛原以为，那就是拿着工具摆个姿势。她看了看干净的凳子，又看了看琼已经沾上道道泥痕的围裙。
+“我自己的地址。”
 
-“当然。”她说。
+两个人都笑了。普丽娅走过来时，保罗把袋子折了两道，塞进抽屉。艾玛差一点就跟他说自己的地址反正也要换了，他已经在问普丽娅有几个人交了申请。
 
-她把三脚架移到窗边。日光足够，不用开灯。工坊很安静，艾玛听得见拉坯机转动的声音。琼身子前倾，用两根手指稳住碗沿。艾玛等她抬眼才按下快门。第一张曝光偏暗，艾玛调整了相机，又等了一次。
+四点二十，丹尼尔发来一条消息：「能下来一分钟吗？」艾玛穿上外套。她以为这番话要等到下班才说，那时一天的事都过去了。走到外面，还能隔着玻璃看见办公室的钟。
 
-“手也要拍进去吗？”琼问。
+丹尼尔走到了公交站棚，坐在长椅最远的一端，避开中间的一滩水。她在另一端坐下。
 
-“要。我能再靠近一点吗？”
+“我答应了。”他说，“一年。十分钟前发来的任命书。”
 
-琼点点头。艾玛在拉坯机旁蹲下。第二张拍进了琼的脸和双手。后面的两排架子虚化了，但她袖子上干泥的斑点拍得很清楚。艾玛给她看了预览图。琼指了指碗。
+“你问过一年后能不能回来吗？”
 
-“等从窑里拿出来，就比现在小了。”
+“问过。他们说第十个月再谈。这里的岗位没法保证。”
 
-“那这张就记下它今天的样子。”艾玛说。
+艾玛把文件夹往膝头收了收。她一直在想，哪天能把备用钥匙放到他手心里。现在也还是能给。只是意思变了。
 
-九点，下一位到了。助手拿来夹着授权表的写字板。琼已同意拍摄，但她想知道照片会用在哪儿。艾玛解释说，这是工作室委托拍摄的宣传项目，随后打电话和娜迪娅核对表上获准的用途。表上写的是宣传网站和印刷宣传册。琼看过表格后签了字，又问能不能也给她一份，好送给女儿。艾玛记下请求，答应发照片前先向娜迪娅确认。
+“谢谢你在群发邮件之前告诉我。”她说。
 
-短暂休息时，艾玛看到了普丽娅的消息。客户问起预测数字，普丽娅用交接单解释了订单缩减的情况，把价格问题转给了客户经理。艾玛回消息道了谢，把手机收了起来。助手已经开门迎接下一位预约的拍摄对象。
+丹尼尔点点头。他已经要站起来，又坐了回去。“现在能问你周六的事了吗？”
 
-当天下午，艾玛在车站备份了文件，把每场拍摄各挑一张，汇成缩略图样张发给娜迪娅。她把琼的那张放在页面中间。那是唯一一张没用背景布拍的照片，也是娜迪娅第一张想看原尺寸的照片。
+“能。”
 
-艾玛的火车快进站时，丹尼尔打来了电话。“拍得怎么样？”
+“十二点半吃午饭。我在车站旁边找一家。”
 
-“你还记得上次折起表格，只让我看第一行吗？”
+同事要带女儿去看牙，艾玛替他接了周六的班。下午同事已找到人替，她却得到十一点才能走。她告诉丹尼尔，可以坐十一点四十那班车，准点的话十二点二十三分到。
 
-“你也把任务说明折起来了？”
+“要是不准点呢？”
 
-“有一点吧。我留下了写着‘工作时’的那一条。”
+“那我就给你打电话。我不会为了赴一个约买两班车的票。”
 
-隔着电话，她听见他把杯子搁在桌上。
+一辆公交车靠站。丹尼尔站起来给一位年长的乘客让路，再回来时，坐到了艾玛这一端。他没再追问她怎么看自己的决定，只问午饭后她想去哪儿。
 
-“那座桥怎么样了？”她问。
+“你查过的那条街。”她说，“我想看看，你以后出门买面包会经过什么地方。”
 
-“还歪着呢，”他说，“我想给你留点事做。”
+回到楼上，正式通知已经到了。上面写着丹尼尔的新职务，三周后到任。下面是她自己的申请回执。艾玛先点开了那封。面试是周二上午。回执请她带一份打印的申请表。她头一回庆幸自己还留着定稿。她在记事本上标了时间，买了一张周六的单程车票，把确认单放进外套口袋。
 
 ## 03. New Vocabulary
 
-前 23 词出自正文（含词形变化），后 22 词补充拍摄器材、文件交付和图像使用场景。
+本节保留本章的重点词表，正文场景词另见搭配与复习。
 
 | No. | Word | IPA | POS | 中文 |
 |---|---|---|---|---|
@@ -198,119 +198,96 @@ Over the phone, she could hear him setting a cup on the table.
 
 ## 05. Vocabulary Review
 
-括号内为词条首次纳入重点词表的章节。
-
-| 正文指定复习词 | 原文复现 |
+| 正文复习词 | 原文复现 |
 |---|---|
-| calendar（第 13 章） | Daniel's calendar |
-| shoot（第 12 章） | the first shoot |
-| handover（第 14 章） | the final handover sheet |
-| portrait（第 12 章） | the first portrait subject |
-| adjust（第 4 章） | Emma adjusted the camera |
-| brochure（第 12 章） | printed brochure |
-| forecast（第 6 章） | asked about the forecast |
-| appointment（第 1 章） | the next appointment |
-| commission（第 12 章） | the commission was for |
+| review（第 1 章） | review |
+| colleague（第 1 章） | colleague |
+| shift（第 5 章） | shift |
+| warehouse（第 5 章） | warehouse |
+| supervisor（第 5 章） | supervisor |
+| inbox（第 7 章） | inbox |
+| acknowledgment（第 7 章） | acknowledgment |
+| draft（第 7 章） | draft |
+| copy（第 7 章） | copy |
+| passenger（第 8 章） | passenger |
+| drawer（第 9 章） | drawer |
+| spare（第 9 章） | spare |
+| confirmation（第 9 章） | confirmation |
+| spelling（第 12 章） | spelling |
+| booking（第 13 章） | booking |
+| round（第 13 章） | round |
+| title（第 14 章） | title |
 
-正文指定复习 9 词，下表补充复习 16 词。
-
-| 补充词与来源 | 复习句 | 中文 |
-|---|---|---|
-| deadline（第 2 章）、deliverable（第 13 章）、confirm（第 6 章）、selection（第 13 章） | Confirm the final selection for each deliverable before the deadline. | 截止前确认每项交付成果的最终选片。 |
-| attachment（第 7 章）、resolution（第 12 章）、format（第 7 章）、accessible（第 7 章） | Check the resolution and format, and make sure the attachment is accessible. | 核对分辨率和格式，并确保附件可以打开。 |
-| consent（第 12 章）、permission（第 7 章）、usage（第 13 章）、credit（第 13 章） | Obtain written consent for the portrait, check permission for the intended usage, and include a photo credit. | 取得肖像使用的书面同意，核对预定用途是否获准，并注明摄影者。 |
-| invoice（第 13 章）、itemize（第 13 章）、reimburse（第 10 章）、fare（第 8 章） | Itemize every train fare on the invoice so we can reimburse you. | 在发票上逐项列明车费，以便报销。 |
+| 补充复习词 | Example |
+|---|---|
+| appointment（第 1 章） | Confirm your appointment by email. |
+| deadline（第 2 章） | The deadline is on Friday. |
+| confirm（第 6 章） | Could you confirm the date? |
+| deposit（第 10 章） | The deposit is due next week. |
+| landlord（第 12 章） | The landlord has issued two keys. |
+| tenant（第 12 章） | The tenant signed the lease. |
+| lease（第 12 章） | The lease starts on Monday. |
+| receipt（第 3 章） | Please retain the payment receipt. |
 
 ## 06. Collocations
 
-| Expression | 中文 |
+| Collocation | 中文 |
 |---|---|
-| a pottery workshop | 陶艺工坊 |
-| put a phone on silent | 把手机调成静音 |
-| set up a backdrop | 布置背景布 |
-| sit on a stool | 坐在凳子上 |
-| choose a natural pose | 选一个自然的姿势 |
-| work at the wheel | 在拉坯机旁工作 |
-| be streaked with clay | 沾上道道泥痕 |
-| steady the rim | 稳住口沿 |
-| mount a camera on a tripod | 把相机装上三脚架 |
-| shoot in natural daylight | 在自然日光下拍摄 |
-| adjust the exposure | 调整曝光 |
-| keep the face in focus | 让脸部保持清晰 |
-| show the subject a preview | 给拍摄对象看预览 |
-| fire a bowl in a kiln | 在窑里烧制陶碗 |
-| sign a release form | 签署授权表 |
-| check the approved uses | 核对获准的使用范围 |
-| make a contact sheet | 制作缩略图样张 |
-| back up the original files | 备份原始文件 |
-| view an image at full size | 按原尺寸查看图像 |
-| pack a portable light | 装上一盏便携灯 |
-| attach a diffuser | 装上柔光器 |
-| read the image metadata | 读取图像元数据 |
-| retouch the background | 修整背景 |
-| save an export preset | 保存导出预设 |
-| retain a signed copy | 保留签字件 |
+| submit an application | 提交申请 |
+| meet the deadline | 赶上截止时间 |
+| give an example | 举一个例子 |
+| promise a delivery date | 承诺交期 |
+| check the available stock | 核对现货 |
+| share the credit | 分享功劳 |
+| find a spelling mistake | 发现拼写错误 |
+| accept an appointment | 接受任命 |
+| confirm the start date | 确认到任日期 |
+| give advance notice | 提前通知 |
+| cover a shift | 替班 |
+| run on time | 准点运行 |
+| catch a train | 赶火车 |
+| acknowledge receipt | 确认收到 |
+| bring a printed copy | 携带打印件 |
 
 ## 07. Word Families
 
-| 基础词 | 相关形式 | 常见用法 |
-|---|---|---|
-| assist | assistant, assistance | assist with setup / a studio assistant / ask for assistance |
-| pose | poses, posed | choose a pose / several poses / a posed portrait |
-| steady | steadied, steadily | steady the camera / steadied the bowl / turn steadily |
-| expose | exposure, overexposed | expose the sensor to light / adjust the exposure / an overexposed frame |
-| crouch | crouched, crouching | crouch by the wheel / crouched beside a shelf / a crouching figure |
-| sharp | sharpen, sharpness | sharp details / sharpen the image / check sharpness |
-| preview | previews, previewed | show a preview / send two previews / previewed the image |
-| focus | focused, autofocus | in focus / a focused image / switch to autofocus |
-| diffuse | diffuser, diffusion | diffuse the light / attach a diffuser / light diffusion |
-| charge | charger, rechargeable | charge a battery / a camera charger / rechargeable batteries |
-| store | storage, stored | store the files / free up storage / stored locally |
-| archive | archived, archival | archive the originals / archived images / archival storage |
-| publish | publication, publisher | publish a portrait / a publication date / contact the publisher |
-| restrict | restricted, restriction | restrict distribution / restricted access / a usage restriction |
-| attribute | attribution, attributed | attribute the photo to Emma / provide attribution / correctly attributed |
+| Word Family | 中文 |
+|---|---|
+| apply → application → applicant | 申请；申请人 |
+| appoint → appointment | 任命；任命或预约 |
+| decide → decision | 决定 |
+| confirm → confirmation | 确认 |
+| assess → assessment | 评估；考核 |
 
 ## 08. Confusing Words
 
-| 对比 | 用法与例句 |
+| Words | 用法区别 |
 |---|---|
-| backdrop / background | **backdrop** 常指特意布置的背景布或背景板。**background** 指画面中主体后面的部分，也可以是现场自然形成的。*Set up a backdrop.* / *The shelves are in the background.* |
-| exposure / focus | **exposure** 指曝光，影响图像的明暗。**focus** 指对焦状态，影响物体是否拍得清楚。*Adjust the exposure.* / *Keep her eyes in focus.* |
-| preview / original | **preview** 指用于快速查看的预览。**original** 可以指未作改动的原始照片文件。*Send me a preview.* / *Keep a copy of the original.* |
-| contact sheet / portfolio | **contact sheet** 把一组照片排在同一页上，便于挑选。**portfolio** 用于展示摄影师的代表作品。*Choose a frame from the contact sheet.* / *Send a link to your portfolio.* |
-| consent / attribution | **consent** 指某人同意相关行为。**attribution** 指标明创作者或来源。*Obtain consent to display the image.* / *Include attribution beneath it.* |
+| apply / accept | apply for a position 是申请岗位，accept an offer 是接受邀约。 |
+| by / until | by 指最迟时间，until 指动作或状态持续到某时。 |
+| fare / fee | fare 常指交通票价，fee 常指服务费用。 |
 
 ## 09. Grammar Focus
 
-### enough + 名词 + to do
+### where 引导间接问句
 
-*There was enough daylight to leave the lamp switched off.* **enough daylight** 表示日光达到所需程度，**to leave …** 说明这一条件允许做什么。拓展：*We have enough storage to keep the original files.*（存储空间足以保留原始文件。）
+*He asked where she wanted to go after lunch.* *where* 引导间接问句，从句采用陈述语序。
 
-### wait until + 从句
-
-*Emma waited until she lifted her eyes.* **until** 标出等待的终点。这里 **she** 指琼。拓展：*Please wait until the photographer has checked the preview.*（请等摄影师看过预览。）
-
-### would rather + 动词原形
-
-*Would you rather sit there?* **would rather** 表示更愿意怎么做，后接 **sit** 这类动词原形。拓展：*Would you rather use daylight or set up a lamp?*（你更愿意用日光，还是架一盏灯？）
+- *Show me how to submit the form.* 请告诉我怎样提交表格。
 
 ## 10. Business Dialogue
 
 | Speaker | English | 中文 |
 |---|---|---|
-| Photographer | May I take your portrait while you work? | 我可以在您工作时给您拍张肖像吗？ |
-| Potter | Yes. Where will the photograph appear? | 可以。照片会用在哪儿？ |
-| Photographer | This form lists the campaign website and the printed brochure. | 这张表上列的是宣传网站和印刷宣传册。 |
-| Potter | Could I have a copy for my family? | 能给我一份留给家里人吗？ |
-| Photographer | I'll check with the producer before sending a copy. Would you like to see a preview now? | 我发照片前先向制作人确认。您现在想看看预览吗？ |
-| Potter | Yes, please. I'd like to see whether the bowl is in the frame. | 好的。我想看看有没有把那只碗拍进去。 |
+| Emma | Has my application been received? | 我的申请收到了吗？ |
+| Priya | Yes. Your interview is on Tuesday morning. | 收到了。面试在周二上午。 |
+| Emma | Do I need to bring any documents? | 需要带什么文件吗？ |
+| Priya | Please bring a printed copy of the application. | 请带一份打印好的申请表。 |
 
 ## 11. Study Checklist
 
-- 不看译文，说明艾玛为什么改到窗边拍摄，以及陶艺师琼提出了什么请求。
-- 用 **backdrop**、**exposure** 和 **preview** 写三句现场拍摄指令。
-- 分别用 **enough … to** 和 **wait until** 说出一个允许拍摄的条件和一个需要等待的动作。
-- 完成[本章练习](../exercises/chapter-15-quiz.md)，再核对[答案与逐题解析](../answers/answer-key.md#chapter-15)。
+- 用英文复述两人的决定和各自的截止时间。
+- 从本章挑三个搭配写一条工作消息。
+- 完成[本章练习](../exercises/chapter-15-quiz.md)。
 
 [← 上一章](chapter-14.md) · [章节目录](../README.zh-CN.md#章节) · [本章练习](../exercises/chapter-15-quiz.md) · [本章答案](../answers/answer-key.md#chapter-15) · [词汇索引](../vocabulary/vocabulary-index.md) · [学习进度](../study/progress.md) · [下一章 →](chapter-16.md)
