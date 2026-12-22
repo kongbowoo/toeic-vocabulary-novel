@@ -4,127 +4,121 @@
 
 ## Part 5 — Incomplete Sentences (Questions 1–8)
 
-**1. The travel dates are still ____ and may change after the client responds.**
+**1. Anyone on the team is eligible to ___ for the position.**
 
-- A. tentatively
-- B. certain
-- C. tentative
-- D. fixed
+- A. apply
+- B. applies
+- C. applicant
+- D. applied
 
-**2. Please ____ the delivery date in the revised proposal.**
-
-- A. specify
-- B. specific
-- C. specification
-- D. specified
-
-**3. The studio will ____ you for the train fare once it receives the receipt.**
-
-- A. reserve
-- B. rehearse
-- C. select
-- D. reimburse
-
-**4. Emma can take the assignment ____ the studio confirms the travel arrangements first.**
+**2. The criteria will be available ___ the end of the day.**
 
 - A. during
-- B. provided that
-- C. as a result of
-- D. even though
+- B. by
+- C. since
+- D. across
 
-**5. The producer asked the photographer ____ an itemized invoice.**
+**3. The larger room had already ___ reserved for recruitment.**
 
-- A. submit
-- B. submitted
-- C. submits
-- D. to submit
+- A. be
+- B. being
+- C. been
+- D. was
 
-**6. A scheduling ____ prevents the photographer from working on Friday.**
+**4. Paul asked Emma ___ the application form.**
 
-- A. conflict
-- B. credit
-- C. invoice
-- D. receipt
+- A. where download
+- B. where to download
+- C. to where download
+- D. where downloading
 
-**7. The studio quoted one total price for all three shoots, regardless of the hours worked. This is a ____ rate.**
+**5. The local office will keep only one ___ position.**
 
-- A. hourly
-- B. tentative
-- C. flat
-- D. billable
+- A. coordinate
+- B. coordinated
+- C. coordination
+- D. coordinator
 
-**8. The edited files are ____ by noon on Wednesday.**
+**6. No appointments have been ___ yet.**
 
-- A. awake
-- B. flat
-- C. extra
-- D. due
+- A. confirm
+- B. confirmed
+- C. confirms
+- D. confirmation
+
+**7. Emma put both rings in the ___ pocket.**
+
+- A. yet
+- B. due
+- C. same
+- D. such as
+
+**8. Employees should review the criteria before ___ an application.**
+
+- A. submitting
+- B. submit
+- C. submitted
+- D. submits
 
 ## Part 6 — Text Completion (Questions 9–12)
 
-**Subject:** Sunday shoot and travel arrangements
+**Internal email**
 
-The updated **(1) ____** is attached. It shows both train times and the hotel address. We will pay the hotel directly and **(2) ____** you for the train fare after you send us the receipt.
+The reorganization takes effect (9) ___ on the first of next month. Current team members are invited to apply (10) ___ the local coordinator role. Please (11) ___ the completed form to your email. (12) ___
 
-The quoted fee covers twelve edited portraits and one **(3) ____** of edits. **(4) ____**
+**9. Choose the best option for blank (9).**
 
-**9. Blank 1**
+- A. another
+- B. during
+- C. beginning
+- D. six
 
-- A. calendar
-- B. itinerary
-- C. selection
-- D. rehearsal
+**10. Choose the best option for blank (10).**
 
-**10. Blank 2**
+- A. in
+- B. for
+- C. by
+- D. through
 
-- A. itemize
-- B. overlap
-- C. reimburse
-- D. rehearse
+**11. Choose the best option for blank (11).**
 
-**11. Blank 3**
+- A. attach
+- B. attaches
+- C. attaching
+- D. attached
 
-- A. round
-- B. rate
-- C. weekday
-- D. arrangement
+**12. Choose the best sentence for blank (12).**
 
-**12. Blank 4**
-
-- A. The library is open until eight.
-- B. My train arrived early last week.
-- C. No photography is permitted here.
-- D. Please confirm whether Sunday still works for you.
+- A. The spare keys are at reception.
+- B. The train leaves from platform six.
+- C. The bakery will close early today.
+- D. Shortlisted candidates will be contacted by email.
 
 ## Part 7 — Reading Comprehension (Questions 13–15)
 
-**Email thread — Riverside Portraits**
+**Staff notice**
 
-**Nadia · Monday, 9:00 a.m.** Could you deliver three additional portraits? The original proposal lists twelve, due Wednesday at noon.
+One coordinator position will remain in the local office. The selection process includes a written assessment and an interview. Priya will post the criteria by the end of today. The northern office will take over half of the current accounts next month.
 
-**Emma · Monday, 9:40 a.m.** I can add three for an extra $90. With that change I would need until Thursday at noon to deliver all fifteen.
+**13. How many coordinator positions will remain locally?**
 
-**Nadia · Monday, 10:15 a.m.** The added cost hasn't been approved, so let's keep the original twelve and the original Wednesday deadline.
+- A. One.
+- B. Two.
+- C. Six.
+- D. Eleven.
 
-**13. Which additional deliverable was requested in the first message?**
+**14. What is included in the hiring process?**
 
-- A. A second round of edits
-- B. A photograph of the station
-- C. Three extra portraits
-- D. A printed invoice
+- A. A demonstration only.
+- B. A written assessment and an interview.
+- C. An automatic transfer.
+- D. A salary review only.
 
-**14. What does the photographer say about the added work?**
+**15. When will the criteria be posted?**
 
-- A. It would increase the cost.
-- B. It would require a different location.
-- C. It would delay the first shoot by a week.
-- D. It would be included in the original rate.
+- A. Next month.
+- B. After the final interview.
+- C. By the end of today.
+- D. After the transfer starts.
 
-**15. When are the finally agreed files due?**
-
-- A. Monday at noon
-- B. Wednesday at noon
-- C. Thursday at noon
-- D. Thursday at five
-
-[答案与解析](../answers/answer-key.md#chapter-13)
+[返回本章](../chapters/chapter-13.md) · [查看答案](../answers/answer-key.md#chapter-13)

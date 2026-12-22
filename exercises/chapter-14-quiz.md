@@ -4,126 +4,121 @@
 
 ## Part 5 — Incomplete Sentences (Questions 1–8)
 
-**1. The revised forecast appears on the third ____ of the presentation.**
+**1. The position requires a commitment ___ at least one year.**
 
-- A. slide
-- B. bin
-- C. marker
-- D. excerpt
+- A. on
+- B. of
+- C. as
+- D. by
 
-**2. Please tell me which figures ____ without approval.**
+**2. The meeting is scheduled to last ___ noon.**
 
-- A. can we change
-- B. we can change
-- C. can change we
-- D. we can changing
+- A. despite
+- B. along
+- C. until
+- D. within of
 
-**3. The first order was reduced, but the two other orders remained ____.**
+**3. Daniel has not ___ the offer yet.**
 
-- A. unchanged
-- B. unchangingly
-- C. change
-- D. changes
+- A. accepted
+- B. accepts
+- C. acceptance
+- D. accepting
 
-**4. If the client requests a discount, ____ the request to the account manager for a decision.**
+**4. Emma wanted to finish her application before ___ a plan for Saturday.**
 
-- A. annotate
-- B. summarize
-- C. escalate
-- D. facilitate
+- A. agree
+- B. agreed
+- C. agreeing
+- D. agrees
 
-**5. The figures on the screen are too small to be ____ from the back row.**
+**5. He offered ___ her at the station.**
 
-- A. legibility
-- B. legibly
-- C. illegible
-- D. legible
+- A. meet
+- B. meeting
+- C. met
+- D. to meet
 
-**6. The team enlarged the table ____ everyone could see the new total.**
+**6. The cheaper fare is available only when tickets are booked ___.**
 
-- A. even if
-- B. so that
-- C. unless
-- D. before
+- A. in advance
+- B. on behalf
+- C. in person of
+- D. by accident of
 
-**7. When judging this week's figures, use last week's final total as the ____.**
+**7. The company asked whether Daniel ___ relocate for a year.**
 
-- A. projector
-- B. attendee
-- C. appendix
-- D. baseline
+- A. must to
+- B. can to
+- C. could
+- D. could to
 
-**8. Priya had been about to ____ the handover sheet when the figures changed.**
+**8. Please let me know ___ you receive the decision.**
 
-- A. sending
-- B. sent
-- C. send
-- D. sends
+- A. although of
+- B. as soon as
+- C. since of
+- D. because to
 
 ## Part 6 — Text Completion (Questions 9–12)
 
-**Subject:** Tuesday morning handover
+**Message from the northern manager**
 
-Thank you for arranging **(1) ____** while I am away on Tuesday morning. Priya will take client calls from nine until noon.
+The meeting starts (9) ___ nine. It will (10) ___ until noon. Let me know (11) ___ the train is delayed. (12) ___
 
-If a customer asks for a change to the price, please **(2) ____** the request to the account manager for approval. The full order table is in the **(3) ____** at the end of the handover document. **(4) ____**
+**9. Choose the best option for blank (9).**
 
-**9. Blank 1**
+- A. at
+- B. into
+- C. with
+- D. despite
 
-- A. coverage
-- B. variance
-- C. percentage
-- D. visual
+**10. Choose the best option for blank (10).**
 
-**10. Blank 2**
+- A. lasted
+- B. lasts
+- C. last
+- D. lasting
 
-- A. facilitate
-- B. annotate
-- C. escalate
-- D. occupy
+**11. Choose the best option for blank (11).**
 
-**11. Blank 3**
+- A. therefore
+- B. unless
+- C. beside
+- D. if
 
-- A. marker
-- B. appendix
-- C. whiteboard
-- D. participant
+**12. Choose the best sentence for blank (12).**
 
-**12. Blank 4**
-
-- A. We bought a new projector in June.
-- B. The gallery closes at six.
-- C. The total will never change again.
-- D. Please let me know if any part of the handover is unclear.
+- A. The rent is payable on Friday.
+- B. I can meet you at the station entrance.
+- C. I bought two chairs yesterday.
+- D. We have canceled all future transfers.
 
 ## Part 7 — Reading Comprehension (Questions 13–15)
 
-**Thursday morning handover — Retail account**
+**Saturday itinerary**
 
-- **9:00 a.m. client call:** Priya. Daniel is the backup if Priya cannot answer.
-- **Order forecast:** Quote the revised total of 108 orders. The previous total of 120 is shown in the appendix for comparison only.
-- **Pricing:** Send any request for a lower price to the account manager and wait for written approval before making any change.
-- **Next internal review:** Thursday at 2:00 p.m.
+Daniel’s train leaves at 6:30 a.m. The northern team meeting runs until noon. Daniel is available to meet Emma afterward. Lunch remains unconfirmed because Emma wants to submit a job application first.
 
-**13. Who should take the first client call on Thursday morning?**
+**13. When does the train leave?**
 
-- A. Emma
-- B. Daniel
-- C. The account manager
-- D. Priya
+- A. At noon.
+- B. At six thirty.
+- C. At seven thirty.
+- D. At nine.
 
-**14. Which total should staff quote to the client?**
+**14. When is Daniel free to meet Emma?**
 
-- A. 120 orders
-- B. 108 orders
-- C. 12 orders
-- D. No figures should be shared
+- A. After noon.
+- B. Before boarding.
+- C. During the team meeting.
+- D. After seven in the evening only.
 
-**15. What should staff do if the client asks for a lower price?**
+**15. Why has Emma left lunch unconfirmed?**
 
-- A. Refer the request for approval.
-- B. Apply the discount immediately.
-- C. Add the discount to the forecast.
-- D. Ask Priya to approve it herself.
+- A. She dislikes the venue.
+- B. She is waiting for the furniture.
+- C. She needs to submit an application first.
+- D. She has booked an earlier train.
 
-[答案与解析](../answers/answer-key.md#chapter-14)
+[返回本章](../chapters/chapter-14.md) · [查看答案](../answers/answer-key.md#chapter-14)

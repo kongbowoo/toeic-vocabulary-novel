@@ -1,114 +1,98 @@
-# Chapter 13 — The Days in Pencil
+# Chapter 13 — One Desk Left
 
-![Emma considers Nadia's photography proposal while Daniel sits nearby with coffee](../assets/images/chapter-13.jpg)
+![Priya announces the office consolidation as Emma studies the agenda](../assets/images/chapter-13.jpg)
 
 ## 01. Story
 
-By the following Sunday, Nadia had reviewed Emma's portfolio and sent a proposal. Three mornings of portrait work, three towns, six people at each location. The studio would handle the bookings. Emma would be responsible for the photographs and the editing. The first shoot was five weeks away.
+Priya had booked the small meeting room, the one with six chairs. At nine, eleven people stood outside it. She counted them, went to find the key to the training room and came back with a stack of agendas instead. The training room, she said, had already been given to recruitment. They brought in two chairs from the corridor. Three people still had to stand.
 
-Emma brought her laptop to Daniel's apartment. While he made coffee, she read the brief again. The first two dates were weekdays. She could request leave from the agency once she knew whether her team could cover. The last date was a Sunday.
+The northern office would take over half the accounts on the first of the following month. The local office would keep one coordinator. Anyone on the team could apply. Priya said there would be a written assessment and an interview, and that she would publish the criteria before the end of the day.
 
-“Is that the one you told me to keep free?” Daniel asked.
+“Do we have to apply for the jobs we’re already doing?” Paul asked.
 
-“I told you to keep today free.”
+“For this one, yes.”
 
-“Good. I did that.”
+He lifted his agenda, then let it hang at his side. He had been handling the same accounts for nine years. Last winter he had covered Emma’s calls for a week when her voice went. She remembered giving him a box of tea when she came back. He had put it in a drawer, unopened, because he already had a box in there.
 
-She turned the screen toward him. The itinerary showed a train leaving at seven on Saturday evening. The shoot would start at eight the next morning. Nadia had described the dates as tentative, but she wanted a reply by Monday noon so the studio could reserve the accommodation.
+Someone asked who would be going north. Priya said no appointments had been confirmed. Daniel sat near the door, close enough for Emma to see that the name badge on his shirt was upside down. He had put it on in a hurry. She kept looking at it until he caught her eye.
 
-Daniel carried two mugs to the table. “Do you want me to read it?”
+After the meeting, Paul opened the refrigerator in the staff kitchen and took out a sandwich. He did not eat it. He pulled a chair out for Emma and asked if she could show him where to download the application form. She opened the internal site on his phone. When the page came up, he held it closer to the light.
 
-“The dates, yes. Then I need to decide what I can promise.”
+“Are you going to apply?”
 
-He found a note under the itinerary that said the Sunday shoot could be moved to Friday if the workshop owner agreed. Friday, however, was the agency's deadline for a client presentation. Emma could lead the rehearsal on Thursday, but her team still needed her at the presentation itself.
+“Yes,” she said.
 
-“Sunday is the date I can actually offer,” she said. “I just didn't want to be the one to put it in writing.”
+He looked at her. She had nearly added that she hadn’t made up her mind. It would have given him a few easier minutes and her a day of walking past his desk without saying anything.
 
-Daniel set his mug down. He had been keeping Sunday mornings free without thinking about it. If a friend suggested breakfast, he suggested lunch instead. He hadn't told Emma any of this.
+“Then I’d better find my references,” he said.
 
-“I'll miss breakfast,” he said. “Go on Sunday.”
+At lunchtime Emma went to the bank and paid the second part of the deposit. On her way back she collected the keys. The landlord had slipped them onto two plain rings, one for each door. The spare set would be ready on Monday. She thanked him and put both rings in the same pocket. On the walk back they tapped against each other.
 
-Emma took a sip of coffee. “I haven't accepted yet. I want to know what the work will cost me, too.”
+Daniel was at her desk when she returned. He had brought the salary figures she had asked for, including the travel allowance and the date it would end. He put the sheet face down.
 
-They read the proposal from the beginning. The studio had listed a flat rate for the three shoots and twelve edited portraits. A second round of edits would cost extra. The studio would reimburse train fares, but the proposal didn't say whether it would pay for the hotel. It also didn't say when the edited files were due. Emma wrote down two questions, then added a third about who would approve the final selection.
+“Do you have a minute?”
 
-“I could just ask Nadia on the phone,” she said.
+She took him to the stairwell. He told her that the company would pay for one trip home a month during the first three months. After that he would cover the fare himself. He had called his mother the night before and told her he might be coming to live nearer. She had already asked which weekends he could help with the shopping.
 
-“Would you remember all three questions?”
+“You told her before you told me how long you’d be gone.”
 
-“Probably two.” She turned the laptop back toward herself.
+“I told her it was possible.”
 
-She wrote that she was available for the Sunday shoot, provided the studio could confirm the travel arrangements. She asked Nadia to clarify who would pay for the hotel and to specify a delivery date for the edited portraits. For the last question, she wrote that the studio could name one person to approve the selection. She read the message aloud. It sounded like a reply she might have written for a colleague at work.
+“I know. I’m asking when you’ll tell me what you want.”
 
-Before she sent it, she added one sentence: *I'd love to meet the people in your brief.*
+He ran the corner of the sheet along the stair rail. “Thursday. I said Thursday.”
 
-Daniel got up to cut the bread. On the kitchen wall, the bridge photograph was slightly crooked again. He was about to straighten it when Emma reached past him for a pencil. She penciled the three dates into the calendar by the window, then put a small circle around the Sunday before the trip.
+She nodded. They had agreed on a day. She let him have it.
 
-“We can do breakfast then,” she said.
-
-“What about the Sunday you're away?”
-
-“You could send a picture of what you eat.”
-
-Daniel handed her the first slice. “That depends on whether I remember the filter.”
-
-Emma took the bread and pressed Send.
+Back at her desk the application form was still open. The first question asked for an example of a decision she had made without her manager. She began writing about a delayed order, deleted the first sentence, then put it back. At five past six, Paul turned off the light above his desk. Emma called him back to tell him where she had found the criteria. He opened the link on his phone before he put his coat on.
 
 ## 02. Chinese Translation
 
-到了下个周日，娜迪娅已经看过艾玛的作品集，发来了一份项目方案。三个上午拍肖像，去三个镇，每处拍六个人。工作室负责预订，艾玛负责拍摄和修图。第一次拍摄在五周后。
+普丽娅订了那间只有六把椅子的小会议室。九点，门口站了十一个人。她点了人数，去找培训室钥匙，回来时只拿了一摞议程。培训室已经让给招聘组了，她说。他们从走廊搬进两把椅子，还是有三个人得站着。
 
-艾玛带着笔记本电脑来到丹尼尔家。丹尼尔煮咖啡的时候，她又读了一遍任务说明。前两个拍摄日都是工作日。只要确认团队有人能接手，她就可以向公司请假。最后一个拍摄日是周日。
+下个月一号起，北边办公室接手一半客户。本地只留一个协调员岗位，组里的人都可以申请。普丽娅说要笔试和面谈，评选标准今天下班前公布。
 
-“是你让我空出来的那个周日吗？”丹尼尔问。
+“自己干着的活，也得再申请一遍？”保罗问。
 
-“我让你留的是今天。”
+“这个岗位要。”
 
-“那就好。今天我留出来了。”
+他抬了抬手里的议程，又垂下手。这批客户他跟了九年。去年冬天艾玛说不出话，是他替她接了一星期电话。她回来后给了他一盒茶。他没拆，放进抽屉里，因为里头已经有一盒。
 
-她把屏幕转过去给他看。行程表上写着，周六晚上七点有一班火车，拍摄在第二天早上八点开始。娜迪娅说日期暂定，但希望周一中午前得到回复，好让工作室预订住宿。
+有人问谁会去北边。普丽娅说，任命还没有确定。丹尼尔站在门旁，艾玛看得见他衬衫上的工牌戴倒了。他戴得太匆忙。她盯了半天，直到他朝她看过来。
 
-丹尼尔端了两杯咖啡过来。“要我帮你看看吗？”
+散会后，保罗从茶水间的冰箱里拿出一个三明治，没吃。他给艾玛拉出一把椅子，问她能不能教他怎么下载申请表。她用他的手机打开内网。页面出来，他把手机朝灯光举近一点。
 
-“帮我看看日期就行。然后我得想清楚自己能答应什么。”
+“你会申请吗？”
 
-他在行程表下方看到一条备注。只要工坊老板同意，周日的拍摄可以改到周五。可周五是公司向客户做演示的最后期限。艾玛可以在周四带大家彩排，但正式演示时团队还是需要她在场。
+“会。”她说。
 
-“我真正能给的时间是周日。”她说，“我只是不太想亲手把它写进邮件。”
+他看着她。她险些补一句，还没想好。这样保罗眼下能好过几分钟，她却要一整天从他桌边走过去，什么也不说。
 
-丹尼尔放下杯子。他已经习惯了把周日早上留出来。朋友约早餐，他就改约午饭。这些事他都没告诉艾玛。
+“那我得找找推荐人的联系方式。”他说。
 
-“我会想念这顿早餐的。”他说，“你就周日去吧。”
+午休时艾玛去了银行，付清第二笔押金。回来的路上她领了钥匙。房东把两把钥匙分别串在两个素圈上，一扇门一把。备用的周一配好。她道了谢，把两个钥匙圈塞进同一个口袋。走回去时，它们一路轻轻碰响。
 
-艾玛喝了一口咖啡。“我还没答应。我也想知道这份工作得自己花多少钱。”
+她回来时，丹尼尔在她桌边等着。他带了她问过的薪资明细，上面列了交通补贴和补贴什么时候结束。他把纸反扣在桌上。
 
-他们从头读了一遍方案。工作室为三场拍摄和十二张修好的肖像开出了一个固定总价。第二轮修改另收费。火车票可以报销，方案却没说住宿由谁付，也没写修好的文件何时交。艾玛记下两个问题，又补上第三个，谁来确认最终选片。
+“有空吗？”
 
-“我直接给娜迪娅打电话问也行。”她说。
+她带他去楼梯间。丹尼尔说，前三个月公司每月报销一次往返，之后车票要自己买。他昨晚给母亲打电话，说自己也许会搬近一些。母亲已经问，哪几个周末他能帮她买东西。
 
-“你能记得三个都问吗？”
+“你先告诉她了，还没告诉我你打算走多久。”
 
-“大概能记得两个吧。”她把电脑转回自己面前。
+“我说的是有可能。”
 
-她写道，等出行安排确认后，周日的拍摄她可以参加。她请娜迪娅说明住宿费用由谁承担，并明确修好照片的交付日期。最后，她请工作室指定一个人确认最终选片。她把邮件读出声来，听起来像一封平时写给同事的回复。
+“我知道。我是问，你什么时候肯告诉我，你自己想要什么。”
 
-发出去之前，她又加了一句：“我很期待见见任务说明里提到的那些人。”
+他用纸角划过楼梯扶手。“周四。我答应了周四。”
 
-丹尼尔起身切面包。厨房墙上，桥的照片又有点歪了。他正想把它扶正，艾玛从他身旁伸手拿了支铅笔。她在窗边的日历上写下三个拍摄日期，然后把出差前的那个周日圈了起来。
+她点头。日子是说好了的，她就等到那天。
 
-“那天我们可以一起吃早餐。”她说。
-
-“你出差的那个周日呢？”
-
-“你可以拍张早餐照片发给我。”
-
-丹尼尔把第一片面包递给她。“那得看我记不记得放滤纸。”
-
-艾玛接过面包，按下了发送键。
+回到桌前，申请表还开着。第一题请她举例，讲一次自己没请示经理就做过的决定。她写了一笔延期订单，删掉头一句，又写了回来。六点零五分，保罗关了桌上的灯。艾玛叫住他，把评选标准的链接告诉他。他先用手机打开链接，才穿上外套。
 
 ## 03. New Vocabulary
 
-前 26 词出自正文（含词形变化），后 19 词补充项目合作、费用和档期场景。
+本节保留本章的重点词表，正文场景词另见搭配与复习。
 
 | No. | Word | IPA | POS | 中文 |
 |---|---|---|---|---|
@@ -210,121 +194,97 @@ Emma took the bread and pressed Send.
 
 ## 05. Vocabulary Review
 
-括号内为词条首次纳入重点词表的章节。
-
-| 正文指定复习词 | 原文复现 |
+| 正文复习词 | 原文复现 |
 |---|---|
-| portfolio（第 12 章） | Emma's portfolio |
-| shoot（第 12 章） | the first shoot |
-| deadline（第 2 章） | the agency's deadline |
-| portrait（第 12 章） | twelve edited portraits |
-| reimburse（第 10 章） | reimburse train fares |
-| fare（第 8 章） | train fares |
-| approve（第 9 章） | approve the final selection |
-| clarify（第 7 章） | clarify who would pay |
-| colleague（第 1 章） | for a colleague |
+| order（第 3 章） | order |
+| apply（第 3 章） | apply |
+| download（第 7 章） | download |
+| fare（第 8 章） | fare |
+| drawer（第 9 章） | drawer |
+| spare（第 9 章） | spare |
+| unopened（第 10 章） | unopened |
+| deposit（第 10 章） | deposit |
+| landlord（第 12 章） | landlord |
+| badge（第 12 章） | badge |
+| stack（第 12 章） | stack |
+| paid（第 12 章） | paid |
 
-正文指定复习 9 词，下表补充复习 16 词。
-
-| 补充词与来源 | 复习句 | 中文 |
-|---|---|---|
-| assignment（第 2 章）、commission（第 12 章）、studio（第 12 章）、producer（第 12 章） | The studio producer commissioned a set of portraits as part of the new assignment. | 作为新项目的一部分，工作室制作人委托拍摄了一组肖像。 |
-| client（第 3 章）、confirmation（第 9 章）、attachment（第 7 章）、forward（第 7 章） | Please forward the client’s confirmation as an attachment. | 请将客户的确认函作为附件转发。 |
-| draft（第 7 章）、estimate（第 4 章）、deposit（第 10 章）、balance（第 10 章） | Send a draft estimate that lists the deposit and balance. | 发一份列明订金和余款的报价草稿。 |
-| consent（第 12 章）、layout（第 12 章）、caption（第 12 章）、resolution（第 12 章） | Check the caption, layout and image resolution, and ask for consent before using the portrait. | 核对图注、版式和图像分辨率，并在使用肖像前征得同意。 |
+| 补充复习词 | Example |
+|---|---|
+| appointment（第 1 章） | Confirm your appointment by email. |
+| deadline（第 2 章） | The deadline is on Friday. |
+| confirm（第 6 章） | Could you confirm the date? |
+| tenant（第 12 章） | The tenant signed the lease. |
+| lease（第 12 章） | The lease starts on Monday. |
+| receipt（第 3 章） | Please retain the payment receipt. |
+| arrange（第 2 章） | Can we arrange a viewing? |
+| approval（第 4 章） | The new date is awaiting approval. |
+| attachment（第 7 章） | Check the attachment before forwarding it. |
+| budget（第 2 章） | The journey is within our budget. |
+| estimate（第 4 章） | Ask for a written estimate. |
+| contact（第 7 章） | Contact the office before you travel. |
+| valve（第 12 章） | The engineer checked the valve. |
 
 ## 06. Collocations
 
-| Expression | 中文 |
+| Collocation | 中文 |
 |---|---|
-| send a proposal | 发送项目方案 |
-| handle the bookings | 负责预订 |
-| be responsible for editing | 负责修图 |
-| request leave | 请假 |
-| cover for a colleague | 给同事代班 |
-| check the itinerary | 核对行程表 |
-| set a tentative date | 暂定日期 |
-| reserve accommodation | 预订住宿 |
-| give a client presentation | 给客户做演示 |
-| lead a rehearsal | 主持彩排 |
-| accept an assignment | 接下项目 |
-| charge a flat rate | 按固定标准收费 |
-| pay for an extra round of edits | 为额外一轮修改付费 |
-| reimburse train fares | 报销火车票 |
-| approve the final selection | 确认最终选片 |
-| confirm travel arrangements | 确认出行安排 |
-| specify a delivery date | 明确交付日期 |
-| pencil a date into the calendar | 把暂定日期写在日历上 |
-| hire a freelance photographer | 聘请一名自由摄影师 |
-| have a scheduling conflict | 有日程冲突 |
-| define the deliverables | 明确交付成果 |
-| issue an invoice | 开具发票 |
-| incur additional costs | 产生额外费用 |
-| itemize travel costs | 逐项列出出行费用 |
-| authorize extra expenses | 批准额外开支 |
+| hold a staff meeting | 召开员工会议 |
+| book a meeting room | 预约会议室 |
+| take over the accounts | 接管客户业务 |
+| keep a local position | 保留本地岗位 |
+| apply for a position | 申请岗位 |
+| publish the criteria | 公布评选标准 |
+| cover someone’s calls | 代接某人的电话 |
+| download an application form | 下载申请表 |
+| provide references | 提供推荐人信息 |
+| pay the second installment | 支付第二笔款 |
+| collect the keys | 领钥匙 |
+| cover the fare | 承担车费 |
+| meet the deadline | 赶上截止时间 |
+| submit a written assessment | 提交笔试材料 |
+| invite candidates for an interview | 邀请候选人面谈 |
 
 ## 07. Word Families
 
-| 基础词 | 相关形式 | 常见用法 |
-|---|---|---|
-| propose | proposal, proposed | propose a date / send a proposal / the proposed dates |
-| edit | editing, editor | edit a photo / basic editing / a photo editor |
-| responsible | responsibility | be responsible for editing / take responsibility for delivery |
-| reserve | reservation, reserved | reserve a room / a hotel reservation / a reserved seat |
-| accommodate | accommodation | accommodate guests / reserve accommodation |
-| present | presentation, presenter | present a plan / give a presentation / the lead presenter |
-| rehearse | rehearsal | rehearse a talk / hold a rehearsal |
-| accept | acceptance, acceptable | accept an offer / written acceptance / an acceptable rate |
-| select | selection, selective | select a photo / approve the final selection / be selective |
-| arrange | arrangement | arrange travel / travel arrangements |
-| specify | specification, specified | specify a date / meet a specification / the specified date |
-| deliver | delivery, deliverable | deliver the files / arrange delivery / agree on the deliverables |
-| bill | billable, billing | bill for extra time / billable hours / billing details |
-| cancel | canceled, cancellation | cancel a booking / a canceled train / a cancellation notice |
-| authorize | authorization, authorized | authorize extra costs / obtain authorization / authorized expenses |
+| Word Family | 中文 |
+|---|---|
+| apply → application → applicant | 申请；申请人 |
+| appoint → appointment | 任命；任命或预约 |
+| decide → decision | 决定 |
+| confirm → confirmation | 确认 |
+| assess → assessment | 评估；考核 |
 
 ## 08. Confusing Words
 
-| 对比 | 用法与例句 |
+| Words | 用法区别 |
 |---|---|
-| itinerary / calendar | **itinerary** 是某次出行的行程表。**calendar** 用来记录多项约定和日期。*The itinerary lists the trains.* / *Put the shoot on your calendar.* |
-| tentative / confirmed | **tentative** 表示暂定，**confirmed** 表示已经确认。*Friday is tentative.* / *The Sunday booking is confirmed.* |
-| flat rate / hourly rate | **flat rate** 表示对约定范围统一或按固定金额收费。**hourly rate** 明确以每小时为计费单位。*We charge a flat rate for the three shoots.* / *The assistant's hourly rate is $30.* |
-| reimburse / pay | **reimburse** 指补还对方先垫付的钱，常接某人或费用。**pay** 可以直接向商家付款或支付某项费用。*The studio will reimburse me for the fare.* / *The studio will pay the hotel directly.* |
-| delivery / deliverable | **delivery** 指交付过程或时间。**deliverable** 是约定需要交出的具体成果。*Delivery is due on Monday.* / *The main deliverable is a set of twelve edited portraits.* |
+| apply / accept | apply for a position 是申请岗位，accept an offer 是接受邀约。 |
+| by / until | by 指最迟时间，until 指动作或状态持续到某时。 |
+| fare / fee | fare 常指交通票价，fee 常指服务费用。 |
 
 ## 09. Grammar Focus
 
-### once + 一般过去时叙述计划中的先后
+### 疑问词加不定式
 
-*She could request leave from the agency once she knew whether her team could cover.* 叙述采用过去视角，**once she knew** 给出请假之前需要满足的条件。拓展：*He could approve the booking once he knew the total cost.*（一旦知道总费用，他就可以批准预订。）
+*Paul asked if she could show him where to download the application form.* 这里 *where to download* 表示“去哪里下载”。
 
-### provided (that) 引出明确条件
-
-*She wrote that she was available for the Sunday shoot, provided the studio could confirm the travel arrangements.* **provided (that)** 意为“前提是”，适合在商务沟通中标明同意的条件。拓展：*I can take the assignment provided that we agree on a delivery date.*（只要敲定交付日期，我就能接下这个项目。）
-
-### ask + 人 + to do 与间接疑问
-
-*She asked Nadia to clarify who would pay for the hotel and to specify a delivery date for the edited portraits.* **to clarify** 和 **to specify** 并列，说明她提出的两个请求。**who would pay** 里 **who** 作主语。拓展：*I asked the studio to confirm when the first shoot would start.*（我请工作室确认首场拍摄的开始时间。）
+- *Show me how to submit the form.* 请告诉我怎样提交表格。
 
 ## 10. Business Dialogue
 
 | Speaker | English | 中文 |
 |---|---|---|
-| Photographer | Sunday works for me, provided the travel arrangements are confirmed. | 如果出行安排能确认下来，周日对我来说可以。 |
-| Producer | We can book the hotel directly and reimburse your train fares. | 我们可以直接订酒店，并给你报销火车票。 |
-| Photographer | When are the twelve edited portraits due? | 十二张修好的肖像何时交付？ |
-| Producer | Please send them by Wednesday after the last shoot. | 请在最后一次拍摄结束后的周三前发给我们。 |
-| Photographer | Who will approve the final selection? | 最终由谁确认选片？ |
-| Producer | I'll approve it. I'll update the proposal with the dates and travel costs. | 由我确认。我会把日期和出行费用更新到方案里。 |
+| Priya | Anyone on the team can apply for the role. | 组里所有人都可以申请。 |
+| Emma | When will the criteria be available? | 什么时候能看到评选标准？ |
+| Priya | I’ll post them before the end of the day. | 我今天下班前发布。 |
+| Paul | Is there a written assessment? | 有笔试吗？ |
+| Priya | Yes. There will also be an interview. | 有，还会安排面谈。 |
 
 ## 11. Study Checklist
 
-- 不看译文，说明艾玛为什么只能为最后一场拍摄提出周日，以及她在接受项目前需要问清什么。
-- 用 **tentative**、**reimburse** 和 **due** 写三句档期确认邮件。
-- 用 **provided that** 写一句附条件同意的回复。
-- 完成[本章练习](../exercises/chapter-13-quiz.md)，再核对[答案与逐题解析](../answers/answer-key.md#chapter-13)。
-
-[第 7–12 章综合复习](../study/review-07-12.md)
+- 用英文复述两人的决定和各自的截止时间。
+- 从本章挑三个搭配写一条工作消息。
+- 完成[本章练习](../exercises/chapter-13-quiz.md)。
 
 [← 上一章](chapter-12.md) · [章节目录](../README.zh-CN.md#章节) · [本章练习](../exercises/chapter-13-quiz.md) · [本章答案](../answers/answer-key.md#chapter-13) · [词汇索引](../vocabulary/vocabulary-index.md) · [学习进度](../study/progress.md) · [下一章 →](chapter-14.md)
