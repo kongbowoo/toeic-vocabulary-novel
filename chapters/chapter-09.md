@@ -28,9 +28,9 @@ After David left, Emma stood at the end of the table and turned the empty sample
 
 “You were about to say we should let it go,” she said.
 
-“I was. I wanted the schedule to work.”
+“I was. I wanted the schedule to work.” He had also wanted, quite badly, for her to think him easy to work with. He’d stood there trying to guess which answer would make her look at him the way she’d looked at him on the bridge. Now he could see what that had cost her: one more person in the room whose real opinion she had to guess.
 
-“So did I.” She set the carton down. “Next time, tell me what you're thinking before you decide I won't want to hear it.”
+“So did I.” She set the carton down. “When you caught the mistake in my numbers, I thought, good, here’s someone who’ll tell me. I’ve been looking forward to working with him.” She rested her fingers on the carton. “I’d like to keep looking forward to it.”
 
 Daniel thought of the bridge and how long he had stood there with his hand in hers before a bicycle bell made them move. “All right,” he said. “Then here's what I'm thinking now. After work, would you help me choose a frame?”
 
@@ -68,9 +68,9 @@ At five thirty, Daniel took the print out of his drawer. This time he left the n
 
 “你刚才差点就说，算了吧。”她说。
 
-“是。我想让交付按计划走。”
+“是。我想让交付按计划走。”他还很想让她觉得，跟他共事不费劲。他刚才满脑子在猜，哪句话能让她再用桥上那种眼神看他。现在他才看见，这给她添了什么麻烦：屋里多了一个人，她还得猜他到底怎么想。
 
-“我也想。”她放下纸箱，“下次先告诉我你在想什么。别替我决定我不想听。”
+“我也想。”她放下纸箱。“你发现我算错数字那回，我想，太好了，终于有个人会直接告诉我。我是很期待跟这个人共事的。”她把指尖搭在箱沿上。“我希望以后也是。”
 
 丹尼尔想起了那座桥，也想起那天他握着她的手站了好一会儿，直到身后一声车铃响起，两人才挪开。“好。”他说，“那我告诉你我现在在想什么。下班后，你愿意帮我挑个相框吗？”
 

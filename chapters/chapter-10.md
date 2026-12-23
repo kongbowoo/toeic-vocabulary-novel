@@ -44,11 +44,11 @@ The shutters came down behind them. Emma slipped her hands into her coat pockets
 
 “I haven't made any plans.”
 
-He could have suggested the bridge again. Instead, he asked whether she'd like to come over for coffee. He told her about the bakery across the street and the bread they took out of the oven on Sunday mornings. For a second he wondered if he had said too much about the bread.
+He could have suggested the bridge again. Instead, he asked whether she'd like to come over for coffee. He told her about the bakery across the street and the bread they took out of the oven on Sunday mornings. For a second he wondered if he had said too much about the bread. It was easier to tell her what came out of the oven than to tell her what Sunday was usually like. He’d started leaving the radio on in the kitchen before he went out for a loaf, so that there would be a voice in the flat when he came home.
 
 “Are you asking me to inspect the frame?” she said.
 
-“I'd like you to come even if it's straight.”
+“I’d like you to come even if it’s straight.” He almost added that she needn’t stay long. She was already halfway to saying yes; he could recognize it in the way she’d stopped walking. He let her finish.
 
 Emma laughed. “Then save me a piece of that bread.”
 
@@ -100,11 +100,11 @@ He put the phone down and went looking for a level.
 
 “还没安排。”
 
-他本可以再约她去桥边，却问她愿不愿意到家里喝杯咖啡。他说起街对面的面包店，还有他们周日一早出炉的面包。有那么一瞬，他怀疑自己是不是把面包说得太多了。
+他本可以再约她去桥边，却问她愿不愿意到家里喝杯咖啡。他说起街对面的面包店，还有他们周日一早出炉的面包。有那么一瞬，他怀疑自己是不是把面包说得太多了。出炉的面包容易讲，平时的周日过成什么样，就难说些。他如今出门买面包前，会先把厨房的收音机打开。这样回家推开门，总有个人在说话。
 
 “你是请我去检查相框吗？”她问。
 
-“就算挂得很直，我也想你来。”
+“就算挂得很直，我也想你来。”他差点又补一句，不用待很久。她已经停下了脚步，他看得出来，她就要答应了。他等她自己说完。
 
 艾玛笑了。“那记得给我留一块面包。”
 

@@ -54,7 +54,11 @@ A little after eleven, Emma stood up to go. Daniel reached for the paper bag to 
 
 “Next Sunday?” she asked.
 
-He took the bread. “I'll remember the filter.”
+He took the bread. In the time it took him to think of an answer, she looked down at the bag as if she might take the question back. He could have made a joke about remembering the filter. Instead he put the bread down and said, “I was going to ask you just now. I thought if I did, you’d hear it as me asking for every Sunday.”
+
+She looked up. “I only know about next Sunday,” she said. “But I was thinking about it before I even rang the bell today.”
+
+He walked her downstairs. After she’d gone, he switched off the radio he’d left on in the kitchen. He wanted the flat quiet enough to hear her when she called up from the pavement. She did: ten o’clock, same as today. He went to the window and called back that he’d be there.
 
 ## 02. Chinese Translation
 
@@ -108,7 +112,11 @@ He took the bread. “I'll remember the filter.”
 
 “下周日我再来？”她问。
 
-他接过面包。“这回我会记得放滤纸。”
+他接过面包。就他琢磨怎么回答的那一会儿，她已经低下头看纸袋，像是要把刚才那句收回去。他本可以拿忘放滤纸开个玩笑，却把面包搁下，说：“我刚才也想问。我怕你听了，以为我是要你每个周日都来。”
+
+她抬头。“我只知道下个周日。”她说，“可今天按门铃之前，我就在想下个周日了。”
+
+他送她下楼。她走后，他关了厨房里一直开着的收音机。他想听见她在楼下喊。她果然喊了：十点，跟今天一样。他走到窗前，也喊回去，说他在家等。
 
 ## 03. New Vocabulary
 
