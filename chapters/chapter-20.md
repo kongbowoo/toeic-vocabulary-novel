@@ -38,11 +38,19 @@ He looked at the rota. “Let me sort out the cover this week.”
 
 He deleted the other two entries. She printed another copy of the rota and left it on his desk. After lunch he wrote his initials by the first Saturday. Emma saw them when she went back to give him the approval email.
 
-That evening Daniel sent her a screenshot of two tickets. He had booked the evening train for Saturday. The cheap ticket was for one direction only; the return was open, so he could choose the hour without buying another fare. He asked whether she still wanted supper.
+That evening Daniel sent her a picture of the two tickets, then called before she could answer. The return was open. He had chosen it because she had asked him not to spend the whole evening watching the clock.
 
-She wrote back that she did. Then she told him about the call she had let Paul make. Daniel replied that a man on his team had just come in, coat on, to ask him about a deadline. He had shut the file he was reading and listened. Emma put her phone down and washed the two cups from Saturday. She had left them in the sink longer than she meant to.
+“Don’t bring supper,” she said. “Last time you held the bread the whole way from the station and never put your gloves on.”
 
-Before bed she opened the job listings a colleague had sent her. There was a role in the northern town and another ten minutes from the flat. Applications for both closed on Friday. This time she read the two job descriptions before looking at the train times.
+“I didn’t have gloves.”
+
+“I know. I put a pair beside the door for you.” She could see them from where she stood, the fingers folded into one another. “I meant to give them to you when you left. I was too busy pretending I didn’t mind you leaving.”
+
+He didn’t say anything for a moment. Then he asked if she would come to the station to meet him next time.
+
+“I was hoping you’d ask,” she said.
+
+Before bed she opened two job listings. One was in his town, the other ten minutes from her flat. She had spent all day believing that, if she applied for the northern job, it would tell him something she hadn’t managed to say. She read the description again. She still wanted to know more about the work. She saved it beside the local vacancy and sent him a separate message, with no link attached. *I want to see you at the station on Saturday.*
 
 ## 02. Chinese Translation
 
@@ -80,11 +88,19 @@ Before bed she opened the job listings a colleague had sent her. There was a rol
 
 他删掉另外两项。她又打了一份排班表，放在他桌上。午饭后，保罗在第一个周六旁签了自己的姓名缩写。艾玛回来递批准邮件时看见了。
 
-晚上，丹尼尔发来两张车票的截图。他订了周六晚班车。便宜的只买了一个方向，回程票时间不限，可以挑班次，不用另付一笔车费。他问还吃不吃晚饭。
+晚上，丹尼尔发来两张车票，还没等她回复就打过来了。回程不限班次。他说，她上次让他别一晚上都看钟，他就选了这种票。
 
-艾玛回他说吃，又说起今天让保罗自己打了那通电话。丹尼尔回她，刚才有个同事穿着外套进来，问他一个交货期限。他合上正看的文件，听对方讲完。艾玛放下手机，去洗周六留下的两只杯子。搁在水槽里的时间，比她原来打算的久了些。
+“别带晚饭过来了。”她说，“上回你从车站一路抱着面包，连手套也没戴。”
 
-临睡前，她打开同事发来的招聘信息。一个岗位在北边那座小城，另一个离公寓十分钟路程。两个都在周五截止。这回她先读完两份职位说明，才去看列车时刻。
+“我没有手套。”
+
+“我知道。给你备了一双，放在门边。”她站的地方看得见，两只手套的指头叠在一起。“本来想你走的时候给你。后来光顾着装作不在乎你走，就忘了。”
+
+他安静了一会儿，问下次她能不能到车站来接他。
+
+“我就在等你问呢。”她说。
+
+临睡前，她打开两条招聘信息。一份在他的城里，另一份离她的公寓十分钟。她想了一整天，觉得只要申请北边的岗位，就算把那句没说出口的话告诉了他。她又读了一遍职位说明。那份工作本身，她确实也想问问。她把它和本地那份一起存好，另外给他发了条消息，没附链接：「周六，我想去车站见你。」
 
 ## 03. New Vocabulary
 
@@ -192,8 +208,6 @@ Before bed she opened the job listings a colleague had sent her. There was a rol
 
 | 正文复习词 | 原文复现 |
 |---|---|
-| colleague（第 1 章） | colleague |
-| deadline（第 2 章） | deadline |
 | offer（第 3 章） | offer |
 | order（第 3 章） | order |
 | urgent（第 4 章） | urgent |
@@ -205,7 +219,6 @@ Before bed she opened the job listings a colleague had sent her. There was a rol
 | confirm（第 6 章） | confirm |
 | copy（第 7 章） | copy |
 | arrival（第 8 章） | arrival |
-| fare（第 8 章） | fare |
 | dispatch（第 9 章） | dispatch |
 | blank（第 12 章） | blank |
 | leave（第 13 章） | leave |
@@ -215,8 +228,14 @@ Before bed she opened the job listings a colleague had sent her. There was a rol
 | storage（第 15 章） | storage |
 | sort（第 17 章） | sort |
 | column（第 19 章） | column |
-| role（第 19 章） | role |
 | willing（第 19 章） | willing |
+
+| 专项复习词 | 词形 |
+|---|---|
+| colleague（第 1 章） | colleague |
+| deadline（第 2 章） | deadline |
+| fare（第 8 章） | fare |
+| role（第 19 章） | role |
 
 ## 06. Collocations
 

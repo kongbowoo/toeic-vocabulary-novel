@@ -14,31 +14,37 @@ The doorbell rang at ten past seven. Daniel had a key and could have come straig
 
 She had imagined saying something else when he arrived. She had imagined it while carrying one plate at a time upstairs from the old flat. Now she stood aside. He put the bread on the table and opened the bag without tearing it. She went to turn the potatoes.
 
-He told her about his first week. There were two desks near his, both empty after four because the staff worked an early shift. One man had asked him to approve a change to an order. Daniel had said he would look at it in the morning; the man had gone back to his desk, put on his coat and worked another forty minutes. Daniel had only learned about the delivery deadline when he opened the order the next day.
+He had brought a paperback she’d lent him in the spring. He took it out of his coat and laid it beside her plate. A bus ticket stuck out halfway through.
 
-“Did you tell him what happened?” Emma asked.
+“Did you finish it?”
 
-“I went in early on Friday and told him I’d like him to interrupt me next time.”
+“No. I kept it by the bed.” He turned the book over. “You used to read the last page before you lent me anything. You said you didn’t want to recommend a bad ending.”
 
-“Will he?”
+Emma opened it at the ticket. In the margin, beside a line she’d underlined years ago, Daniel had put a question mark in pencil. She would ordinarily have told him not to write in her books. Instead she asked how many times he’d picked it up.
 
-Daniel put his coat on the back of the chair. “I don’t know. I did it to him once on Friday, about something he knew more about. He didn't seem to mind.”
+“Every night,” he said. “I got to that page on Tuesday.”
 
-At the table, Emma opened the folder Paul had given her on Monday. In the first week of the handover she had written instructions for three customers with unusual delivery arrangements. One would accept a substitute if told before noon, another would reject the whole shipment if the invoice showed a different item number. The third had called Paul that afternoon, though her notes said their office closed at twelve on Saturdays.
+She put her thumb over the question mark. On Tuesday she had called him and said it didn’t matter whether he made it down on Saturday. She had been standing in the supermarket with two potatoes in her basket. She’d bought them both.
 
-“Did he answer?” Daniel asked.
+“I wanted to ask you to come,” she said. “I said the opposite.”
 
-“He did. Then he sent me a message asking if I'd answer next Saturday.”
+“I’d already bought the ticket by then.”
 
-She closed the folder. The point of the temporary assignment was to teach someone else what she knew. Yet every time a new detail surfaced, Paul had put her name next to it. She had wanted to be helpful. On Friday she had opened the team rota and found that helpful already meant three Saturdays.
+“Why didn’t you tell me?”
 
-Daniel took a bite of potato and waited. Emma could tell he was waiting because he had stopped cutting the rest of it.
+“I thought maybe you wanted the evening to yourself.” He pushed his plate away a little. “I didn’t want to hear you say it twice.”
 
-“I’ll talk to him on Monday,” she said. “I’ll teach him what I know. I can’t promise the rest of my Saturdays.”
+She looked at him across the table. When he’d first moved north, she’d stopped herself from calling at bedtime. She didn’t want to be the person who asked him to come home every time she missed him. She’d got very good at asking whether he’d put the heating on.
 
-“I can make the next one a Sunday,” he said.
+“I miss you at bedtime,” she said. She could feel the warmth climb up the back of her neck. “Even when I know where you are.”
 
-She shook her head. “Keep Saturday. I want to see what happens when I tell him I have something else to do.”
+His hand lay open beside the book. She put hers into it. He shifted his chair closer, just enough for their knees to touch. Through the window she could see the bakery’s back step shining under the rain.
+
+“Paul’s put me down for three Saturdays,” she said at last, still holding his hand. “I’ll talk to him on Monday. I want the next one with you.”
+
+“Here?”
+
+“Here. And bring the book back. You haven’t finished it.”
 
 Later she walked Daniel to the corner. He had missed the cheap train by deciding to stay for supper; the next one was an hour away. He could wait at the station, or she could ask him back for another cup of tea. She asked how much time he had. He checked his watch and said forty minutes, if they left the cups in the sink.
 
@@ -56,31 +62,37 @@ At the door, he took the key out of his pocket and waited. Emma moved her hand a
 
 她想过见面时该说句别的。从旧公寓一只只往楼上搬盘子时，她就想过。现在她只是侧身让路。他把面包放在桌上，没扯破袋子就把它打开了。她去给土豆翻面。
 
-他说起头一周。他旁边有两张桌子，四点以后都空着，那两个同事上早班。有个人请他批准一笔订单的改动。他说早晨再看。那人回到座位，外套已经穿上，又多干了四十分钟。丹尼尔第二天打开订单才知道交货期限。
+他带回了她春天借给他的那本平装书，刚从外套里掏出来，就搁到她盘子旁边。一张公交车票从书中段露出来。
 
-“你跟他说清楚了吗？”艾玛问。
+“看完了？”
 
-“星期五我去得早，跟他说，下次直接打断我。”
+“没有。一直放在床头。”他把书翻了个面。“你每次借书给我，都要先翻一遍末页。你说怕给我推荐一本结尾糟糕的书。”
 
-“他会吗？”
+艾玛顺着车票翻开。多年前划过的一句话旁边，丹尼尔用铅笔画了个问号。平常她一定会说，别在我的书上写字。她却问，他这几天翻过几次。
 
-丹尼尔把外套搭在椅背上。“不知道。星期五有件事他比我懂，我先去打断了他一次。他看着倒不介意。”
+“每天晚上。”他说，“周二看到这儿了。”
 
-到了桌边，艾玛打开保罗周一给她的文件夹。交接第一周，她写了三份说明，各是交货有特别要求的客户。一家只要中午前知会，肯收替代货；另一家看见发票货号不符，就整批退回。第三家当天下午打给了保罗，尽管她的笔记写着他们周六中午关门。
+她把拇指压在问号上。周二她给他打过电话，说周六赶不回来也没关系。那时她站在超市，篮子里放着两个土豆。最后两个都买了。
 
-“他接了吗？”丹尼尔问。
+“我本来想问你能不能来。”她说，“说出口成了另外一句。”
 
-“接了。后来发消息问我，下周六能不能由我接。”
+“那时候我已经买票了。”
 
-她合上文件夹。临时工作是让别人学会她做的事。可每多出一条细节，保罗就把她的名字写在旁边。她本来愿意帮忙。星期五打开排班表时，她才发现，帮忙已经排进了三个周六。
+“怎么不告诉我？”
 
-丹尼尔吃了一口土豆，等她接着说。艾玛看得出来，因为他没再往下切。
+“我怕你想一个人过那个晚上。”他把盘子往外推了推。“我不想再听你说一遍。”
 
-“周一我会跟他谈。”她说，“我知道的会交给他。剩下几个周六，我不能都答应下来。”
+她隔着桌子看他。他刚搬去北边那几天，她总忍着不在临睡前打电话。她怕自己一想他，就要他回来。后来倒练得很会问，你那边暖气开了没有。
 
-“下次我可以改周日来。”
+“我睡前会想你。”她说，后颈一点点热起来。“知道你在哪儿，也会想。”
 
-她摇头。“周六照旧。我想看看，我告诉他那天还有别的事，他怎么说。”
+他的手摊在书旁。她把手放进去。他拉近一点椅子，两人的膝盖碰在一处。隔着窗，她看得见面包店后门的台阶在雨里发亮。
+
+“保罗排了我三个周六。”过了一会儿，她还握着他的手。“周一我去跟他说。下个周六我想和你过。”
+
+“在这里？”
+
+“就在这儿。书也带回来。你还没看完呢。”
 
 后来她陪丹尼尔走到街角。他留下吃饭，错过了便宜的那班车，下一班还要等一小时。他可以去车站等，她也可以叫他回来喝杯茶。她问还剩多少时间。他看了看表，说要是杯子留在水槽里不洗，还有四十分钟。
 
@@ -192,6 +204,16 @@ At the door, he took the key out of his pocket and waited. Emma moved her hand a
 
 | 正文复习词 | 原文复现 |
 |---|---|
+| tray（第 11 章） | tray |
+| loaf（第 11 章） | loaf |
+| doorbell（第 11 章） | doorbell |
+| lock（第 12 章） | lock |
+| flat（第 13 章） | flat |
+| plate（第 17 章） | plate |
+| upstairs（第 18 章） | upstairs |
+
+| 专项复习词 | 词形 |
+|---|---|
 | assignment（第 2 章） | assignment |
 | deadline（第 2 章） | deadline |
 | order（第 3 章） | order |
@@ -200,17 +222,10 @@ At the door, he took the key out of his pocket and waited. Emma moved her hand a
 | shipment（第 5 章） | shipment |
 | detail（第 6 章） | detail |
 | approve（第 9 章） | approve |
-| tray（第 11 章） | tray |
-| loaf（第 11 章） | loaf |
-| doorbell（第 11 章） | doorbell |
-| lock（第 12 章） | lock |
 | accept（第 13 章） | accept |
-| flat（第 13 章） | flat |
 | invoice（第 13 章） | invoice |
 | handover（第 14 章） | handover |
-| plate（第 17 章） | plate |
 | folder（第 17 章） | folder |
-| upstairs（第 18 章） | upstairs |
 
 | 补充复习词 | Example |
 |---|---|
