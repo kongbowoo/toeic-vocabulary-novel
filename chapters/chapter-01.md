@@ -6,9 +6,9 @@
 
 Monday, 8:30 a.m.
 
-Daniel Carter stood in front of the impressive glass building of Global Trade Solutions.
+Daniel Carter could see himself in the glass doors of Global Trade Solutions. He had arrived nine minutes early, which struck him as exactly long enough for someone to ask why he was standing outside. He pushed the door before he could think of a reason to wait.
 
-It was his first day at the company, and he felt both excited and nervous.
+At his old agency he’d known who came in first and which chair made the noise everyone blamed on the floor. Here he did not even know which side of the reception desk to stand on. He stopped on the side without a pen.
 
 After graduating from university, Daniel had worked for a small marketing agency for three years. Last month, he received an attractive job offer from Global Trade Solutions, an international company specializing in import and export services.
 
@@ -20,7 +20,7 @@ He had carefully reviewed the employment contract before accepting the position.
 
 "Certainly. Please complete this registration form and take a seat in the waiting area. She will be with you shortly."
 
-Daniel filled out the form and handed it to the receptionist.
+He’d practiced saying his name on the train. Nobody had warned him that, on a day when he was trying so hard to remember everything, his own address might be the first thing to go. He recovered the house number just as the receptionist reached for a second form.
 
 A few minutes later, a woman approached him.
 
@@ -44,19 +44,23 @@ Emma turned around and smiled.
 
 "Nice to meet you, too."
 
-There was something warm and genuine about her smile.
+He had meant to say something after that. On the train, the conversation he’d rehearsed had gone at least one line further. Then the printer spat out an extra page. He reached for it on the same impulse that made him hold doors for people who were still half a street away.
 
-Daniel reached for the extra sheet in the printer tray. Emma took it first and folded it so only the heading showed. It was an exhibition entry form, with the submission deadline circled twice.
+Emma got there first. She folded the page so only the heading showed. An exhibition entry form. The deadline was circled twice. He looked back at the printer. He knew the peculiar misery of having someone ask about a thing while you were still trying to find out if you were brave enough to do it.
 
-“First day?” she asked. “I'll show you which printer sends your work to the right floor. I only just learned which tray sends mine downstairs.”
+“Does this one always sound as though it’s about to break?” he asked.
+
+“Only when it’s working.” She tucked the page into her folder. “Come on. I’ll show you the one that sends your work to the right floor.”
+
+He followed her. By the time she turned around to see if he’d kept up, he’d stopped rehearsing.
 
 ## 02. Chinese Translation
 
 星期一，上午8:30。
 
-丹尼尔·卡特站在环球贸易解决方案公司公司那座气派的玻璃大楼前。
+环球贸易解决方案公司的玻璃门映出丹尼尔·卡特的影子。他早到了九分钟。这么久，足够有人过来问他为什么站在外面。他还没想出个继续等的理由，就推开了门。
 
-这是他在这家公司工作的第一天，他既兴奋又紧张。
+在原来的公司，他知道谁最早到，也知道哪把椅子一坐就响，大家还总怪地板。在这里，光是前台该站哪一边，他就拿不准。他停在了没有笔的那边。
 
 大学毕业后，丹尼尔曾在一家小型营销机构工作了三年。上个月，他收到环球贸易解决方案公司发来的一份很有吸引力的工作邀请。这是一家专门从事进出口服务的国际公司。
 
@@ -68,7 +72,7 @@ Daniel reached for the extra sheet in the printer tray. Emma took it first and f
 
 “当然可以。请填写这份登记表，然后在等候区就座。她马上就来。”
 
-丹尼尔填好了表格，并将它交给前台接待员。
+来的路上，他在火车里练过怎么报自己的姓名。谁能想到，今天这么怕忘事，头一件忘的竟是自家门牌。前台刚伸手去拿第二张表，他才想起来。
 
 几分钟后，一位女士向他走来。
 
@@ -92,11 +96,15 @@ Daniel reached for the extra sheet in the printer tray. Emma took it first and f
 
 “我也很高兴认识你。”
 
-她的笑容有一种温暖而真诚的感觉。
+他本来还有一句话。至少在火车上排演时，对话比这多了一句。打印机忽然吐出一张纸。他顺手去接，就像他常常替人扶门，哪怕人家还隔着半条街。
 
-丹尼尔伸手去拿打印机托盘里多出来的那张纸。艾玛先一步拿起来，折得只露出标题。那是一张摄影展报名表，截止日期被圈了两遍。
+艾玛先拿到了纸，折得只露出标题。一张展览报名表，截止日期圈了两遍。丹尼尔把目光转回打印机。有些事自己还在攒勇气，旁人先问起来是什么滋味，他知道。
 
-“第一天上班？”她问，“我带你认认哪台打印机能把你的文件送到对的楼层。我也是刚知道，自己的文件为什么总跑到楼下。”
+“它一直这么响吗？”他问，“我以为要坏了。”
+
+“只有好好的时候才这么响。”她把纸夹进文件夹。“走吧。我带你认一台不会把文件送错楼层的。”
+
+他跟了上去。等她转头看他有没有跟上，他已经不再琢磨下一句该说什么。
 
 ## 03. New Vocabulary
 

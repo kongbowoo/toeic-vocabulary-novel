@@ -48,7 +48,7 @@ Emma carefully reviewed the document.
 
 "Great. I'll prepare the presentation and organize the relevant information."
 
-When they began dividing their responsibilities, Daniel noticed that the preliminary budget treated the demand estimate as a confirmed order. He had been at the company for one day. He could have left the figure for someone else to question.
+When they began dividing their responsibilities, Daniel noticed that the preliminary budget treated the demand estimate as a confirmed order. He had been at the company for one day. He could have left the figure for someone else to question. His old manager used to say, ‘Good catch,’ and then, with the same smile, ask why he hadn’t mentioned it in private. Emma was explaining the next line. He waited until she finished it, then set his pen down so she could see where he’d been looking.
 
 “Where did this number come from?” he asked.
 
@@ -62,7 +62,7 @@ Emma leaned over. The same figure appeared in both places. She drew a line throu
 
 “Ask in the meeting,” Emma said. “I'll bring the forecast so they can show us where it's wrong.”
 
-Sophie was still in the room. Emma turned the page so she could see the crossed-out figure. Daniel had heard people praise Emma's professionalism yesterday. He understood the word a little better now.
+Sophie was still in the room. Emma turned the page so she could see the crossed-out figure. He had been watching for the smile that meant he’d embarrassed her. It didn’t come. When she turned the page toward Sophie, he saw that she’d put her own initials beside the correction. He wanted, suddenly, to know what she was like when there was nobody in the room she needed to convince.
 
 After the meeting, they walked back to their desks together.
 
@@ -126,7 +126,7 @@ She pulled her chair in. “Good. Then you can tell me which of my other suggest
 
 “很好。我来准备演示文稿，并整理相关信息。”
 
-开始分工时，丹尼尔发现初步预算把预估需求列成了已确认的订单。他才上了一天班，大可以等别人来问这个数字。
+开始分工时，丹尼尔发现初步预算把预估需求列成了已确认的订单。他才上了一天班，大可以等别人来问这个数字。从前的经理总会先笑着说，眼尖啊，再用同一副笑脸问他，下次能不能私下讲。艾玛还在解释下面一行。他等她讲完，把笔放到刚才一直盯着的那个数字旁边。
 
 “这个数字是从哪儿来的？”他问。
 
@@ -140,7 +140,7 @@ She pulled her chair in. “Good. Then you can tell me which of my other suggest
 
 “会上问吧。”艾玛说，“我把预测表带去，请他们指出哪儿算错了。”
 
-索菲还在会议室里。艾玛把纸转过去，让她也看见划掉的数字。昨天丹尼尔就听人夸过艾玛的职业素养，这下他懂了几分。
+索菲还在会议室里。艾玛把纸转过去，让她也看见划掉的数字。他一直在等她露出那种被人当众指出错处时的笑。她没有笑。把纸转给索菲看时，她还在改过的数字旁签了自己的姓名缩写。他忽然想知道，屋里没有谁需要她说服的时候，她是什么样。
 
 会议结束后，他们一起走回办公桌。
 
