@@ -8,7 +8,7 @@ At seven forty on Wednesday, a delivery driver stood in the bicycle shop doorway
 
 “The smallest box needs a signature first,” the driver said. “The rest can go straight inside.”
 
-The assistant pulled out a sheet of paper and tried to hand it over. It was an invoice for another shop. The driver looked at his watch. Emma set her tripod down on the pavement. She had allowed twenty minutes before the first repair appointment. The owner had promised the mechanic one photograph and no interruption once customers started coming in. The first ten minutes were already gone.
+The assistant pulled out an invoice for the wrong shop. Emma folded her tripod to clear the doorway. She’d promised the mechanic one usable frame before his first customer arrived. Through the gap between the boxes she could see him looking at the door, trying to work out how he could hold it open and check a brake at the same time.
 
 The mechanic leaned sideways to look through the gap between two boxes. He offered to hold the glass door with his elbow while he squeezed the brake lever. Emma asked him to show her how that would look. He pulled the bicycle close, then reached behind him for the door. Through the camera he looked as though he were trying to keep the bicycle from falling. The brake and his right hand were almost hidden by his sleeve.
 
@@ -36,7 +36,7 @@ Her phone rang after she had walked past the next corner. He asked if Friday wou
 
 “最小的箱子得先签收。”司机说，“其余可以直接搬进去。”
 
-店员抽了张纸递过去，是另一家店的发票。司机看了眼表。艾玛把三脚架搁在人行道上。她在第一个维修预约前预留了二十分钟。老板跟师傅说好，只拍一张，顾客一来就不再打扰。前十分钟已经过去了。
+店员抽出一张纸，递过去才发现是另一家店的发票。艾玛收起三脚架，腾出门口。她答应过师傅，头一位顾客来之前只拍一张能用的。纸箱的缝隙里，她看见师傅正盯着门，琢磨怎么一面顶住它，一面检查刹车。
 
 师傅侧身从两个箱子之间看过来，说可以用胳膊肘顶着玻璃门，同时捏刹车把。艾玛请他做给她看看。他把车拉近，手肘往后去够门。相机里，他看着像是在努力拦住一辆快要倒的车，刹车和右手差不多全让袖子挡住了。
 
@@ -158,10 +158,6 @@ Her phone rang after she had walked past the next corner. He asked if Friday wou
 |---|---|
 | clipboard（第 15 章） | a clipboard pressed |
 | packing slip（第 27 章） | find a packing slip |
-| invoice（第 13 章） | an invoice for another shop |
-| appointment（第 1 章） | first repair appointment |
-| tripod（第 15 章） | set her tripod down |
-| pavement（第 26 章） | on the pavement |
 | gap（第 25 章） | gap between two boxes |
 | sleeve（第 11 章） | hidden by his sleeve |
 | viewfinder（第 31 章） | through the viewfinder |
@@ -170,6 +166,13 @@ Her phone rang after she had walked past the next corner. He asked if Friday wou
 | proof（第 9 章） | at the proof together |
 | frame（第 9 章） | took a frame |
 | carton（第 9 章） | Six cartons blocked |
+
+| 扩展复习词 | 例句片段 |
+|---|---|
+| invoice（第 13 章） | an invoice for another shop |
+| appointment（第 1 章） | first repair appointment |
+| tripod（第 15 章） | set her tripod down |
+| pavement（第 26 章） | on the pavement |
 
 | 补充复习词 | Example | 中文 |
 |---|---|---|

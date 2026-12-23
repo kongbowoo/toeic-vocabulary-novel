@@ -8,9 +8,7 @@ On Monday, Emma found three prices written in pencil on the back of her proposal
 
 The mechanic was at the far end of the bench, cleaning a pair of pliers with a rag. He said he had written the question. If Emma came back, he wanted the picture to show something he actually did. The owner pointed to the photograph of a bicycle waiting to be collected. People always asked where to stand when they came in. There was a useful photograph in that, he said. The mechanic folded the rag over and kept cleaning.
 
-Emma put her case on the floor without opening it. She asked what people brought in most often after seeing the advertisement. The owner said brakes. They wanted to know whether the brakes needed changing, and how much it would cost. Sometimes they had been riding with one brake for a month. He couldn't show a price in a picture, but they could tell people what the inspection was for.
-
-The mechanic took a bicycle down from the stand. He asked Emma to watch the front wheel while he squeezed the lever. First the cable moved. Then the pad closed against the rim. He let go and did it again, more slowly that time. When he looked up, she had moved to the side of the bicycle so she could see his fingers as well.
+Emma left the camera case closed. She asked what people came in about after seeing the ad. Brakes, the owner said. The mechanic took a bicycle down from the stand and squeezed the lever. She watched the cable move, then the pad close against the rim.
 
 “I want people to see that,” he said.
 
@@ -24,7 +22,9 @@ Her first thought was to ask him to come early and hold the door. He would have 
 
 She confirmed the time with the owner and made two copies of the new agreement. The mechanic read his copy before folding it. There was an empty line beneath the description of the permitted use. He drew a stroke through it and handed her the pen. Emma did the same on her copy.
 
-On her way out, she answered Daniel. She told him she would be working when he passed the shop. Then she asked if he would like to meet by the bridge later in the week. They could walk as far as the middle and see how they felt. She sent it before she could think of a reason to turn the walk into an errand.
+Outside, Emma looked again at the flower Daniel had sent her. She told him she would be working when he passed on Wednesday. He hadn’t asked about the file. He hadn’t asked whether her message meant he could come round. She stood where she could see the three branches that hung over the crossing. She wanted five minutes beside him in which there was nothing to fix.
+
+*Would you meet me at the bridge later this week?* she wrote. *We can walk as far as the middle and see how we feel.*
 
 ## 02. Chinese Translation
 
@@ -32,9 +32,7 @@ On her way out, she answered Daniel. She told him she would be working when he p
 
 师傅在工作台另一头，拿抹布擦一把钳子。他说问题是自己写的。艾玛要是回来拍，他想让照片里的人看清自己正在做什么。老板指着那张等人取车的参考图，说顾客进门总问要站哪儿，拍这个有用。师傅把抹布翻个面，接着擦。
 
-艾玛把相机箱放在地上，没打开。她问，看了广告找上门来的人，多半要修什么。老板说是刹车。他们想知道要不要换、得花多少钱。有些人已经只靠一个刹车骑了一个月。他没法在照片上给个价钱，但可以让人知道检测是做什么的。
-
-师傅从架上取下一辆自行车。他让艾玛看着前轮，自己捏下刹车把。先动的是刹车线，接着，闸皮贴住轮圈。他松开，又捏了一下，这次更慢。等他抬头，艾玛已经绕到车侧，那里也看得见他的手指。
+艾玛没打开相机箱。她问看了广告来的人多半要修什么。老板说是刹车。师傅从车架上拿下一辆车，捏了捏刹车把。她看见拉线动了，闸皮随后贴住轮圈。
 
 “我想让人看见这个。”他说。
 
@@ -48,7 +46,9 @@ On her way out, she answered Daniel. She told him she would be working when he p
 
 她跟老板确认了时间，复印了两份新协议。师傅读过自己那份，折起来之前，看见用途说明下面还有空白一行。他一笔划过去，把笔递给她。艾玛也在自己那份上划了一道。
 
-出门时，她给丹尼尔回了消息，说他经过时，她正在拍照。然后她问，这周晚些时候要不要在桥边见。可以先走到桥中间，到时候再说。她按了发送，没等自己想出个顺路要办的事。
+出门后，她又看了一眼丹尼尔发来的那朵花。她回他说，周三他经过时，她正在店里忙。他没问文件的事，也没问她发那条消息是不是就能上门看看。过街处伸出三根树枝，她站在那里都能看见。她想和他待上五分钟，那五分钟里没有事需要谁去解决。
+
+「这周晚些时候，要不要在桥边见？」她写道，「先走到中间，到时候再说。」
 
 ## 03. New Vocabulary
 

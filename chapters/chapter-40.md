@@ -32,11 +32,15 @@ Emma slid the receipt back into the folder. “I wouldn't have.”
 
 She had expected him to say that was unfair. He drank his coffee, found it too hot and lowered it again. Once before, in the doorway of her flat, he had burned his tongue in exactly this way. She had laughed then. The sound came out of her now before she could decide whether she wanted to laugh. He looked at her, and the corners of his eyes moved.
 
-She told him about the proof. The mechanic had seen a crop of the brake photograph and noticed that the edge of his hand disappeared. The owner liked the crop because it gave him more space for the price. There would be a second proof. She had come to the bridge with both versions in the folder, intending to ask Daniel which one he would choose. She had changed her mind on the walk over.
+She told him she had brought two proofs so she would have something to ask him about if the conversation went badly. The owner wanted the crop that left room for the price. The mechanic wanted his whole hand in the picture. Daniel could have settled the question over a cup of coffee without ever having to talk again about the day he’d got as far as the stairs.
 
-“Can I see them anyway?” he asked.
+“Do you want me to look at them?” he asked.
 
-“Next week, maybe. I'm going to take them back to the shop first.”
+“Next week, maybe. I’m going to take them back to the shop first.” She pushed the receipt down past the top of the folder. “Next time you get to the stairs and don’t know if I want to see you, could you ask me while you’re still on them?”
+
+“I can do that,” he said. “Even if you tell me to go back up?”
+
+“Even then.”
 
 He nodded. She moved over to his side of the path. Below, the wake from the tug slapped against the steps, one after the other.
 
@@ -76,11 +80,15 @@ She transferred it to her other arm. The choice left her nearer hand empty. He n
 
 她原以为他会说这不公平。他喝了一口咖啡，嫌烫，又放低了杯子。从前有一回，在她公寓门口，他也是这么烫了舌头。那次她笑出了声。这一回还没想好要不要笑，声音已经出来了。他抬眼看她，眼角动了动。
 
-她跟他说了校样的事。师傅看过一版裁过的刹车照片，发现手掌边缘被裁掉了。老板喜欢那一版，因为多出了写价格的地方。他们还得再出一份校样。两版照片她都带来了，本想问丹尼尔会挑哪张，走到桥上的路上改了主意。
+她告诉他，带两份校样来，是怕话说不下去，总还有个问题能问。老板爱那张留得出价签位置的裁剪版，师傅想把整只手留在画面里。一杯咖啡的工夫，丹尼尔就能帮她挑一张，此后谁也用不着再提他走到楼梯口的那天。
 
-“那我能看看吗？”他问。
+“你想让我看吗？”他问。
 
-“也许下星期吧。我先拿回店里。”
+“也许下星期吧。我先拿回店里。”她把露在外头的小票往文件夹里推了推。“下回你走到楼梯口，不知道我想不想见你，能不能站在那儿就问我？”
+
+“能。哪怕你说，让我回楼上去？”
+
+“也问。”
 
 他点点头。她走到他那边去。桥下，拖船留下的水波一级一级打上石阶。
 
@@ -190,6 +198,9 @@ She transferred it to her other arm. The choice left her nearer hand empty. He n
 |---|---|
 | folder（第 17 章） | blue folder |
 | receipt（第 3 章） | errand receipt |
+
+| 扩展复习词 | 例句片段 |
+|---|---|
 | mechanic（第 24 章） | The mechanic had seen |
 | proof（第 9 章） | a second proof |
 | photograph（第 6 章） | the brake photograph |

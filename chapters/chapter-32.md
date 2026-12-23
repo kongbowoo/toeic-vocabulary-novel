@@ -16,9 +16,9 @@ Emma looked at the old notice the owner had given her. It said customers could d
 
 The owner thought about it. If customers arrived before noon, the mechanic could usually inspect the bicycle and tell them the expected turnaround time. There were days when somebody came in with a bent frame and they needed longer. Emma suggested a shorter line: “Drop in for a repair estimate.” The owner said he would check it with the assistant and send the agreed wording with the other comments.
 
-Daniel had emailed the regional lead that morning about a question left over from the walkthrough. The customer had asked whether both sample finishes were available immediately. The stock sheet listed them in the same row, although only one was in stock. Daniel asked the stock team to separate the entries and add the lead time for the second finish. He copied the regional lead on the reply so she would have the same information the next time someone asked.
+By then Emma’s preview was out and she’d called as promised. Daniel had said he could give her one minute. She used it to tell him about the same-day repairs; he used the last few seconds to ask what the shop could promise instead. Then he had to go. It was the first time that week she had told him about a problem and finished the call without a list of things he thought she ought to do.
 
-After lunch he wrote to Emma. She had said she would call when the preview was sent, and she had called, but he had only been able to talk for a minute. He asked if she wanted to walk by the river after work. He would be there at six. The path was open as far as the footbridge, according to a notice he had picked up at the café. Emma said she could walk for half an hour.
+After lunch he wrote to Emma. He asked if she wanted to walk by the river after work. He would be there at six. The path was open as far as the footbridge, according to a notice he had picked up at the café. Emma said she could walk for half an hour.
 
 A cyclist passed them on the bridge. The wheels made a small clicking sound where the surface changed from stone to metal. Emma stopped to watch. The cyclist did not slow down, and a few seconds later the sound was gone. Daniel unfolded the notice and showed her the date at the bottom. The path beyond the bridge would reopen on Friday.
 
@@ -44,9 +44,9 @@ Emma checked her phone when she got home. The owner had sent the final wording a
 
 店主想了想。顾客中午前到，师傅通常能检查自行车，告诉他们预计多久能修好。碰上车架弯了之类的情况，检查也可能更久。艾玛提议用一句短些的话：“欢迎到店估价。”店主说会和店员核对，定好后把那句话和其他意见一起发给她。
 
-那天早上，丹尼尔也给区域负责人写了邮件，处理现场讲解时留下的一个问题。客户问两种表面处理的样品是不是都有现货。库存表把它们列在同一行，实际上只有一种有库存。丹尼尔请库存团队把两项分开，并补上第二种表面处理的备货时间。他把回复抄送给区域负责人，这样下次再有人问，她手上也有同一份信息。
+那时预览已经发出，艾玛也按说好的打了电话。丹尼尔只有一分钟。她讲了「当天修好」的事；剩下几秒，他问店里实际能答应什么，随后就得挂了。这一周头一回，她跟他说了一桩麻烦，挂电话时手上没多出一串他觉得她该做的事。
 
-午饭后，他给艾玛发了条消息。她答应发出预览后打电话，也确实打了，只是他当时只能说一分钟。他问她下班后要不要去河边走走。他六点到。从咖啡馆拿到的通知说，步道开放到人行桥。艾玛说她能走半小时。
+午饭后，他给艾玛发了条消息。他问她下班后要不要去河边走走。他六点到。从咖啡馆拿到的通知说，步道开放到人行桥。艾玛说她能走半小时。
 
 一位骑车人从他们身边经过。桥面从石板变成金属的地方，车轮发出轻轻的咔嗒声。艾玛停下来看。骑车人没减速，几秒后那声音就听不见了。丹尼尔展开通知，给她看底下的日期。桥另一头的步道周五重新开放。
 
@@ -60,7 +60,7 @@ Emma checked her phone when she got home. The owner had sent the final wording a
 
 ## 03. New Vocabulary
 
-前 11 个词或词组在正文以原形或屈折形式出现，其余条目补充服务说明、库存更新和通行指引场景。
+本节词表涵盖正文和补充练习中的主题词。
 
 | No. | Word | IPA | POS | 中文 |
 |---|---|---|---|---|
@@ -179,13 +179,16 @@ Emma checked her phone when she got home. The owner had sent the final wording a
 | inspect（第 9 章） | inspect the bicycle |
 | turnaround time（第 31 章） | the expected turnaround time |
 | wording（第 20 章） | the agreed wording |
+| footbridge（第 16 章） | as far as the footbridge |
+| cyclist（第 8 章） | A cyclist passed them |
+| reopen（第 25 章） | would reopen on Friday |
+
+| 扩展复习词 | 例句片段 |
+|---|---|
 | regional lead（第 30 章） | emailed the regional lead |
 | walkthrough（第 30 章） | from the walkthrough |
 | stock（第 23 章） | only one was in stock |
 | copy（第 7 章） | He copied the regional lead |
-| footbridge（第 16 章） | as far as the footbridge |
-| cyclist（第 8 章） | A cyclist passed them |
-| reopen（第 25 章） | would reopen on Friday |
 
 | 补充复习词 | Example | 中文 |
 |---|---|---|

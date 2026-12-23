@@ -8,11 +8,7 @@ On Friday, Priya asked Emma to come to the office before lunch. There was a blue
 
 “This is the copy from before the fair,” Priya said.
 
-She opened a subfolder called Sponsor Pack. The first file was a map, the second was a list of shops, and the third was Emma’s photograph. The sponsor’s request had been for material it could adapt for its own channels. A volunteer had copied the whole print folder into the shared pack. By the time the association replaced it with the drawing, the sponsor had downloaded a copy.
-
-Emma asked if she could take a screenshot. Priya said she could have a redacted copy of the transfer record. It would show the times and which organization received the files. They could leave out the volunteer’s personal details. The volunteer had already offered to write an apology, and the association was preparing a statement of its own.
-
-“Keep the part about the drawing,” Emma said. “I want him to see they had another picture they could have used.”
+The photograph was the third file in the sponsor pack. A volunteer had copied the print files into the pack, and the sponsor had downloaded it before the association replaced the photograph. The same record listed a drawing the sponsor could have used online instead. Emma asked Priya for a copy she could show the mechanic, with the personal details removed but both entries visible. She wanted him to see there had been another choice.
 
 Priya printed the record and waited for the printer to stop. Emma could see Daniel’s desk from where she stood. His mug was upside down beside the keyboard. She wondered whether he was in a meeting or had taken the day off. A week ago she would have known before she got to the office.
 
@@ -38,7 +34,7 @@ She stood by the crossing until a bus passed, spraying water against the curb. O
 
 “Has the tree by the crossing started to flower on your side too?”
 
-She put the phone away before the light changed.
+She sent it before the light changed. This time she didn’t have to invent a question about the file to hear from him.
 
 ## 02. Chinese Translation
 
@@ -46,11 +42,7 @@ She put the phone away before the light changed.
 
 “这是街市开始前的那份。”普丽娅说。
 
-她点开一个叫“赞助商资料包”的子文件夹。第一个文件是地图，第二个是店铺名单，第三个是艾玛的照片。赞助商原本要的是可以改编后用于自家渠道的素材。一名志愿者把整套印刷文件复制进了共享资料包。协会后来把照片换成街景画时，赞助商已经下载过一份。
-
-艾玛问能不能截个图。普丽娅说可以给她一份隐去个人信息的传送记录，保留时间和接收机构。志愿者已经提出要写道歉信，协会也正在准备自己的说明。
-
-“街景画那一条要留着。”艾玛说，“我想让师傅知道，他们本来有别的图可以用。”
+照片是赞助商资料包里的第三个文件。一位志愿者把印刷文件复制进了资料包，协会换图之前，赞助商已经下载过一份。同一份记录里还有一张可以在网上用的街景画。艾玛请普丽娅给她一份能让师傅看的副本，隐去个人信息，但把两条都留着。她想让师傅知道，他们原来有别的选择。
 
 普丽娅打出记录，等打印机停下来。艾玛站在那儿就能看见丹尼尔的桌子。他的杯子倒扣在键盘旁。她不知道他正在开会，还是请了假。换作一周前，她到公司以前就知道了。
 
@@ -76,7 +68,7 @@ She put the phone away before the light changed.
 
 “过街处那棵树，你那一侧也开花了吗？”
 
-绿灯亮起前，她把手机收了起来。
+她在绿灯亮起前发了出去。这回，她不用编个文件上的问题，也可以等他回信。
 
 ## 03. New Vocabulary
 
@@ -178,17 +170,20 @@ She put the phone away before the light changed.
 |---|---|
 | folder（第 17 章） | a blue folder |
 | screen（第 25 章） | on her screen |
-| shared（第 24 章） | the shared pack |
 | volunteer（第 6 章） | A volunteer had copied |
-| download（第 7 章） | downloaded a copy |
-| record（第 19 章） | the transfer record |
-| statement（第 18 章） | a statement of its own |
 | printout（第 20 章） | pushed the printout back |
 | proposal（第 13 章） | revise the proposal |
 | curb（第 8 章） | against the curb |
 | crossing（第 8 章） | by the crossing |
 | wheel（第 15 章） | turned the wheel |
 | counter（第 3 章） | across the counter |
+
+| 扩展复习词 | 例句片段 |
+|---|---|
+| shared（第 24 章） | the shared pack |
+| download（第 7 章） | downloaded a copy |
+| record（第 19 章） | the transfer record |
+| statement（第 18 章） | a statement of its own |
 
 | 补充复习词 | Example | 中文 |
 |---|---|---|

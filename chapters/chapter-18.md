@@ -16,6 +16,8 @@ She held up the box of tea that had been there since winter. He opened a drawer 
 
 “Leave it till Monday,” she said.
 
+He told her he’d asked to keep his two early finishes. They’d agreed, provided somebody else handled calls on those afternoons. When he said “somebody,” he looked at her. Emma waited. “I haven’t asked you,” he said. “I’ll need to work that out properly.” She put the empty kettle back on its stand and handed him his tea.
+
 At four Priya showed her the scores. Emma had done well on the customer case. She had lost marks on estimating how many accounts two people could transfer in a week. The panel had written that her estimate excluded time for training. Emma had counted the handover meetings; she had not counted the time someone would spend teaching new staff how to handle the exceptions.
 
 “Can I have a copy?” she asked.
@@ -55,6 +57,8 @@ The next morning she accepted the six weeks and asked Priya to send the end date
 她举起那盒从冬天放到现在的茶。他拉开抽屉找两把干净勺子，用胯把抽屉顶回去。两人并排等水开。她问他什么时候上任。他说周一。他半小时前答应的，这会儿还下不了手改邮件签名。
 
 “那就留到周一吧。”她说。
+
+他说，两次早下班的安排谈妥了，前提是那两个下午得有人接电话。说到「有人」时，他看了她一眼。艾玛等着。「我还没问过你，」他说，「这事得另外安排。」她把倒空的水壶放回底座，把茶递给他。
 
 四点，普丽娅给她看了评分。客户案例答得不错。扣分的是估算两个人一星期能交接多少客户。评语说，她没把培训时间算进去。她算了交接会议的时间，没算还要教新同事怎么处理例外情况。
 

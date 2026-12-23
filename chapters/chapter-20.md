@@ -28,6 +28,8 @@ Back in the office she opened the rota. Her name was still on three Saturdays. S
 
 “Yes. I knew about that one before I said yes.”
 
+Paul looked at the rota. “I moved one of my early finishes,” he said, “so I could cover Friday. Then I put you down for Saturday without asking. I’d have been furious if someone had done that to me.” She waited while he looked at the three entries again.
+
 Paul clicked on the first Saturday and deleted her name. Then he stopped. The northern office would be closed that afternoon, he said. There would be only one number for urgent orders. Emma opened the handover sheet and showed him the blank column. They could mark which calls had to be returned the same day and which could wait. On the first Saturday he would take the phone until noon. After noon they would leave a recorded message with the emergency number.
 
 “And the other two?” she asked.
@@ -77,6 +79,8 @@ Before bed she opened two job listings. One was in his town, the other ten minut
 “上个月你替过一次。”
 
 “对。那次是我先知道哪天，才答应的。”
+
+保罗低头看着排班表。“为了顶周五，我把一次早下班挪了日子。然后也没问你，就把你排进了周六。换个人这么对我，我早就火了。”她没催，等他把那三项重新看了一遍。
 
 保罗点了第一个周六，把她的名字删了，随后停下。他说北边办公室那天下午关门，紧急订单只能打一个号码。艾玛打开交接表，指给他看空白的一栏。哪些电话当天必须回，哪些能等，可以在这里标明。第一个周六由他接电话到中午。过了中午，就留录音，报紧急号码。
 

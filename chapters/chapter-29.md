@@ -24,7 +24,13 @@ Emma turned her cup until the opening in the lid faced her. She had spent part o
 
 Daniel nodded. “I’ll call after the team meeting. If it runs late, I’ll send a message at lunch so you know I haven’t forgotten.”
 
-The wind lifted the notice again. This time the café owner came out with a strip of tape and fixed the bottom edge. She told them her deliveries normally came just as the fair would be opening. She had asked the organizers whether the driver could come earlier and was waiting for a revised delivery schedule. Emma looked down at the cup in her hands. She had walked past this corner a hundred times without ever asking what arrived at the café before it opened.
+Daniel opened his calendar, and she thought he was going to look for somewhere to put her. Instead he set a reminder for noon on Monday. He put the phone back in his pocket before the screen went dark.
+
+“I nearly moved the editing to tonight,” Emma said.
+
+“For me?”
+
+“So I could tell myself Tuesday was free either way.” She took off her coffee lid to let the drink cool. “I’d like to leave it where I put it.” He nodded, and they sat there while her coffee cooled.
 
 They took the recycling to the bin and came back to the crossing. Emma had planned to go home from there, but Daniel asked if she wanted to walk past the bicycle shop first. It was closed on Sundays. They could see the print through the glass without anybody having to move out of the way. Emma said yes. She did not take out her camera. There was nothing she needed to send anyone for the next few minutes.
 
@@ -50,13 +56,19 @@ They took the recycling to the bin and came back to the crossing. Emma had plann
 
 丹尼尔点点头。“团队会议结束后我给你打电话。如果开得太晚，我午饭时发条消息，让你知道我还记着。”
 
-风又把通知掀了起来。这回咖啡馆老板拿着一截胶带出来，把纸的下沿贴牢了。她说，平时送货的车恰好在街市开门的那个时间到。她问过主办方能不能让司机早点来，还在等新版送货安排。艾玛低头看着手里的杯子。她走过这个街角上百次，却从没想过咖啡馆开门前会收到什么货。
+丹尼尔打开日历。艾玛以为他在找哪个时段能把她排进去。他却只设了个周一中午的提醒，屏幕还没暗，就把手机放回口袋。
+
+“我差点把修图挪到今晚。”艾玛说。
+
+“为了我？”
+
+“为了好跟自己说，不管怎样，周二都是空着的。”她揭开杯盖，让咖啡散散热。“我想按原先的安排做。”他点点头。两人就坐在那儿，等她的咖啡凉一点。
 
 他们把可回收的杯子拿去扔进回收箱，回到过街处。艾玛本打算从这里回家，丹尼尔问她要不要先走去自行车店看看。店里周日不开门。他们隔着玻璃就能看到照片，也不用给谁让路。艾玛说好。她没拿相机。接下来的几分钟，没有什么东西需要发给任何人。
 
 ## 03. New Vocabulary
 
-前 10 个词或词组在正文以原形或屈折形式出现，其余条目补充活动交通、公共通知和配送场景。
+本节词表涵盖正文和补充练习中的主题词。
 
 | No. | Word | IPA | POS | 中文 |
 |---|---|---|---|---|
@@ -179,6 +191,9 @@ They took the recycling to the bin and came back to the crossing. Emma had plann
 | route（第 8 章） | check the route |
 | editing（第 13 章） | her editing work |
 | lid（第 17 章） | opening in the lid |
+
+| 扩展复习词 | 例句片段 |
+|---|---|
 | tape（第 12 章） | a strip of tape |
 | strip（第 17 章） | a strip of tape |
 | delivery（第 5 章） | her deliveries normally came |

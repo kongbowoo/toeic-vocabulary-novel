@@ -18,9 +18,7 @@ Priya asked if the coordinator would sign a short record of the meeting. She pus
 
 Emma read the addition twice. She had come with a sentence of her own ready to say. She had been going to ask whether anybody at the association understood that she still had to be able to walk past the shop. Now she pushed the glasses aside so the coordinator could sign without leaning across them.
 
-The new paper sample came on Tuesday. At the shop the mechanic put it behind the display glass. Emma crouched on the pavement and tried to read the small card underneath. A row of parked bicycles crossed the bottom of the window in reflection. She could read the amount from there, but the words about parts fell across a silver wheel.
-
-She knocked once on the glass. Inside, the mechanic lifted the card a little. Emma shook her head and pointed left. He shifted it, then stepped out beside her to see what she had seen. A man in work boots stopped behind them, read the card, and asked if he could bring his bicycle in before work on Thursday. The mechanic said he opened at eight. The man nodded, looked at the hands in the photograph for another second, and went on.
+On Tuesday the paper sample went behind the display glass. The mechanic set the separate price card just below it and shifted it left, away from the reflection of a silver bicycle wheel, then came out to check what a passerby could read. A man in work boots stopped, read that replacement parts cost extra, and asked if he could bring his bicycle in before work on Thursday. The mechanic said he opened at eight. The man took another look at the hands in the photograph before he went on.
 
 Inside, the owner was taking a call from a buyer at Anderson Retail. The buyer wanted to know who had made the window picture. One of her colleagues had walked past that morning. The owner wrote down an address and asked Emma if he could pass hers on. She asked him to give her the buyer's address instead. She wanted to decide what to send.
 
@@ -30,7 +28,11 @@ He stopped at the crossing. “An hour with the buyer in it, or an hour with me?
 
 “With you,” she said. “I just wanted to tell you what else I wanted.”
 
-He pressed the button. While they waited, he offered her a hand. She took it. Halfway across, she remembered that the later train would leave him a long walk at the other end. On the far curb she asked him what time he would get home. He told her, and she waited while he worked out whether an hour still suited him.
+He pressed the button. While they waited, she remembered that the later train would leave him a long walk at the other end. She asked what time he’d get home. He told her. Then he checked the earlier train and said he could meet on Thursday for half an hour, or stay longer on Saturday without watching the time.
+
+“Thursday,” she said. “I’d like to see you Thursday.”
+
+He held out his hand when the light changed. At the far curb she let go to take out her phone. The buyer’s address was on a slip in her pocket. She left it there, opened the message to Daniel and wrote down the hour they’d just agreed on. When he saw her doing it, he told her which door he’d wait by.
 
 ## 02. Chinese Translation
 
@@ -48,9 +50,7 @@ He pressed the button. While they waited, he offered her a hand. She took it. Ha
 
 艾玛把那句补充读了两遍。她来之前也准备好了一句话，想问协会里有没有人想过，这事过了之后，她还是要从那家店门口走过的。她把几只杯子往旁边移了移，好让协调员不用探过杯子就能签名。
 
-新纸样周二送到。师傅把它放到橱窗玻璃后面。艾玛蹲在人行道上看下方的小牌子。玻璃上倒映着一排停放的自行车，横过窗底。金额看得见，零件另收费那几个字却叠在一只银色车轮上。
-
-她在玻璃上敲了一下。师傅把牌子往上抬了抬。艾玛摇摇头，指向左边。师傅把牌子挪过去，也走出来，站到她旁边看。一位穿工作靴的男人在他们身后停下，读过牌子，问周四上班前能不能把车送过来。师傅说八点开门。那人点点头，又看了一眼照片里的手，便走了。
+周二，纸样贴到了橱窗玻璃后面。师傅把单独那张价签放在下方，往左挪开一点，避开银色车轮的倒影，再出来看看路过的人能读清哪些字。一位穿工作靴的男人停下来，读到零件另收费，问周四上班前能不能把车送来。师傅说八点开门。那人临走又看了一眼照片里的手。
 
 店里，老板正接安德森零售集团一位采购员的电话。她想知道橱窗照片是谁拍的，当天上午有位同事刚好路过。老板抄下一个地址，问艾玛能否把她的地址给对方。艾玛请他把采购员的地址给自己。她想先决定要寄什么。
 
@@ -60,7 +60,11 @@ He pressed the button. While they waited, he offered her a hand. She took it. Ha
 
 “跟你在一起。”她说，“我只是也想告诉你，另外那件事我想做。”
 
-他按下过街按钮。等灯时，他伸出一只手，她握住了。走到路中央，她才想起来，他坐晚班车，到站后还得走很长一段路。上了对面的路沿，她问他几点才能到家。他告诉了她。她等他自己算一算，这一个小时对他还合不合适。
+他按下过街按钮。等灯时，艾玛想起他坐晚班车，到站后还得走很长一段路。她问他几点才能到家。他告诉她，又查了早一班的车，说周四可以见半小时，或者周六见久一点，不用老看时间。
+
+「周四。」她说，「我想周四就见你。」
+
+绿灯亮了，他伸手过来。走上对面的路沿时，她松开手，拿出手机。采购员的地址在口袋的小纸条上，她没去掏。她点开和丹尼尔的对话，把刚说好的半小时记下来。他看她在写，就告诉她到时候在哪扇门外等。
 
 ## 03. New Vocabulary
 
@@ -164,11 +168,14 @@ He pressed the button. While they waited, he offered her a hand. She took it. Ha
 | caption（第 12 章） | about the captions |
 | claim（第 18 章） | an itemized claim |
 | record（第 19 章） | record of the meeting |
+| approve（第 9 章） | for us to approve |
+
+| 扩展复习词 | 例句片段 |
+|---|---|
 | paper sample（第 41 章） | The new paper sample |
 | mechanic（第 24 章） | the mechanic put it |
 | amount（第 17 章） | read the amount |
 | reflection（第 16 章） | window in reflection |
-| approve（第 9 章） | for us to approve |
 
 | 补充复习词 | Example | 中文 |
 |---|---|---|

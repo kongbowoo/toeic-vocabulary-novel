@@ -6,9 +6,7 @@
 
 Emma asked for a loaf and pointed to the last table by the window. The cashier told her she could sit there until closing. She paid, took her receipt, and asked whether she could get the loaf sliced. The cashier cut it in half instead, so it would fit inside the paper bag. Emma left one half in the bag and pulled a piece from the other.
 
-Behind the counter, the baker was on the phone with a wholesaler. A delivery had arrived that afternoon with the wrong flour. The sacks looked almost identical, but the label named a different product. The baker had set them aside and was reading the item code aloud. He had enough flour for Saturday morning if he opened his reserve sack. After that, he would have to change the weekend menu.
-
-Emma recognized the sound of someone turning pages while trying to stay polite. The baker said the packing slip showed the correct item, which was why his assistant had signed for the delivery. He asked whether the supplier could send a replacement on the first van in the morning. The person on the phone could authorize a return, but the driver had already left. The baker asked for written confirmation of the earliest time they could deliver.
+The baker had received the wrong flour and was asking the supplier to put the replacement on the first van. He had one sack in reserve. Emma heard him say twice that this was enough for breakfast, not for the whole weekend. After the second time, the person on the other end seemed to stop offering him Monday.
 
 Daniel called at six twenty. He had just left the office and was standing at the crossing near the bakery. He asked if she still had time to see him. Emma looked at the clock behind the till. “Ten minutes here,” she said. “Then I need to send the shop owner the proof.”
 
@@ -20,7 +18,11 @@ When he came in, she slid the bag toward him. There was flour on the chair oppos
 
 “I said I could answer on Monday, after I saw what the team needed.” He folded the top of the bag. “I used to say yes in the room and find out later what it cost me to get there.”
 
-Emma watched him fold the paper a second time. She told him how the mechanic had recognized his own hand in a photograph she thought was anonymous. The cut on his thumb had given him away. She'd spent so long looking at the wheel that she'd barely noticed the hand at all.
+Emma watched him fold the paper a second time. “Last night I kept getting up to look out of the window,” she said. “I could have put the soup away at seven. I kept thinking I might see you turn the corner before I got back to the kitchen.”
+
+He flattened the fold with his thumb. “I thought as long as I hadn’t cancelled, there was still a chance I’d get there in time.”
+
+“There was a chance for you,” she said. “I was already there.”
 
 “If you have to go,” she said, “I want you to tell me when you know. I'd like enough time to make my own plans.”
 
@@ -44,9 +46,7 @@ Emma squeezed his fingers once. She didn't invite him back. He didn't ask. When 
 
 艾玛买了一条面包，指了指窗边最后一张桌子。收银员说她可以坐到打烊。她付了钱，拿了小票，问面包能不能切片。收银员把它一分为二，好装进纸袋。艾玛把一半留在袋里，从另一半掰下一小块。
 
-柜台后面，面包师正在给批发商打电话。下午送来的面粉弄错了品种。两种面粉的袋子看起来几乎一模一样，标签上写的却是另一种产品。面包师已把货放到一边，正念出商品编号。如果拆开备用的那袋面粉，周六早上的用量还够。再往后，他就得改周末菜单了。
-
-艾玛听见翻纸的声音。她熟悉那种一边翻单据、一边努力保持客气的语气。面包师说，装箱单上写的是正确的货品，所以助手才签收了。他问供应商能否让早上的第一辆货车带来替换品。电话那头能批准退货，但司机已经下班了。面包师请对方书面确认最早能在什么时候送到。
+面包师收错了面粉，正在请供应商用明早头一辆车送来替换品。他还有一袋备用。艾玛听见他说了两遍，那袋只够卖早餐，撑不过整个周末。说到第二遍，对面似乎终于不再提周一。
 
 六点二十分，丹尼尔打来电话。他刚离开办公室，正站在面包店附近的人行横道边。他问她还有没有时间见一面。艾玛看了眼收银机后面的钟。“在这儿坐十分钟。”她说，“然后我得把校样发给店主。”
 
@@ -58,7 +58,11 @@ Emma squeezed his fingers once. She didn't invite him back. He didn't ask. When 
 
 “我说周一看完团队的需求再答复。”他折了一下纸袋口。“以前我总在会议室里先答应，再回头算这一趟得付出多少。”
 
-艾玛看着他又把袋口折了一道。她说起修车师傅怎么认出了自己的手，而她原以为照片里的人认不出来。是拇指上的伤口让他认出了自己。她一直盯着车轮看，几乎没留意画面里的那只手。
+艾玛看着他又把袋口折了一道。“昨晚我老站起来往窗外看，”她说，“七点就能把汤收了。可我总想，也许走回厨房之前，还能看见你从街角拐过来。”
+
+他用拇指把折痕压平。“我以为，只要我没取消，就还有机会准点到。”
+
+“那是你还有机会。”她说，“我已经到了。”
 
 “如果你得去，”她说，“一确定就告诉我。我想给自己留点时间，好安排自己的事。”
 
@@ -80,7 +84,7 @@ Emma squeezed his fingers once. She didn't invite him back. He didn't ask. When 
 
 ## 03. New Vocabulary
 
-前 9 词在正文以原形或屈折形式出现，其余词补充收货、退换货和库存管理场景。
+本节词表涵盖正文和补充练习中的主题词。
 
 | No. | Word | IPA | POS | 中文 |
 |---|---|---|---|---|
@@ -187,28 +191,31 @@ Emma squeezed his fingers once. She didn't invite him back. He didn't ask. When 
 | 正文复习词 | 原文复现 |
 |---|---|
 | cashier（第 10 章） | The cashier told her |
-| baker（第 11 章） | the baker was on the phone |
-| reserve（第 13 章） | his reserve sack |
-| identical（第 9 章） | looked almost identical |
-| authorize（第 13 章） | could authorize a return |
 | crossing（第 8 章） | at the crossing |
 | unopened（第 10 章） | two unopened sacks |
 | loaf（第 11 章） | asked for a loaf |
 | receipt（第 3 章） | took her receipt |
+| bakery（第 11 章） | near the bakery |
+| client（第 3 章） | The client signed off |
+| proof（第 9 章） | send the shop owner the proof |
+| stock（第 23 章） | usable stock |
+| calendar（第 13 章） | in his calendar |
+| fold（第 14 章） | folded the top of the bag |
+
+| 扩展复习词 | 例句片段 |
+|---|---|
+| baker（第 11 章） | the baker was on the phone |
+| reserve（第 13 章） | his reserve sack |
+| identical（第 9 章） | looked almost identical |
+| authorize（第 13 章） | could authorize a return |
 | supplier（第 4 章） | the supplier could send |
 | confirmation（第 9 章） | written confirmation |
 | label（第 9 章） | the label named |
 | delivery（第 5 章） | A delivery had arrived |
 | replacement（第 8 章） | send a replacement |
 | assistant（第 15 章） | his assistant had signed |
-| bakery（第 11 章） | near the bakery |
-| client（第 3 章） | The client signed off |
 | mechanic（第 24 章） | the mechanic had recognized |
-| proof（第 9 章） | send the shop owner the proof |
 | counter（第 3 章） | Behind the counter |
-| stock（第 23 章） | usable stock |
-| calendar（第 13 章） | in his calendar |
-| fold（第 14 章） | folded the top of the bag |
 
 | 补充复习词 | Example | 中文 |
 |---|---|---|

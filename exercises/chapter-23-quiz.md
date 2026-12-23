@@ -96,11 +96,11 @@ We can offer a six-week **(1) ____** and review it at the end of that period. Th
 
 ## Part 7 — Reading Comprehension (Questions 13–15)
 
-**Regional assignment — Offer note**
+**Monday client review — Coverage note**
 
-Daniel, the assignment begins next Monday. You are expected on site for the first three days. After the first week, we will send schedules two weeks in advance. If you plan to stay overnight, request written approval of the lodging cost before booking a room. Keep your receipts for approved travel.
+Daniel, your six weeks of Monday review coverage begin next Monday. We will send any schedule changes two weeks in advance. If you plan to stay overnight, request written approval of the lodging cost before booking a room. Keep your receipts for approved travel.
 
-**13. When does Daniel's assignment start?**
+**13. When does Daniel’s Monday review coverage begin?**
 
 - A. Tuesday
 - B. Wednesday

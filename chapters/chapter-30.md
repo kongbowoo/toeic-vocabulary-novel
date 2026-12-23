@@ -16,13 +16,9 @@ Emma drew a circle around the temporary bus stop on the leaflet. On Sunday she w
 
 Daniel turned away from the window. He wanted to tell her that he could take an earlier train if she asked. He had checked the timetable already. Instead, he told her what he was actually sure of: the return ticket was changeable, and he would call.
 
-The team had agreed to split the review into two parts. Daniel would walk the client through the order totals and check the one item that needed a physical sample. The regional lead would record any follow-up questions. Daniel would send a handover note before leaving, so nobody would need to wait for him to get home to find the latest figures.
+He sent the travel request only after they hung up. The regional lead would take over the follow-up on site. He could leave on the four ten without taking the rest of the meeting home with him.
 
-Emma had her own reply to send before lunch. The mechanic had looked at the mock-up and agreed by email to the leaflet cover, as long as his name stayed off the page. He agreed to print-only use. He had no objection to the fair, but he was uncomfortable with the idea of having the photograph online, where he would not know who might copy it.
-
-The association had corrected the route map. It showed Bridge Street and gave directions from the usual stop. Emma checked the attachment against the notice once more. She then sent a quotation for three hundred printed copies, with the scope written on a separate line. The digital version could use the drawing the organizer had mentioned on Saturday. She attached a small preview and said she would send the print file once the association confirmed the terms.
-
-At lunchtime, the organizer replied. They could use the drawing online and would keep the photograph on the cover of the printed leaflet. Emma saved the written consent beside the mock-up. On the delivery email she wrote *Print only — 300 copies*, even though the organizer had already agreed to the terms. Then she sent the print file. Then she closed the folder. This was the first time someone had agreed to pay to use a photograph she had taken for a different job. She sat for a moment with both feet flat on the floor, listening to the printer at the other end of the room.
+Before lunch Emma received the mechanic’s consent and the corrected map. The association could print his hand on three hundred covers with no name and use a drawing online. She wrote *Print only — 300 copies* in the delivery email and sent the file. The fee would buy more than a week of groceries. She sat for a moment with both feet on the floor. No one had paid her to reuse a picture before.
 
 Daniel walked over holding two cups. One was empty. “I was going to ask if you wanted coffee,” he said, “but I realized I hadn’t asked whether you were leaving for lunch.”
 
@@ -54,13 +50,9 @@ He did, without taking out his calendar. She told him she would answer after she
 
 丹尼尔转身背对窗户。他想告诉她，只要她开口，他可以坐更早的车。他已经看过时刻表了。最后他只说了自己能确定的事：返程票可以改签，他会打电话。
 
-团队决定把评审分成两部分。丹尼尔会给客户讲解订单合计，并核对那项需要看实物样品的内容。区域负责人会记下后续问题。丹尼尔离开前会发一份交接说明，谁要查最新的数据，都不用等他回到家。
+直到挂断，他才提交出差申请。后续问题由区域负责人在现场接手。他可以坐四点十分的车，那场会剩下的事也不用一路带回家。
 
-艾玛午饭前也有一封邮件要回。修车师傅看过样稿，回邮件同意把照片印在传单封面上，只要不在页面写他的名字。他只同意印刷版。他不介意举办集市，却不愿把照片放到网上，因为不知道会被谁复制。
-
-协会已经改好了路线图。图上标着桥街，还说明了从原公交站怎么走。艾玛又把附件和公告核对了一遍，随后报了三百份印刷品的用图价格，另起一行说明使用范围。电子版可以用主办方周六提到的那幅画。她附上一张小尺寸预览图，表示协会确认约定后，她就发印刷文件。
-
-午饭时，主办方回复了。网上可以用画，印刷传单的封面仍用照片。艾玛把书面同意和样稿放在一起。尽管主办方已经接受条款，她还是在交付邮件里写了一行：“仅供印刷，限三百份。”发出印刷文件后，她关上了文件夹。这是第一次有人同意付费使用她为另一个项目拍的照片。她双脚平放在地上，坐了一会儿，听着办公室另一头的打印机响。
+午饭前，艾玛收到了师傅的同意和改好的地图。协会可以在三百份传单封面上印那只手，旁边不写名字。网上改用画。她在交付邮件里写下「仅供印刷，限三百份」，发出了文件。这笔钱够她买一个多星期的菜。她双脚落地，坐着没动。以前还没有人为重新使用她拍的一张照片付过钱。
 
 丹尼尔拿着两个杯子走过来，其中一个是空的。“我本来想问你喝不喝咖啡，”他说，“后来想起来，我还没问你是不是要出去吃午饭。”
 
@@ -80,7 +72,7 @@ He did, without taking out his calendar. She told him she would answer after she
 
 ## 03. New Vocabulary
 
-前 10 个词或词组在正文以原形或屈折形式出现，其余条目补充交接、差旅和用图确认场景。
+本节词表涵盖正文和补充练习中的主题词。
 
 | No. | Word | IPA | POS | 中文 |
 |---|---|---|---|---|
@@ -191,6 +183,10 @@ He did, without taking out his calendar. She told him she would answer after she
 | printout（第 20 章） | over a printout |
 | timetable（第 8 章） | checked the timetable |
 | temporary（第 19 章） | the temporary bus stop |
+| regional（第 19 章） | the regional lead |
+
+| 扩展复习词 | 例句片段 |
+|---|---|
 | leaflet（第 11 章） | the leaflet cover |
 | handover（第 14 章） | a handover note |
 | mock-up（第 17 章） | looked at the mock-up |
@@ -202,7 +198,6 @@ He did, without taking out his calendar. She told him she would answer after she
 | preview（第 15 章） | a small preview |
 | digital version（第 28 章） | The digital version |
 | sample（第 9 章） | a physical sample |
-| regional（第 19 章） | the regional lead |
 | copy（第 7 章） | who might copy it |
 | figure（第 14 章） | the latest figures |
 

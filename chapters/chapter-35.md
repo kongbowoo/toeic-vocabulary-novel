@@ -26,7 +26,7 @@ Outside, she called Daniel. He had arranged to be at the shop on Thursday for tw
 
 “I know you waited.” She could hear him breathing. “I'm glad you did.”
 
-For a while neither of them hung up. A teaspoon struck a cup on his end of the line. He always left the spoon in while he drank. Once, when she had tried to take it out for him, he had covered her hand with his. She wanted to tell him to come anyway. She wanted to put her head against his shoulder for ten seconds, without having to think about who else could see them standing there. Then she looked in through the glass. The mechanic was taking his apron off its hook. He had asked her for one thing that morning, and it was still on the screen.
+For a while neither of them hung up. A teaspoon struck a cup on his end of the line. He always left the spoon in while he drank. Once, when she had tried to take it out for him, he had covered her hand with his. She wanted to tell him to come anyway. She wanted to put her head against his shoulder for ten seconds, without having to think about who else could see them standing there. Then she looked through the glass. The mechanic was taking his apron off its hook. On Thursday, if Daniel came to hold the door, she’d have to explain to the mechanic why he was there while waiting for an answer from Daniel’s own client. The man had trusted her with the one picture. She still owed him an answer about how it had got there.
 
 “Keep Thursday for your review,” she said. “I need a little time before I see you on our own.”
 
@@ -58,7 +58,7 @@ After the call, Emma received a reply from the association. They could remove th
 
 “我知道你等了。”她听得见他的呼吸，“谢谢你。”
 
-有一会儿，谁都没挂电话。那头有茶匙碰杯的声响。丹尼尔喝东西从不把茶匙拿出来。有一次她伸手去拿，他把手覆在她手上。她想说，你还是来吧。她想在他肩头靠十秒钟，不用去想谁会看见他们站在那儿。可她隔着玻璃往回看，师傅正从挂钩上取下围裙。他今天只拜托了她一件事，那条广告还在屏幕上。
+有一会儿，谁都没挂电话。那头有茶匙碰杯的声响。丹尼尔喝东西从不把茶匙拿出来。有一次她伸手去拿，他把手覆在她手上。她想说，你还是来吧。她想在他肩头靠十秒钟，不用去想谁会看见他们站在那儿。可她隔着玻璃往回看，师傅正从挂钩上取下围裙。周四要是丹尼尔还来扶门，她就得一面等他经手的客户答复，一面跟师傅解释他为什么在场。师傅只托付给她那一张照片，她还欠他一个答复：照片究竟是怎么传过去的。
 
 “周四留给你的评审吧。”她说，“我们私下见面，先缓一缓。”
 
@@ -68,7 +68,7 @@ After the call, Emma received a reply from the association. They could remove th
 
 ## 03. New Vocabulary
 
-前 6 个词或词组在正文出现，其余用于补充本章业务场景。
+本节词表涵盖正文和补充练习中的主题词。
 
 | No. | Word | IPA | POS | 中文 |
 |---|---|---|---|---|

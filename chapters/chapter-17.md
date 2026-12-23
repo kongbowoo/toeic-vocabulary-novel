@@ -42,7 +42,7 @@ That evening Daniel called from the station. He had paid the deposit on the room
 
 She could hear a train behind him. For a moment she thought she heard her own name in the announcement, then realized it was the name of a station they had passed on Saturday. She told him about Paul and the two versions of the order. Daniel asked what she would do if Paul got the job.
 
-“I’ll ask for my scores,” she said. “And then I’ll ask him if he wants a cup of tea.”
+“I’ll ask for my scores,” she said. “And then I’ll ask him if he wants a cup of tea. I think I’d want him to do that for me.”
 
 The train came in. Daniel said he had to go. Before he hung up he asked if the first Saturday still worked. Emma opened her diary and found the circle he had drawn on the timetable tucked inside it. She wrote the time of the first train beside it, in pencil, and said that it did.
 
@@ -86,7 +86,7 @@ The train came in. Daniel said he had to go. Before he hung up he asked if the f
 
 她听见他背后有火车声。一瞬间，她还以为广播念了自己的名字，随即听清是周六路过的一站。她说起保罗，还有两份申请表上那笔订单的两种讲法。丹尼尔问，要是保罗拿到岗位，她怎么办。
 
-“先问我的分数。”她说，“再问他喝不喝茶。”
+“先问我的分数。”她说，“再问他喝不喝茶。换成我，大概也希望他这么做。”
 
 车进站了。丹尼尔说得走了，挂电话前又问，第一个周六还行吗？艾玛翻开记事本，找到夹在里面的时刻表和他画的那个圈。她用铅笔在旁边写下头班车的时间，说行。
 

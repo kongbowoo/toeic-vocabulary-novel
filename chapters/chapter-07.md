@@ -8,9 +8,7 @@ At 11:48 on Saturday night, Daniel was standing by the kitchen window when a not
 
 He opened the photograph and enlarged the corner where the boats were passing under the bridge. He remembered how long they had stood there after the festival. A boy in a yellow raincoat had asked Emma what she was waiting for. “The boats,” she had told him, although they had already gone by twice. Daniel had liked that she didn't seem to mind waiting for them again.
 
-He began a reply. *Thank you for sending this.* It was the sort of acknowledgment he might send to a supplier. He left the draft open and went to wash his coffee cup. When he came back, there was a new email in his work inbox, marked *Urgent*. David had forwarded a voicemail from the client. The client wanted to know whether the revised delivery schedule could be ready by Monday noon.
-
-David had copied Emma. *No need to respond tonight*, he’d written. Daniel nearly forwarded the email to her anyway, just to have a reason to write. He pictured her seeing the subject line and putting the phone down. In the afternoon she had offered him one conversation nobody at the office needed to read. He had almost turned it back into a conversation the office could be copied on.
+He wrote *Thank you for sending this*, then heard himself saying it across a meeting table. A work message from David appeared just then, asking about a delivery schedule and telling both of them there was no need to reply tonight. Daniel nearly forwarded it to Emma. It would give him a reason to write without having to finish what she’d asked him on the bridge.
 
 At 12:04, Daniel returned to his personal inbox. He deleted the first line of his draft. *The bridge looks exactly the way I remember it. I think I wanted to stay there a little longer.* He read the sentence once more and sent it before he could change his mind.
 
@@ -34,7 +32,7 @@ Daniel pulled a chair up to the window. “Would you go back there with me next 
 
 “Only if you bring the camera this time,” she said. “I want to see what you notice.”
 
-After they hung up, Daniel put his phone down beside the clean cup. The rain had stopped. Across the street, someone in the bakery was already turning on the lights in the kitchen. He set a reminder to charge the camera battery on Friday. Then he added a second reminder for Saturday morning: *Bring two coffees.*
+After they hung up, Daniel put his phone down beside the cup. The rain had stopped. Across the street, someone in the bakery was already turning on the lights in the kitchen. He set a reminder to charge the camera battery on Friday. Then he added a second reminder for Saturday morning: *Bring two coffees.*
 
 ## 02. Chinese Translation
 
@@ -42,9 +40,7 @@ After they hung up, Daniel put his phone down beside the clean cup. The rain had
 
 他打开照片，放大了小船从桥下经过的那一角。他想起文化节结束后，他们在桥上站了很久。有个穿黄色雨衣的男孩问艾玛在等什么。“等船呀。”她告诉他，尽管那些船已经过去两趟了。丹尼尔喜欢她那副一点也不介意再等一回的样子。
 
-他开始写回信。“谢谢你发来照片。”这口气像极了他给供应商回的收件确认。他把草稿留在屏幕上，去洗咖啡杯。回来时，工作邮箱里多了一封标着“紧急”的邮件。戴维转发了一条客户的语音留言。客户想知道，修改后的交付时间表能否在周一中午前准备好。
-
-戴维也抄送了艾玛，补了句“今晚不用回复”。丹尼尔差点还是把邮件转给她，只为有个开口的由头。他想象她瞥见主题，又把手机放回去。下午她给了他一次谁也不用抄送的谈话机会，他险些又把话题转回公司邮箱。
+他打了句「谢谢你发来照片」，读着像隔着会议桌说的话。戴维这时发来工作邮件，问交期，又说两个人今晚都不用答。丹尼尔差点转给艾玛。这样他就有理由给她写信，又不用回答她在桥上留给他的那半句话。
 
 凌晨零点零四分，丹尼尔回到私人邮箱。他删掉了草稿的第一行，重新写道：“这座桥跟我记得的一模一样。那时我其实还想多待一会儿。”他又读了一遍，趁自己还没改主意，把邮件发了出去。
 
@@ -68,7 +64,7 @@ After they hung up, Daniel put his phone down beside the clean cup. The rain had
 
 “这回得你带相机，”她说，“我想看看你会留意到什么。”
 
-挂断电话后，丹尼尔把手机放在洗干净的杯子旁。雨停了。对面面包店的厨房里，已经有人打开了灯。他设了个提醒，周五给相机电池充电。接着，他又给周六早晨设了一条提醒：“带两杯咖啡。”
+挂断电话后，丹尼尔把手机放在杯子旁。雨停了。对面面包店的厨房里，已经有人打开了灯。他设了个提醒，周五给相机电池充电。接着，他又给周六早晨设了一条提醒：“带两杯咖啡。”
 
 ## 03. New Vocabulary
 

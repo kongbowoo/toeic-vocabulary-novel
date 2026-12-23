@@ -32,7 +32,7 @@ She shook her head. The light changed and neither of them crossed. “I want to 
 
 Daniel unfolded the page, then refolded it along the same crease. “What do you need now?”
 
-“To go home on my own tonight.”
+“To go home on my own tonight.” She nearly asked him to walk her as far as the bakery instead. She knew the exact doorway she would ask him to stop at. She could picture him waiting at that door while she went on. She didn’t want to give him another place to wait.
 
 He moved half a step back from the curb. She crossed at the next light. On the other side she turned. He was still where she had left him, the folded page hanging by his leg. He raised it a little. She raised her empty hand.
 
@@ -66,13 +66,13 @@ He moved half a step back from the curb. She crossed at the next light. On the o
 
 丹尼尔展开纸，又顺着同一道折痕折起来。“那你现在需要什么？”
 
-“今晚自己回家。”
+“今晚自己回家。”她差一点改口，请他送到面包店。她甚至想好了要在哪一扇门前叫他停下。她想象得出，他会在那扇门前站着，看她走远。她不想再给他一个等她的地方。
 
 他从路沿往后退了半步。下一次绿灯亮起，她过了马路。到了对面，她回过头。他还站在她离开时的地方，折好的纸垂在腿边。他抬了抬那张纸。她也举起空着的手。
 
 ## 03. New Vocabulary
 
-前 4 个词或词组在正文出现，其余用于补充本章业务场景。
+本节词表涵盖正文和补充练习中的主题词。
 
 | No. | Word | IPA | POS | 中文 |
 |---|---|---|---|---|

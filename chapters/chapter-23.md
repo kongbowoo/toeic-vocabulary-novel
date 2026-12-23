@@ -24,31 +24,29 @@ Priya was in the kitchen, running hot water into a cup. Emma waited until she ha
 
 Emma put her phone down on the windowsill. She had been ready to thank Priya for making the new job possible. Instead she asked what the stock reports involved. Priya explained that two suppliers sent their figures late on Monday, which was exactly when clients tended to call. By the time she finished, Emma had stopped thinking of the free half day as something the manager could grant on her own.
 
-Daniel came to Emma's desk at eleven. He had been offered the regional assignment. The first three days on site were confirmed, and after the first week he would get two weeks' notice of his schedule, as promised. There was a start date in the letter, but the lodging arrangements were still open. His manager had asked him to say yes before they booked anything.
+At eleven, Daniel called from the northern office. He had agreed to lead the Monday review for six weeks. The first one would be next Monday. His manager had put the schedules in writing and would continue to send any changes two weeks in advance.
 
-“Are you going to?” Emma asked.
+“I thought we were talking about it on Sunday,” Emma said.
 
-“I want to. I asked them to confirm which expenses they can approve, and when I need to request approval.” He paused. “I didn't ask them to move the start date.”
+“We did talk.”
 
-“When is it?”
+“After you’d said yes?”
 
-“Next Monday.”
+There was a pause. “On Saturday. They said I could have the account if I took every Monday. I had the reply open on my phone. I thought if I asked you first, you’d feel you had to tell me to go.”
 
-Emma turned toward the window. A bus was waiting at the light, its doors still open. She had thought there would be at least one ordinary week between the decision and the first trip. Daniel asked if she wanted him to speak to the manager again.
+She remembered the station and the gloves she’d put by the door. She had met him as promised. He had got off the train knowing he already owed her a conversation and let her spend the afternoon as if he didn’t.
 
-“When did you decide to take it?” she asked.
+“I would have told you I wanted another hour on Sunday mornings,” she said. “You could still have said yes. I wanted you to hear it before you did.”
 
-“Last night. I wanted to tell you once it was settled. I thought if I asked first, you'd feel you had to tell me to go.”
+He asked if she wanted him to give the review back.
 
-“I would have told you I wanted you here. You could still have gone.” She looked down at the place on the table where their hands usually met. Neither of them moved.
+“I want you to decide whether you mean to do it. And tell me what train you’ll actually be on.”
 
-“Leave it with the manager,” she said. “I want to know what time your train is.”
-
-He looked at the letter, though the answer wasn't on it. Then he said he would check. Emma asked him to send her the time when he knew. She had promised herself she wouldn't arrange his journey for him, but she could still walk to the station if he wanted company.
+The line went quiet. She let him look it up. She could still choose whether she wanted to walk to the station with him.
 
 Her written offer arrived at eleven twenty. Emma read it twice. It described the photography arrangement as a trial and named a date to review it. It said nothing about the stock reports. In her reply she thanked the manager and asked who would take them on Mondays.
 
-At the end of the afternoon, Daniel left a note beside her keyboard. The train left at seven twelve. Underneath, he had written that there was a bakery by the station that opened at six thirty. Emma put the note in her coat pocket without folding it.
+At the end of the afternoon, Daniel sent the train time: seven twelve. Below it he wrote that the station bakery opened at six thirty. Emma copied both times onto the back of her offer letter. She didn’t write back that she’d be there.
 
 ## 02. Chinese Translation
 
@@ -72,36 +70,34 @@ At the end of the afternoon, Daniel left a note beside her keyboard. The train l
 
 艾玛把手机放在窗台上。她本来准备感谢普丽娅成全了这份新工作，却转而问起库存报表具体要做什么。普丽娅解释，有两家供应商周一总要很晚才交数据，而客户偏爱在那个时候打电话。等她说完，艾玛已经不再把这半天空闲当成经理一个人就能给的东西。
 
-十一点，丹尼尔来到艾玛桌边。他拿到了外地派驻的录用通知。最初三天的到岗已经确认。第一周后，日程会按约提前两周通知。信上写了开始日期，但住宿安排还没定。经理要他先答应，再订住宿。
+十一点，丹尼尔从北边办公室打来电话。他答应了连续六周主持周一的例会，头一次就在下周一。经理把日程写进了邮件，此后有变动，仍然提前两周通知。
 
-“你打算答应吗？”艾玛问。
+“我们不是说好周日谈吗？”艾玛问。
 
-“我想去。我请他们确认哪些费用能批、我得什么时候申请。”他顿了一下，“我没请他们推迟开始日期。”
+“我们谈过了。”
 
-“哪天开始？”
+“在你答应之后？”
 
-“下周一。”
+他顿了一下。“周六就答应了。他们说，如果我能保证每周一到场，那个客户就由我来跟。回复已经在手机上写好了。我想，要是先问你，你会觉得只能劝我答应。”
 
-艾玛转头望向窗外。一辆巴士正在等红灯，车门还开着。她原以为，从作出决定到第一次出差，中间至少还有一个平常的星期。丹尼尔问她，要不要自己再去跟经理谈谈。
+她想起车站，想起放在门边那双手套。她照约定去接了他。他下车时就知道欠她那番话，却让她把整个下午过成了另一个样子。
 
-“你是什么时候决定接受的？”她问。
+“我会说，我想周日早上跟你多待一个小时。”她说，“你还是可以答应。我只是想让你在答应之前听见这句话。”
 
-“昨晚。我想等定下来再告诉你。我怕先问你，你会觉得非得劝我去。”
+他问，要不要把例会交回去。
 
-“我会告诉你，我希望你留下。你还是可以去。”她低头看着桌上两人的手平常会碰到的地方。这次，谁也没伸手。
+“我想让你自己决定，到底想不想做。然后告诉我，你到底坐哪班车。”
 
-“经理那边不用再谈了。”她说，“我想知道你坐几点的火车。”
+电话里静下来。她等他自己查。到时候愿不愿意陪他走到车站，她还可以自己决定。
 
-他看了一眼信，答案却不在上面。他说会去查。艾玛请他查到后把时间发给她。她答应过自己不替他安排行程，但他要是想有人陪，她还是可以走去车站。
+书面录用通知到了。艾玛读了两遍。上面把拍照时间写作试行安排，也注明了回顾日期，唯独没提库存报表。她在回复里感谢经理，又问周一的报表由谁接手。
 
-十一点二十分，她的书面录用通知到了。艾玛读了两遍。上面把拍照时间写作试行安排，也注明了回顾日期，唯独没提库存报表。她在回复里感谢经理，又问周一的报表由谁接手。
-
-快下班时，丹尼尔在她键盘旁留了张纸条。火车七点十二分开。下面还写着，车站旁有家面包店，六点半开门。艾玛没折那张纸，直接放进了外套口袋。
+快下班时，丹尼尔发来车次：七点十二。下面还有一句，车站旁的面包店六点半开门。艾玛把两个时间抄到录用信背面。她没有回说自己会去。
 
 
 ## 03. New Vocabulary
 
-前 13 词出自正文，后 32 词补充录用条款、职责分配与试行安排。
+本节词表涵盖正文与补充练习的主题用语。
 
 | No. | Word | IPA | POS | 中文 |
 |---|---|---|---|---|
@@ -215,6 +211,9 @@ At the end of the afternoon, Daniel left a note beside her keyboard. The train l
 | duty（第 19 章） | my other duties |
 | urgent（第 4 章） | urgent calls |
 | supplier（第 4 章） | two suppliers |
+
+| 补充复习词 | 例句片段 |
+|---|---|
 | lodging（第 20 章） | the lodging arrangements |
 | expense（第 4 章） | which expenses |
 | keyboard（第 17 章） | her keyboard |

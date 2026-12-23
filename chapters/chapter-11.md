@@ -26,29 +26,33 @@ Emma chose the chair facing the window. From there she could see both the photog
 
 “No, thanks. But I'll have a refill when you've had some yourself.”
 
-He sat down. The coffee was a little too strong, so he added milk to his own cup. From upstairs came the sound of someone dragging a chair. Emma waited for the noise to stop before she spoke.
+He sat down and added milk to his coffee. Someone upstairs dragged a chair across the floor. Emma waited until the noise stopped and asked whether he could hear it from the bedroom.
 
-“There's a small photo exhibition at the library next month,” she said. “They're taking submissions from people in the neighborhood. I picked two pictures last night and rewrote the email three times. In the end I sent only one.”
+“Only when they have people over.” He looked up. “Why?”
 
-“Was the bridge one of them?”
+“My landlady’s daughter is moving home. She wants my room back at the end of the month.”
 
-“Yes. And the photograph I took of you trying to balance your coffee on the railing.”
+She said it as if she were passing along a message about a change to a delivery date. He nearly asked where she was going to move. The way she was working the lid of the jam jar back and forth without closing it made him think she’d been asked that enough already.
 
-Daniel put down his cup. “You took a picture of that?”
+“I’ve got a viewing next week. Near the bakery,” she said. “The landlord says the heating works. He also said nobody’s lived there since spring.”
 
-“I haven't submitted that one. I wanted to ask first.”
+“Do you want me to come and check?”
 
-He thought of the cup, the wind and the moment her hand had slipped into his. “I'd like to see it,” he said. “Then I'll tell you.”
+She turned the jam jar so the label faced him. Her sister had written the date on it in thick black ink. “My sister offered to come. She’s good at spotting damp. She’s also good at telling people I’ll take a room before I’ve decided.”
 
-Emma showed him the image on her phone. The coffee cup was half out of the frame. He was looking down at it, smiling, with a patch of sunlight on his sleeve. He had expected to feel embarrassed. Instead he wanted to know what had made him smile just before Emma took the picture.
+“I could just come to see if the radiator gets warm.”
 
-“You were explaining that the cup was perfectly safe,” she said. “It fell over a second later.”
+“After work?” Emma asked. “I want to see it on my own first.”
 
-He laughed. “All right. You can send it.”
+“After work.”
 
-The library would hold a small reception if enough photographs came in. Emma had picked up a catering leaflet at the bakery that morning. There was a minimum order of twelve portions and a separate charge for delivery. They looked at the options, then Emma folded the leaflet and pushed it away from the coffee ring on the table.
+Emma closed the jar at last. “It has room for a second chair, I think. I’ve only seen the measurements.”
 
-“We can ask about catering once we know how many people are coming,” she said.
+“Would I get a key with the chair?”
+
+She was smiling, but he’d asked more seriously than he’d meant to. It was the look she gave him that did it. She looked straight at him, as if she were taking a moment to imagine it.
+
+“We’ll see if you can get the heating to work,” she said.
 
 A little after eleven, Emma stood up to go. Daniel reached for the paper bag to wrap the remaining bread. Before he could fold it shut, she tore off a piece and held it out to him.
 
@@ -84,29 +88,33 @@ He walked her downstairs. After she’d gone, he switched off the radio he’d l
 
 “不加，谢谢。不过等你自己喝上了，我就再来一杯。”
 
-他坐了下来。咖啡有点太浓，他便往自己杯里加了牛奶。楼上传来拖椅子的声音。艾玛等声音停了才开口。
+他坐下来，往咖啡里加了点奶。楼上有人拖椅子。艾玛等声音停了，问他在卧室里能不能听见。
 
-“图书馆下个月有个小型摄影展。”她说，“他们在征集附近居民的作品。我昨晚挑了两张，邮件改了三遍，最后只发了一张。”
+“楼上来客人的时候能听见。”他抬头，“怎么了？”
 
-“有一张是那座桥吗？”
+“房东的女儿要搬回来了。月底得把房间还给她。”
 
-“有。还有一张是你试着把咖啡杯放稳在栏杆上的照片。”
+她说得像在转告一条交货日期有变的消息。他差点问她要搬去哪儿。她手指拨着果酱罐的盖子，来回拧了几下，始终没拧紧。他想，这个问题大概已经有不少人问过她了。
 
-丹尼尔放下杯子。“你把那个拍下来了？”
+“下周约了看房，就在面包店附近。”她说，“房东说暖气没问题。又说从春天起就没人住过。”
 
-“那张我还没交。我想先问问你。”
+“要我过去看看吗？”
 
-他想起杯子、风，还有她的手滑进自己掌心的那一刻。“我想先看看。”他说，“看完再告诉你。”
+她把罐子转过来，标签朝着他。她姐姐用粗黑笔写了做果酱的日期。“我姐也说要陪我去。她一眼就能看出墙上有没有返潮。也能在我还没想好时，就跟人家说这房我租了。”
 
-艾玛在手机上调出照片。咖啡杯有一半出了画面。他正低头看着杯子笑，袖子上落着一小块阳光。他原以为自己会不好意思，却只想知道艾玛按下快门之前，自己是因为什么笑起来的。
+“我只管看看暖气片热不热。”
 
-“你那时正在解释，说杯子绝对放得稳，”她说，“一秒钟后就倒了。”
+“那你下班再过来？”艾玛问，“我想先一个人看看。”
 
-他笑了。“好，你可以发。”
+“下班过来。”
 
-如果征集到的照片够多，图书馆就会办一场小型招待会。艾玛当天早上在面包店拿了一张餐饮服务传单。最少订十二份，配送另收费。他们一起看了看选项，随后艾玛把传单折起来，推到离桌上的咖啡杯印远一点的地方。
+艾玛终于拧紧了盖子。“我想那里摆得下第二把椅子。现在还只看过尺寸。”
 
-“等知道有多少人来，我们再问餐饮服务的事。”她说。
+“有了椅子，能再给我一把钥匙吗？”
+
+她在笑。他那句话问得比原来想的认真些，是她看他的样子让他认了真。她就那么看着他，像是真花了一点时间想象那把钥匙。
+
+“先看你能不能把暖气弄响。”她说。
 
 十一点刚过，艾玛起身准备走。丹尼尔伸手去拿纸袋，想把剩下的面包包起来。他还没来得及折上袋口，她就掰下一块递给他。
 
@@ -120,7 +128,7 @@ He walked her downstairs. After she’d gone, he switched off the radio he’d l
 
 ## 03. New Vocabulary
 
-前 26 词出自正文（含词形变化），后 19 词补充餐饮预订与活动筹备场景。
+词表涵盖早餐、面包店和补充练习中的餐饮预订用语。
 
 | No. | Word | IPA | POS | 中文 |
 |---|---|---|---|---|
@@ -229,14 +237,10 @@ He walked her downstairs. After she’d gone, he switched off the radio he’d l
 | display（第 6 章） | the display case |
 | sample（第 9 章） | a sample of the sourdough |
 | level（第 10 章） | I borrowed a level |
-| exhibition（第 6 章） | a small photo exhibition |
-| neighborhood（第 8 章） | people in the neighborhood |
-| railing（第 8 章） | your coffee on the railing |
-| submit（第 2 章） | I haven't submitted that one |
-| charge（第 4 章） | a separate charge |
 | wrap（第 10 章） | wrap the remaining bread |
+| label（第 9 章） | label |
 
-正文指定复习 9 词。下表补充复习 16 词。
+正文指定复习 5 词。下表补充复习 16 词。
 
 | 补充词与来源 | 复习句 | 中文 |
 |---|---|---|

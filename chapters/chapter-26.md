@@ -10,25 +10,17 @@ On Friday afternoon, Emma took a test print to the bicycle shop. She had eaten t
 
 Emma had cropped out his face. She had assumed that no one would be identifiable in the print. She asked whether he would be comfortable with the shop putting it in the window. He said yes, provided she left his name out of the caption. She made a note on the back of the proof while he went to fetch the shop owner.
 
-They moved an old price card out of the display case. As soon as Emma held up the print, a strip of glare crossed the wheel. The glossy paper showed the reflection of the pavement more clearly than it showed the mechanic's fingers. The owner held up a matte sample in the same spot. The fingers came back into view.
+The owner held the print against the window. A passing bus wiped the mechanic’s fingers from the glossy paper. They tried matte stock and went outside. The hand was clear, but the hours were too small. Emma marked the two changes and agreed to send a revised proof that evening. The owner could order the reprint after checking the hours.
 
-“I'll use matte paper,” Emma said. “Can we check the lettering from outside?”
-
-They taped the proof to the glass and went out. From the curb, Emma could read the headline but not the shop hours. She drew a line through the old font size on her sheet. The owner wanted to put all their services under the photograph. They agreed to keep only the opening hours and one line about repairs, so that someone walking past could read the whole thing without stopping.
-
-Back inside, Emma set her phone face down to hide its bright screen and laid the proof on the counter. It was upside down from where the owner stood, so she turned it toward him. Daniel had sent a message after the nine o'clock review. The stock team had supplied both missing figures before the call, and the client had approved the totals. He had also asked whether she wanted to have dinner that evening. She had replied that she would be at the shop until after five and would make her own plans from there.
+Daniel’s message was still waiting on her phone. The morning review had gone through. He wanted to know if she was free for dinner. At home, she knew, there was soup for two. She was tempted to say yes and offer to put it on as soon as she got back. That would give her something to do all the way up to the moment he did or didn’t knock.
 
 Now he called to say the manager wanted him to stay for a follow-up. He could probably come by six, he said, but he couldn't confirm it yet. There was a short silence. Through the glass, Emma saw the owner straighten the proof by lifting one corner of the tape.
 
 “Let's leave tonight open,” she said. “Tell me when you know what time you'll finish. I'll tell you where I am.”
 
-Daniel said he would. Emma put the phone down. The owner asked if the print could go up on Saturday morning. She said she could send a revised proof that evening, but she would wait for him to approve the layout before ordering a reprint. They wrote down who would check the hours and who would send the file. The owner put the sheet in the display case so he would see it when he opened up.
+Daniel said he would. Emma put the phone in her coat pocket and walked to the bakery. Through the glass she saw two whole loaves left. Half would have done for supper, but she wanted bread for toast in the morning. There was no need to decide yet what she would do with the rest.
 
-Outside, the pavement had begun to dry around the drain. Emma took a photograph of the shop window from across the street. In the new picture she could see the mechanic's hand, the edge of a passing bus, and the owner standing on a stool to take down the proof. She sent Daniel that picture while she walked toward the bakery.
-
-His reply came just as she reached the door. “I can see the hand this time,” he wrote. “Where are you?”
-
-Emma looked at the bread through the glass before she answered. “At the bakery. I'm buying a loaf. If you're free later, call me when you leave.”
+At the window she typed where she was. She could have added that she’d be there until six, then until half past. Instead she wrote, “If you’re free later, call me when you leave.” She put the phone away and pushed open the bakery door.
 
 ## 02. Chinese Translation
 
@@ -38,29 +30,21 @@ Emma looked at the bread through the glass before she answered. “At the bakery
 
 艾玛裁掉了他的脸，原以为谁也认不出照片里的人。她问他介不介意店里把照片贴在橱窗上。他说可以，只要别在图片说明里写他的名字。师傅动身去找店主时，她把这条要求记在了校样背面。
 
-他们从展示柜里撤下一张旧价目牌。艾玛刚举起照片，一道刺眼的反光就横在车轮上。亮面的相纸把人行道照得比师傅的手指还清楚。店主在同一个位置举起一张哑光样纸，手指这才重新看得见。
+店主把照片举到窗前。一辆公交车开过，亮面相纸上的反光把师傅的手指抹掉了。两人换成哑光纸，走到店外再看。手看得清，营业时间的字却太小。艾玛记下两处改动，说晚上发新版校样，店主核对完营业时间再安排重印。
 
-“我会用哑光纸。”艾玛说，“我们能到外面看看字清不清楚吗？”
-
-他们用胶带把校样贴到玻璃上，然后走出去。站在路边，艾玛能看清大标题，看不清营业时间。她在工作单上划掉原定的字号。店主本想把店里的服务全列在照片下，两人商量后决定只留下营业时间和一行修车说明，好让路过的人不用停下也能读完。
-
-回到店里，艾玛把手机屏幕朝下扣好，挡住屏幕的亮光，又把校样铺到柜台上。店主站在对面，看到的照片是倒着的，她便把校样转过去朝向他。九点评审结束后，丹尼尔发过消息。库存团队在通话前补齐了两个缺失的数字，客户也确认了合计数。他还问她晚上想不想一起吃饭。她回说五点以后才会离开店里，之后自己会安排。
+丹尼尔的消息还在手机上。早上的评审过了，他问她晚上有没有空。她知道家里还有两人份的汤。她差点就答应，说回去便热汤。这样一直到他敲门，或是没来敲门，她总有点什么事可做。
 
 这时丹尼尔打来电话，说经理想让他留下来跟进。他说自己大概能在六点到，但还定不下来。电话里安静了一会儿。隔着玻璃，艾玛看见店主揭起胶带一角，把校样扶正。
 
 “今晚先不定吧。”她说，“等你知道几点能走了就告诉我。我也会告诉你我在哪儿。”
 
-丹尼尔说好。艾玛放下手机，店主问照片能不能在周六早上贴出来。她说晚上可以发一份修订校样，等他确认版式后再安排重印。他们记下由谁核对营业时间、由谁发文件。店主把那张纸放进展示柜，第二天开门时就能看见。
+丹尼尔说好。艾玛把手机塞进外套口袋，走去面包店。隔着玻璃，她看见还剩两条整面包。晚饭原本半条就够，可她明早还想吃烤面包。剩下的要怎么吃，眼下用不着决定。
 
-出来时，排水口周围的人行道已经开始干了。艾玛站在街对面拍了张橱窗。这次的照片里，有修车师傅的手，有经过的公交车的一角，还有站在凳子上取下校样的店主。她一边往面包店走，一边把这张照片发给丹尼尔。
-
-刚走到店门口，丹尼尔的回复就到了。“这次我看清那只手了。”他写道，“你在哪儿？”
-
-艾玛看了眼玻璃里摆着的面包，才回道：“在面包店，我要买条面包。你晚点有空的话，下班时给我打电话。”
+站在橱窗边，她打字告诉他自己在哪儿。本可以再加一句，她会等到六点，或者六点半。她只写：「你晚点有空的话，下班时给我打电话。」她收起手机，推开面包店的门。
 
 ## 03. New Vocabulary
 
-前 11 词在正文出现，其余词补充印刷、版式与陈列场景。
+本节词表涵盖正文和补充练习中的主题词。
 
 | No. | Word | IPA | POS | 中文 |
 |---|---|---|---|---|
@@ -169,25 +153,28 @@ Emma looked at the bread through the glass before she answered. “At the bakery
 | proof（第 9 章） | pulled out the proof |
 | caption（第 12 章） | out of the caption |
 | counter（第 3 章） | onto the counter |
-| reflection（第 16 章） | the reflection of the pavement |
 | crop（第 12 章） | cropped out his face |
 | tape（第 12 章） | one corner of the tape |
-| layout（第 12 章） | approve the layout |
 | silence（第 6 章） | a short silence |
+| confirm（第 6 章） | confirm it yet |
+| fold（第 14 章） | the fold of her bag |
+| cracker（第 25 章） | Thursday's crackers |
+| mechanic（第 24 章） | The mechanic brushed |
+
+| 扩展复习词 | 例句片段 |
+|---|---|
+| reflection（第 16 章） | the reflection of the pavement |
+| layout（第 12 章） | approve the layout |
 | screen（第 25 章） | bright screen |
 | stool（第 15 章） | standing on a stool |
 | bakery（第 11 章） | toward the bakery |
 | approve（第 9 章） | approved the totals |
-| confirm（第 6 章） | confirm it yet |
 | repair（第 24 章） | one line about repairs |
 | figure（第 14 章） | both missing figures |
 | sample（第 9 章） | a matte sample |
-| fold（第 14 章） | the fold of her bag |
 | photograph（第 6 章） | a photograph of the shop window |
-| cracker（第 25 章） | Thursday's crackers |
 | loaf（第 11 章） | buying a loaf |
 | street（第 18 章） | across the street |
-| mechanic（第 24 章） | The mechanic brushed |
 
 | 补充复习词 | Example | 中文 |
 |---|---|---|

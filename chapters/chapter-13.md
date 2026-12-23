@@ -26,6 +26,8 @@ He looked at her. She had nearly added that she hadn’t made up her mind. It wo
 
 “Then I’d better find my references,” he said.
 
+He kept the application open. “My son gets out of school at three fifteen. The only reason I can collect him is that I’m allowed to finish early twice a week here. I don’t know who I’d ask about that in the northern office.” Emma had always thought Paul was the first man in the building because he liked getting to the phone before anyone else. She asked if he wanted her to show him where to put the request.
+
 At lunchtime Emma went to the bank and paid the second part of the deposit. On her way back she collected the keys. The landlord had slipped them onto two plain rings, one for each door. The spare set would be ready on Monday. She thanked him and put both rings in the same pocket. On the walk back they tapped against each other.
 
 Daniel was at her desk when she returned. He had brought the salary figures she had asked for, including the travel allowance and the date it would end. He put the sheet face down.
@@ -69,6 +71,8 @@ Back at her desk the application form was still open. The first question asked f
 他看着她。她险些补一句，还没想好。这样保罗眼下能好过几分钟，她却要一整天从他桌边走过去，什么也不说。
 
 “那我得找找推荐人的联系方式。”他说。
+
+他没关申请表。“我儿子三点一刻放学。这边准我一周两次早下班，我才能接他。去了北边，我都不知道这事该找谁问。”艾玛一直以为，保罗第一个到公司，是喜欢抢在别人前头接电话。她问，要不要指给他看，这个要求可以填在哪一栏。
 
 午休时艾玛去了银行，付清第二笔押金。回来的路上她领了钥匙。房东把两把钥匙分别串在两个素圈上，一扇门一把。备用的周一配好。她道了谢，把两个钥匙圈塞进同一个口袋。走回去时，它们一路轻轻碰响。
 

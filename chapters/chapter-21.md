@@ -1,82 +1,70 @@
 # Chapter 21 — Before Noon
 
-![Daniel stops by Emma's desk as she checks her application](../assets/images/chapter-21.jpg)
+![Earlier edition illustration of Emma and Daniel at a desk](../assets/images/chapter-21.jpg)
 
 ## 01. Story
 
-At nine on Friday, Emma opened the application portal. A countdown in the corner told her she had three hours left. She had finished the statement on Thursday, but she wanted to check the final attachment away from home, without the sound of Daniel turning pages beside her. She read it once on screen, then printed it and read it again.
+At nine on Friday, Emma opened the two application pages she’d kept beside each other all week. The northern job paid more. It also listed weekend cover in the small print. The local team planned deliveries rather than selling them. At last she could see a reason to open one of the pages that had nothing to do with how far it was from Daniel’s room.
 
-Only one sentence still bothered her. The manager had said they could discuss Monday afternoons. Emma had written that she managed her time well enough to take on both kinds of work. It was true, but it did not tell the person reading the application what she was asking for. She changed the sentence to a request for a fixed half day, subject to coverage. She would rather have the discussion now than wait until someone had promised her the job.
+She dug out her lease. Getting out early meant paying two months’ rent unless the landlord found another tenant. She had four weeks left on her temporary assignment. She could cover both rents for a month, perhaps. She had worked this out before. This time she put the numbers in a notebook instead of closing the lease and letting the decision wait.
 
-At half past ten, Daniel came to her desk with a folded sheet from human resources. They had answered his questions. The first week would require three consecutive days at the regional office. After that, the manager would set the days two weeks in advance. Overnight lodging could be reimbursed with prior authorization. Daniel had underlined the word *prior*.
+At half past ten Daniel called from the northern office. His manager had asked whether he could cover a Monday review for the next six weeks. The client was moving its first meeting to eight thirty. He could get there from the south on the seven twelve, but if he missed it, someone else would have to take the call.
 
-“They didn't say whether the same days would be protected every week,” he said.
+“Do you want the extra work?” she asked.
 
-“They did tell you how much notice you'll get.”
+“I want to learn the account. I don’t want to tell you on a Sunday night that I have to leave before you’re awake.”
 
-“Yes.” He looked down at the sheet. “I can plan with that.”
+“You can tell me now.”
 
-Emma could see where he had crossed out one of his questions in pen. She thought about asking which one it was. Then a message from Priya appeared in the corner of her screen. Could Emma check a number before the client call?
+“Nothing’s settled yet.”
 
-When she got back, Daniel had submitted his application. He showed her the confirmation email without opening it. Emma sat down to submit hers. The portal accepted the statement, but a warning appeared next to the work sample. Her file exceeded the size limit. She had attached the whole presentation by mistake.
+Emma looked at the two application tabs. Neither could tell her what her kitchen would feel like on Sunday night. “Can we talk about it tomorrow? I’d like to tell you which job I’m applying for without finding out at the same time which train you’ve booked.”
 
-For a moment she looked at the clock instead of the screen. Then she opened the sample she had prepared, a single page with the original forecast, the revised total, and the handover note. Priya's name was visible at the bottom. Emma asked her permission to include it before uploading the page. Priya read the note and pointed to the date.
+He said yes. Before the call ended he asked her to send him the descriptions, then stopped. “Only if you want a second opinion.”
 
-“That was Tuesday, not Thursday,” she said.
+“I’ll show you the one I choose.”
 
-Emma corrected the date. This time the portal accepted both files. She checked the preview and pressed Submit. The receipt arrived at eleven forty-six. It listed the documents by name. She saved it in the same folder as her draft and went to the kitchen to get a glass of water.
+The northern office was looking for an account assistant. The local one wanted someone who could decide what went on a truck when two customers had been promised the same space. Emma knew what happened when that decision landed on someone who hadn’t heard either promise. She’d been that person often enough. She started her statement with the day she’d learned to ask which parts of an order the customer actually needed by Friday. It was the same incident she’d described to the panel that chose Paul. This time she left out the bit about how quickly she’d answered the phone. She wrote what she would have liked to know before it rang.
 
-Daniel was standing by the sink. She told him about the wrong date. He smiled and admitted that the question he had crossed out was whether he could guarantee being home on Sundays. It had seemed too personal to ask at work.
+She read it out to herself once. The office kettle clicked off behind her. Paul had come in without her noticing. He leaned over the back of an empty chair and asked if she wanted tea. She said yes. He didn’t ask what she was writing. She remembered the day she’d promised herself she would make him a cup if he got the job. Now she let him make one for her.
 
-“It would have been a fair question,” Emma said. “I just don't know if anyone could promise you the answer.”
+When Priya came past, Emma asked if she could include the handover note in her local application. It showed where the customer’s requested dates and the warehouse’s daily capacity had clashed. The note had Priya’s name on it. Priya agreed and pointed out a wrong date. Emma corrected it, checked the preview and sent the application before noon.
 
-“Does that mean I shouldn't buy bread?”
-
-“It means you should buy it this week. Next week we can work out next week.”
-
-Someone came in behind them for a mug, and Daniel moved out of the way. He laid the folded sheet on the counter, then turned it over and wrote the name of the bakery near Emma's flat. Her phone rang before he could ask what time it opened. She held up nine fingers, and he wrote that down as well.
-
-Back at her desk, Emma saw that her status had changed from *Draft* to *Received*. She closed the tab. There was nothing more she could do to make it say anything else that morning.
+She closed the northern listing. What had made her hesitate was the possibility of buying bread in Daniel’s street on an ordinary weekday. She could still want that. But she didn’t want the job that would keep her away from it on Saturdays.
 
 ## 02. Chinese Translation
 
-周五上午九点，艾玛打开申请系统。角落里的倒计时显示还剩三个小时。她周四就写完了申请陈述，却想离开家以后再检查一遍最终附件，耳边没有丹尼尔翻纸的声音。她在屏幕上读了一遍，又打印出来读了一遍。
+周五九点，艾玛打开那两个并排放了一周的申请页面。北边的岗位工资高一点，小字里却写着周末轮班。本地的团队负责排定交付计划，不做销售。她终于找到一个打开某份申请的理由，和办公室离丹尼尔住处有多远无关。
 
-只有一句话还让她在意。经理说过，周一下午的安排可以讨论。艾玛写的是，她能安排好时间，同时做好两类工作。话是实话，但读申请的人还是不知道她在请求什么。她改成了申请固定留出半天，前提是工作有人接手。她宁愿现在就谈，也不愿等别人答应给她这个岗位之后再提。
+她翻出租约。要提前搬走，得多付两个月房租，除非房东能找到下一位租客。她的临时工作还剩四周。两边的房租，她或许能同时付一个月。这笔账以前算过。这回她把数字写进本子，没有再合上租约，把决定往后拖。
 
-十点半，丹尼尔拿着人力资源部给他的一张折好的纸来到她桌边。他问的几个问题有了答复。第一周得连续三天去区域办公室。此后经理会提前两周排定到岗日期。住宿可以报销，但要事先获批。丹尼尔在“事先”下面画了线。
+十点半，丹尼尔从北边办公室打来电话。经理问他能不能接下来六周都参加周一的例会。客户把晨会挪到了八点半。他从南边回去，可以坐七点十二那班。错过了，就得有人替他参加。
 
-“他们没说每周能不能保证是同样几天。”他说。
+“你想接这份额外的活吗？”她问。
 
-“他们倒是告诉你会提前多久通知。”
+“我想熟悉那个客户。又不想等周日晚上才告诉你，第二天我得趁你没醒就走。”
 
-“是。”他低头看着那张纸，“这样我就能做安排。”
+“你现在就可以告诉我。”
 
-艾玛看得见，他用笔划掉了其中一个问题。她正想问是哪一个，屏幕角落里跳出普丽娅的消息。客户电话之前，能不能帮她核对一个数字？
+“还没定下来。”
 
-她回来时，丹尼尔已经提交了申请。他把确认邮件给她看，没点开。艾玛坐下来提交自己的。系统收下了陈述，但工作样例旁出现了警告。文件超过了大小限制。她误把整份演示文稿附了上去。
+艾玛看着那两个申请页面。没有一个能告诉她，周日晚上厨房里会是什么样。“明天谈好吗？我想告诉你我打算申请哪份工作，不想同一刻才知道你订了哪班车。”
 
-她一时没看屏幕，只看了一眼钟。接着她打开准备好的样例，只有一页，上面是原预测、修订后的合计和交接说明。普丽娅的名字在页底。上传前，艾玛先问她能不能把名字留在上面。普丽娅读了说明，指了指日期。
+他说好。挂电话前，他问她能不能把职位说明发过去，又停了一下。“你想听第二个人的意见的话。”
 
-“那天是周二，不是周四。”她说。
+“等我选了，我把那份给你看。”
 
-艾玛改正了日期。这一次系统收下了两个文件。她看了预览，按下提交。十一点四十六分，回执到了，上面逐一列出了文件名。她把回执存到草稿所在的文件夹，去茶水间倒水。
+北边招的是客户助理。本地要找的人，得在两个客户都被许了同一辆车的货位时，决定先装谁的货。艾玛知道，让一个从没听过那两个许诺的人来做这个决定是什么滋味。那个人有好几次就是她。她在申请陈述里写起那一天，她学着先问客户，周五前真正要用的是订单里的哪一部分。还是讲给选中保罗的面试组听过的那件事。这回她没写自己接电话有多快。她写的是，电话响之前，她本来希望就知道些什么。
 
-丹尼尔站在水槽边。她跟他说了日期写错的事。他笑了笑，承认自己划掉的问题是能不能保证周日回家。在办公室问这个，他觉得太私人了。
+她把这段读了一遍。背后的电水壶咔哒一声停了。保罗不知什么时候进来了，扶着空椅子的椅背，问她喝不喝茶。她说喝。他没有问她在写什么。她想起面试那天曾对自己说，要是保罗拿到岗位，就给他泡杯茶。这一次，她让他给自己泡了一杯。
 
-“这问题可以问。”艾玛说，“只是我不知道谁能向你保证。”
+普丽娅路过时，艾玛问能不能把交接单附在本地岗位的申请上。那张纸能看出，客户要的交付日期和仓库一天能发出的货量是怎么撞在一起的。上面有普丽娅的名字。普丽娅答应了，顺手指出一个写错的日期。艾玛修改、预览，在中午之前提交了申请。
 
-“那我是不是不该买面包？”
-
-“这周你买。下周的事，下周再商量。”
-
-有人从他们身后进来拿杯子，丹尼尔往旁边让了让。他把折好的纸放在台面上，翻过去写下艾玛家附近那间面包店的名字。他还没来得及问几点开门，她的电话就响了。她举起九根手指，他也把时间记了下来。
-
-回到桌前，艾玛看见状态从“草稿”变成了“已收到”。她关掉了标签页。这个上午，她已经做不了什么，让它再变成别的字样。
+她关掉北边那条招聘信息。让她迟疑的是，她确实想过在一个普通的工作日，走到丹尼尔那条街上买面包。她仍然可以想这件事。可她不想接一份到了周六反而没法和他见面的工作。
 
 ## 03. New Vocabulary
 
-前 12 词出自正文（含词形变化），后 33 词补充资料核验、在线提交和申请跟进。
+本节词表涵盖正文与补充练习的主题用语。
 
 | No. | Word | IPA | POS | 中文 |
 |---|---|---|---|---|
@@ -182,6 +170,11 @@ Back at her desk, Emma saw that her status had changed from *Draft* to *Received
 
 | 正文复习词 | 原文复现 |
 |---|---|
+| handover（第 14 章） | the handover note |
+| preview（第 15 章） | checked the preview |
+
+| 补充复习词 | 例句片段 |
+|---|---|
 | application（第 19 章） | the application portal |
 | portal（第 18 章） | the application portal |
 | attachment（第 7 章） | the final attachment |
@@ -190,8 +183,6 @@ Back at her desk, Emma saw that her status had changed from *Draft* to *Received
 | lodging（第 20 章） | Overnight lodging |
 | exceed（第 4 章） | exceeded the size limit |
 | forecast（第 6 章） | the original forecast |
-| handover（第 14 章） | the handover note |
-| preview（第 15 章） | checked the preview |
 | receipt（第 3 章） | The receipt arrived |
 | folder（第 17 章） | the same folder |
 | draft（第 7 章） | as her draft |

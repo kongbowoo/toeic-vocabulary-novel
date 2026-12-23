@@ -18,87 +18,15 @@ The subject line read: **Urgent: Revision of Product Quotation**
 
 Their potential client in London, Anderson Retail Group, had expressed serious concerns about the preliminary quotation.
 
-Daniel opened the attached document.
+The quotation was nearly fifteen percent above the client’s budget. Michael from Finance ran a finger down the spreadsheet and said they’d be doing the work for nothing if they took fifteen percent off. Emma slid the page back to him and asked which services the client had actually asked for. Two of the charges were for work nobody had mentioned since the first meeting.
 
-According to the client's estimate, the proposed price exceeded their allocated budget by nearly 15 percent. The client had requested a detailed breakdown of expenses, including transportation charges, advertising costs, and service fees.
+By noon she’d secured a lower transport fee and Daniel had taken eight percent out of the total. It still wasn’t enough. He was about to offer a further discount when he looked up and saw the coffee he’d brought her, cold beside her hand.
 
-Furthermore, the client expected a significant discount for a large purchase.
+“Could we give them the market analysis instead?” he asked. He’d written most of it already.
 
-"This doesn't look good," Daniel said.
+“If the supplier charges more next month, we can’t promise the same price then,” Emma said. “The report’s yours to offer now.” Together they put it in the package. Sophie cleared the proposal that afternoon and Daniel booked the client call for Tuesday morning.
 
-Emma pulled a chair beside him and examined the figures.
-
-"We shouldn't panic. Let's evaluate the situation before making any decisions."
-
-They arranged an emergency meeting with the finance department.
-
-Michael, the financial director, presented a spreadsheet containing the projected revenue and operating costs.
-
-"Our profit margin is already relatively low," he explained. "If we reduce the price by 15 percent, the project may no longer be profitable."
-
-Daniel studied the figures carefully.
-
-"Is there any flexibility in our current pricing structure?"
-
-"Possibly," Michael replied. "We could negotiate with our supplier to obtain more favorable terms. However, any substantial reduction requires management approval."
-
-Emma made a suggestion.
-
-"Instead of simply lowering the price, why don't we offer an alternative package? We could adjust the scope of our services without compromising quality."
-
-Michael nodded.
-
-"That's a reasonable approach. Prepare a revised proposal, and I'll assess its financial feasibility."
-
-Back at their desks, Daniel and Emma began to analyze the client's requirements.
-
-They identified several unnecessary expenses and eliminated some optional services. Emma contacted an overseas supplier and successfully negotiated a lower transportation fee.
-
-Meanwhile, Daniel calculated the potential savings and updated the budget accordingly.
-
-By noon, they had managed to reduce the overall cost by eight percent.
-
-However, there was still a considerable gap between their quotation and the client's expectations.
-
-"We need something more attractive," Daniel said.
-
-Emma thought for a moment.
-
-"What if we provide an additional service at no extra charge? We could include a complimentary market analysis report."
-
-"That might increase the perceived value of our package," Daniel replied.
-
-"Exactly. Price isn't the only factor that influences a customer's purchasing decision."
-
-They spent the afternoon preparing a professional presentation. It included a comparison of the original and revised packages, a detailed cost analysis, and an explanation of the long-term benefits.
-
-At four o'clock, Sophie joined them to review the proposal.
-
-"I'm impressed by your progress," she said. "But remember, customer satisfaction is essential. Make sure your solution meets the client's actual needs."
-
-After receiving her approval, Daniel scheduled a video conference with the client for the following morning.
-
-By seven o'clock, most of their colleagues had left the office.
-
-Daniel leaned back in his chair and sighed.
-
-"I didn't expect my second week to be this challenging."
-
-Emma laughed softly.
-
-"Welcome to international business. Unexpected problems are part of the job."
-
-"Are you always this optimistic?"
-
-"Not always. But I believe there's usually a solution if we're willing to cooperate."
-
-Daniel looked at her.
-
-"I'm glad you're my partner."
-
-For a moment, Emma stopped typing.
-
-"I'm glad, too."
+By seven the floor was almost empty. Emma picked up the cup, took a sip before he could warn her, and made a face. She drank again anyway. He hadn’t expected her to remember, after a day of talking about the client, who’d brought it in.
 
 For a few seconds the only sound was a cleaner’s cart in the corridor. Daniel nearly opened the quotation again. He knew how to sit across from her with a problem between them. He was less sure what to do when she’d put her pen down.
 
@@ -134,87 +62,15 @@ At the elevator he pressed the button, and she slipped her hand into his for the
 
 他们在伦敦的潜在客户安德森零售集团对初步报价表达了严重关切。
 
-丹尼尔打开了邮件附件。
+报价比客户的预算高了将近百分之十五。财务总监迈克尔用手指顺着表格往下划，说真减掉十五个点，这单就白做。艾玛把纸推回去，问客户到底要了哪些服务。两项收费从头一场会以后就再没人提过。
 
-根据客户的估算，拟议价格超出了他们分配的预算近15%。客户要求提供详细的费用明细，包括运输费用、广告成本以及服务费。
+到了中午，她跟供应商谈下了运费，丹尼尔把总价降了八个百分点，还是不够。他差一点再让一轮价，抬头却看见她手边那杯咖啡，早凉了，是他早晨带来的。
 
-此外，客户希望大批量采购能够获得较大幅度的折扣。
+「能不能把市场分析报告附给他们？」他问。报告他其实已经写了大半。
 
-“情况看起来不太妙。”丹尼尔说道。
+「供应商下个月涨价，咱们就没法保证还是这个价。」艾玛说，「报告是你手上现在就有的。」两人把它写进方案。下午索菲批了，丹尼尔约了周二早晨和客户通话。
 
-艾玛拉过一把椅子坐在他旁边，仔细查看这些数据。
-
-“我们不应该慌张。在作出任何决定之前，先评估一下情况。”
-
-他们安排了一场与财务部门的紧急会议。
-
-财务总监迈克尔展示了一份电子表格，其中包含预计收入和运营成本。
-
-“我们的利润率已经相对较低了。”他解释道，“如果降价15%，这个项目可能就无法盈利了。”
-
-丹尼尔仔细研究了这些数据。
-
-“我们目前的定价结构还有调整空间吗？”
-
-“有可能。”迈克尔回答，“我们可以与供应商谈判，争取更加有利的条款。不过，任何大幅度的降价都需要管理层批准。”
-
-艾玛提出了一个建议。
-
-“与其单纯降低价格，为什么不提供一个替代方案呢？我们可以调整服务范围，同时不牺牲服务质量。”
-
-迈克尔点了点头。
-
-“这是一个合理的方法。准备一份修订后的提案，我会评估它在财务上的可行性。”
-
-回到办公桌后，丹尼尔和艾玛开始分析客户的需求。
-
-他们找出了几项不必要的费用，并取消了一些可选服务。艾玛联系了一家海外供应商，成功协商降低了运输费用。
-
-与此同时，丹尼尔计算了潜在的成本节省，并相应地更新了预算。
-
-到中午时，他们已经成功将总体成本降低了8%。
-
-然而，他们的报价与客户的期望之间仍然存在相当大的差距。
-
-“我们需要一些更有吸引力的东西。”丹尼尔说道。
-
-艾玛思考了一会儿。
-
-“如果我们免费提供一项额外服务呢？我们可以附赠一份市场分析报告。”
-
-“那可能会提高客户对我们服务方案的价值感知。”丹尼尔回答。
-
-“没错。价格并不是影响客户购买决定的唯一因素。”
-
-整个下午，他们都在准备一份专业的演示文稿。其中包括原始方案与修订方案的比较、详细的成本分析，以及对长期收益的说明。
-
-下午四点，索菲加入了他们，一起审阅提案。
-
-“你们的进展让我印象深刻。”她说，“但请记住，客户满意度至关重要。确保你们的解决方案能够满足客户的实际需求。”
-
-得到她的批准后，丹尼尔安排了第二天上午与客户进行视频会议。
-
-到了晚上七点，大多数同事已经离开办公室。
-
-丹尼尔向后靠在椅子上，叹了口气。
-
-“我没想到工作的第二周就这么具有挑战性。”
-
-艾玛轻声笑了。
-
-“欢迎来到国际商务的世界。意想不到的问题本来就是工作的一部分。”
-
-“你总是这么乐观吗？”
-
-“也不是。但我相信，只要我们愿意合作，通常就能找到解决办法。”
-
-丹尼尔看着她。
-
-“我很高兴你是我的搭档。”
-
-艾玛暂时停止了打字。
-
-“我也很高兴。”
+到七点，这一层的人都快走光了。艾玛举起杯子，他还没来得及提醒，她已经喝了一口，皱起脸，竟又喝了一口。一天下来净在说客户，他没想到她还记得是谁带来的。
 
 有几秒钟，只听见清洁车从走廊滚过去。丹尼尔差点又打开报价单。隔着一件待解决的事和她坐在一起，他知道该怎么坐。等她把笔放下，他反倒不自在了。
 

@@ -22,6 +22,8 @@ After lunch they walked to the street he had looked up. It ran down toward the r
 
 When the agent arrived, he led them up a narrow staircase. The room was clean. It had a bed, a small wardrobe and one chair with arms. Daniel tried the window. From there he could see the café where they had eaten, with its sign facing the station.
 
+Emma tried the chair. From it she could see one side of the bed and the strip of floor where his shoes would go. She’d been thinking about this room as somewhere she might be invited. It took sitting down to realize he’d be getting dressed in it every morning, on all the days she wouldn’t see him.
+
 “How much is it if I take it for a year?” he asked.
 
 The agent said the figure was the same, but the owner wanted a deposit the following Monday. He asked whether Daniel would be the only occupant.
@@ -65,6 +67,8 @@ Daniel folded the timetable into quarters and gave it to her. On the back, under
 饭后，他们走到丹尼尔查过的那条街。街道朝河边下去，路过一家关门的药房和一家开着的自助洗衣店。房间在五金店楼上。中介迟到了，两人在遮雨棚下等，读门里贴着的招租启事。水电包含在租金里，房租要提前一个月交。
 
 中介到了，领他们上一道窄楼梯。房间干净，有一张床、一只小衣柜和一把扶手椅。丹尼尔试了试窗户。从这里能看见刚吃过饭的咖啡馆，招牌朝着车站。
+
+艾玛试着坐了坐那把椅子。从这里能看见半张床，床边那一小块地板刚好放鞋。她一路在想，他以后会不会请她来。坐下来才想起，每个她不在的早晨，他都要在这间屋里起床穿衣。
 
 “租一年多少钱？”他问。
 

@@ -20,35 +20,11 @@ Daniel smiled. "I'd love to. What time should we meet?"
 
 "That sounds perfect. I'll meet you there."
 
-After the call, Daniel checked the weather forecast. The sky was clear, and the temperature was pleasant. He sent Emma a message confirming the meeting place and time.
+At noon Emma was already outside the restaurant, holding a festival program. She’d folded it so the afternoon workshop was visible. He could have asked whether she’d particularly wanted to take it. Instead he asked if she wanted him to go in with her.
 
-At noon, Daniel arrived at the restaurant. Emma was already waiting outside, holding a printed invitation.
+“Yes.” She folded the program again. “If you promise to tell me when you think something is boring.”
 
-"What's that?" he asked.
-
-"It's a program for the festival. There will be local artists, live performances, and a photography exhibition."
-
-"That sounds interesting. I haven't attended an event like this for a long time."
-
-They found a table by the window. The server handed them a menu and explained the daily specials. Emma ordered a vegetable sandwich, while Daniel chose grilled fish.
-
-During lunch, they talked about their families and their plans for the summer. Emma explained that she had recently started learning photography.
-
-"I'd like to improve my skills," she said. "The festival is offering a short workshop for beginners."
-
-"Perhaps you could show me what you learn," Daniel replied.
-
-Emma laughed. "Only if you promise to be an honest critic."
-
-After lunch, they walked toward the river. Volunteers were setting up information booths, and visitors were beginning to arrive. A guide welcomed them and pointed out the main exhibition area.
-
-The first display featured photographs of historic buildings. Emma stopped in front of a picture of an old railway station.
-
-"I love the way the photographer uses natural light," she said.
-
-Daniel looked at the photograph, then at Emma. "You notice details that most people miss."
-
-"That's because I enjoy taking my time."
+Over lunch he told her about the last local event he’d been to, the weekend after moving, when he’d left before the music because there was nobody to ask him to stay. Emma asked what he’d done with the rest of the afternoon. He’d bought bread and gone home. “Then stay for the music today,” she said.
 
 The workshop instructor asked everyone to find something that changed when they stood on the other side of it. Daniel walked away from a queue of people pointing their cameras at the old station and took a picture of a woman counting out change for the last person at her stall. It came out blurred. Emma asked him why he’d waited until the customer turned to go.
 
@@ -90,35 +66,11 @@ That night she sent him the first bridge photograph. A second message arrived be
 
 “听起来不错。我在那里等你。”
 
-通话结束后，丹尼尔查看了天气预报。天空晴朗，气温也很舒适。他给艾玛发了条信息，确认见面地点和时间。
+中午，艾玛已经在餐馆门外，手里拿着节目单，折到正好露出下午的工作坊。丹尼尔本来可以问，她是不是特别想参加，开口时却问，她想不想他也一块儿进去。
 
-中午，丹尼尔来到餐馆。艾玛已经在门外等候，手里拿着一份印刷版活动邀请函。
+「想。」她又折了一下节目单。「有哪儿觉得没意思，你得告诉我。」
 
-“那是什么？”他问。
-
-“这是文化节的活动安排。现场会有当地艺术家、现场表演和摄影展。”
-
-“听起来很有意思。我已经很久没有参加这样的活动了。”
-
-他们在窗边找了张桌子。服务员递上菜单，并介绍了当天的特色菜。艾玛点了蔬菜三明治，丹尼尔则选择了烤鱼。
-
-午餐期间，他们聊起了家人和暑期计划。艾玛说，她最近开始学习摄影。
-
-“我想提高自己的摄影技巧。”她说，“文化节为初学者安排了一场短期工作坊。”
-
-“也许你可以让我看看你学到了什么。”丹尼尔回答。
-
-艾玛笑了。“前提是你要答应做一个诚实的评论者。”
-
-午餐后，他们朝河边走去。志愿者们正在搭建咨询展位，游客也陆续抵达。一位导览员向他们表示欢迎，并指出主要展览区的位置。
-
-第一个展区展出了历史建筑的照片。艾玛在一张老火车站的照片前停了下来。
-
-“我喜欢摄影师运用自然光的方式。”她说。
-
-丹尼尔看了看照片，又看了看艾玛。“你总能注意到别人容易忽略的细节。”
-
-“因为我喜欢慢慢欣赏。”
+吃饭时，他说起上次参加这种活动，是刚搬来的那个周末。音乐没开始他就走了，没有人会叫他等等。艾玛问，那一下午剩下的时间他做了什么。他买了面包，回了家。「那今天听完音乐再走吧。」她说。
 
 工作坊里，老师请每个人挑一样东西，换个方向看，看它有什么变化。一群人举着相机对准老车站，丹尼尔从队伍里走开，去拍一个正给最后一位顾客找零钱的摊主。照片是糊的。艾玛问他，为什么非等到顾客转身才拍。
 

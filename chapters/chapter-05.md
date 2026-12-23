@@ -54,35 +54,9 @@ Emma hesitated briefly.
 
 Daniel noticed a subtle change in her expression, but he said nothing.
 
-David distributed copies of a document outlining the proposed workflow.
+David took the delivery calendar from Daniel and moved the pen back two columns. The supplier was waiting for sequential approvals from people who could read the same file at the same time. He asked Emma to call the supplier while he found out which warehouse team could take an early shipment. Daniel watched her take the pen without asking which department David meant. They had clearly done this before.
 
-"Our immediate priority is to accelerate production and ensure timely delivery. We need to allocate our personnel efficiently and minimize unnecessary delays."
-
-He recommended that they delegate routine administrative tasks to an assistant so that the core team could concentrate on more urgent matters.
-
-"We should also establish clear milestones and monitor our progress on a daily basis," he added.
-
-Daniel had to admit that David's recommendations were practical.
-
-### Working Against the Clock
-
-Throughout the afternoon, the team worked to develop a feasible solution.
-
-Daniel contacted the production department to determine whether additional shifts could be arranged. Emma negotiated with the supplier to secure an earlier shipment.
-
-David examined the existing procedures and identified several opportunities to improve productivity.
-
-"If we streamline the approval process, we can eliminate at least two days of waiting," he explained.
-
-Emma agreed.
-
-"We should also automate the preparation of routine reports. That would allow us to focus on more essential tasks."
-
-By five o'clock, they had developed a comprehensive action plan.
-
-However, several issues remained unresolved. The warehouse supervisor had not confirmed the availability of additional storage space, and the logistics team was still assessing transportation arrangements.
-
-David suggested that they reschedule a nonessential meeting and dedicate the following morning to resolving these issues.
+By five David had cut two days out of the plan. There was still no confirmed space at the warehouse. He offered to move a routine meeting the next morning so they could settle it. Daniel knew he would use that extra hour. He wished he could find a reason to dislike the man’s work.
 
 "I have another appointment this evening," he said, gathering his documents. "I'll forward the updated report to both of you before I leave."
 
@@ -96,51 +70,37 @@ Daniel pretended to concentrate on his computer screen.
 
 ### An Honest Conversation
 
-At eight o'clock, Daniel and Emma were still working.
+At eight, Daniel submitted the progress report. Emma took her coat off the back of her chair. He’d meant to ask if she wanted supper as soon as he finished. Now that he’d finished, he found himself checking the confirmation on his screen.
 
-The office was almost empty. A maintenance worker was inspecting the equipment in the hallway, and the sound of the air conditioning filled the silence.
+“Will you send me the copy you kept, Wilson?”
 
-Daniel updated the project dashboard and submitted the latest progress report.
+“It’s in the shared folder. You sent it to me ten minutes ago.”
 
-"That's the last task on today's checklist," he said.
+He looked up. Her coat was still over her arm.
 
-Emma stretched her arms.
+“You don’t call me that after eight,” she said.
 
-"We've made considerable progress. Thank you for being so reliable."
+He hadn’t known she kept track. He closed the confirmation. “I heard him ask you to dinner.”
 
-Daniel smiled, but something was bothering him.
+“And you’ve been trying to work out what ‘perhaps’ meant.”
 
-"Have you and David worked together before?"
+He could have said he was only curious how they knew each other. It was the question he would have asked at four, with David still on the other side of the room. At eight, with her coat already off the chair, it sounded worse than silence.
 
-Emma looked at him.
+“Yes,” he said. “After yesterday, I thought I could ask you to dinner again. Then I heard him ask and waited to see what you’d say.”
 
-"Yes. We collaborated on several international projects. He was transferred to another branch last year."
+Emma laid her coat back down. “David and I went out for a while, before he transferred. I said ‘perhaps’ because there were three of us at that table and I didn’t want a conversation about it in front of either of you.” She straightened the sleeve where it had caught under the chair. “I could have answered him after he left. I was cross with myself for waiting.”
 
-"I see."
+Her phone lit up. David wanted to know if she’d thought any more about dinner. She wrote back while Daniel stood there. “I told him no,” she said, putting the phone away. “We can talk about the project tomorrow.”
 
-She paused.
+He reached for his coat. “Would you like to eat with me?”
 
-"We were quite close at one time, but things didn't work out."
+She looked at him for a moment. “I was going to ask you that before you made me dig a report out of a folder it was already in.”
 
-Daniel had spent half the afternoon wondering if David had ever waited for Emma at the bottom of the stairs. Now that she had told him what had happened, he could finally ask the question he’d been avoiding. He found that he didn’t want to know the answer as much as he’d wanted to know whether he was allowed to ask.
+“You didn’t dig it out.”
 
-“I’ve been wishing he hadn’t come back,” he said. “I thought if I said that, you’d hear it as a complaint about him.”
+“No. I wanted you to look up.”
 
-“I did notice you’d started calling me Wilson.” Emma closed her laptop. “You only do that when somebody else is in the room. This afternoon you did it when it was just me.”
-
-He looked down at the laptop lid. “I didn’t think you’d notice.”
-
-“I notice how you say my name.”
-
-He could hear the ventilation shutting down at the far end of the office. Emma took her phone out. There was a message from David asking if she wanted to carry on talking over dinner. She read it once, replied, and put the phone away.
-
-“I told him he can ask me about the project in the morning,” she said. “I’m going to get something to eat. I’d like you to come.”
-
-At the elevator Daniel asked if she was tired. She said she was angry, although she didn’t entirely know at whom. He made room for her to stand with her back to the wall, where she could watch the numbers go down. On the ground floor she reached out and caught the cuff of his coat.
-
-“You can say Emma again,” she said.
-
-He did. She held on to his sleeve all the way to the street.
+They went to the elevator. On the way down he said, “Emma,” as if he still had a question, and then couldn’t think what to put after it. She caught his sleeve just above the cuff and held it until the doors opened.
 
 ## 02. Chinese Translation
 
@@ -194,35 +154,9 @@ He did. She held on to his sleeve all the way to the street.
 
 丹尼尔注意到她的表情发生了微妙的变化，但什么也没说。
 
-戴维分发了一份概述拟议工作流程的文件。
+戴维接过丹尼尔手里的交货日历，把笔往回挪了两栏。供应商还在等几个人依次审批，其实这些人完全可以同时看同一份文件。他请艾玛去联系供应商，自己找能提前收货的仓库。丹尼尔看她直接接过笔，没问他说的是哪个部门。这种事他们显然一起做过。
 
-“我们当前的首要任务是加快生产，并确保及时交付。我们需要高效地分配人员，并尽量减少不必要的延误。”
-
-他建议将日常行政事务委派给一名助理，以便核心团队能够专注于更加紧急的事项。
-
-“我们还应该设立明确的里程碑，并每天监控项目进度。”他补充道。
-
-丹尼尔不得不承认，戴维的建议很实用。
-
-### 与时间赛跑
-
-整个下午，团队都在努力制定一个可行的解决方案。
-
-丹尼尔联系了生产部门，以确定是否能够安排额外的班次。艾玛与供应商进行谈判，争取更早发货。
-
-戴维检查了现有流程，并发现了几个提高生产效率的机会。
-
-“如果我们简化审批流程，就可以减少至少两天的等待时间。”他解释道。
-
-艾玛表示赞同。
-
-“我们还应该将日常报告的编制自动化。这样就能专注于更重要的任务。”
-
-到下午五点时，他们已经制定了一份全面的行动计划。
-
-然而，仍有几个问题尚未解决。仓库主管还没有确认是否有额外的存储空间，而物流团队仍在评估运输安排。
-
-戴维建议重新安排一场非必要会议，并将第二天上午专门用于解决这些问题。
+五点前，戴维已经从原计划里挤出了两天。仓库的空位还没敲定，他提出把次日一场例会挪开，腾出时间处理。丹尼尔知道自己一定用得上那一小时。他倒希望，能挑出戴维做得不好的地方。
 
 “我今晚还有一个预约。”他一边收拾文件一边说道，“离开之前，我会把更新后的报告转发给你们两位。”
 
@@ -236,51 +170,37 @@ He did. She held on to his sleeve all the way to the street.
 
 ### 一次坦诚的交谈
 
-晚上八点，丹尼尔和艾玛仍然在工作。
+八点，丹尼尔交了进度报告。艾玛从椅背上拿起外套。他早就打算一做完就问她要不要吃晚饭。现在做完了，他却又去看屏幕上的提交回执。
 
-办公室几乎空无一人。一名维护人员正在走廊里检查设备，空调运行的声音打破了寂静。
+“你留的那份能发我一下吗，威尔逊？”
 
-丹尼尔更新了项目仪表盘，并提交了最新的进度报告。
+“在共享文件夹里。十分钟前你刚发给我。”
 
-“这是今天任务清单上的最后一项了。”他说。
+他抬头。她的外套还搭在胳膊上。
 
-艾玛伸了个懒腰。
+“过了八点，你一般不这么叫我。”她说。
 
-“我们取得了相当大的进展。谢谢你这么可靠。”
+他不知道她连这个都记着。他关掉回执。“我听见他约你吃饭了。”
 
-丹尼尔笑了笑，但有件事情一直困扰着他。
+“你就一直在琢磨，我说‘也许吧’是什么意思。”
 
-“你以前和戴维一起工作过吗？”
+他本可以说，自己只是好奇他们怎么认识。四点钟，戴维还坐在办公室另一头，这话他或许问得出口。到了八点，她的外套都拿起来了，再这么问还不如闭嘴。
 
-艾玛看着他。
+“是。”他说，“昨天过后，我本来想再约你吃饭。后来听见他开口，我就等着看你会怎么答。”
 
-“是的。我们曾经合作过几个国际项目。他去年被调到了另一家分公司。”
+艾玛把外套放回椅背上。“戴维调走以前，我们交往过一阵。那会儿桌边坐了三个人，我不想当着你们任何一个人的面谈这个，就说了句‘也许吧’。”衣袖被椅子卡住了，她把它理出来。“他走以后我就能回绝他。我气的是我自己也拖到了现在。”
 
-“原来如此。”
+她的手机亮了。戴维问，吃饭的事她想得怎么样。丹尼尔还站在那儿，她回了消息，把手机收起来。“我跟他说不去了。项目的事明天谈。”
 
-她停顿了一下。
+他伸手拿外套。“你愿意跟我去吃吗？”
 
-“我们曾经关系很亲密，但后来没能继续走下去。”
+她看了他一会儿。“你让我去找那份明明就在文件夹里的报告之前，我正打算问你。”
 
-丹尼尔用了半个下午想一件事：戴维以前有没有也在楼梯口等过艾玛。现在她把过去的事说了，他总算可以问那个绕了许久的问题。可等真能开口，他才发现，比起答案，他更想知道自己有没有资格问。
+“你也没去找。”
 
-“我一直希望他没回来。”他说，“又怕一开口，你就以为我在说他不好。”
+“是啊。我想让你抬头。”
 
-“我倒是发现，你改叫我威尔逊了。”艾玛合上电脑。“平时只有别人在场你才这么叫。今天下午就我一个，你也这么叫。”
-
-他低头看着合上的电脑。“我以为你听不出来。”
-
-“你怎么叫我，我听得出来。”
-
-办公室那头，通风设备停下来了。艾玛拿出手机，戴维问她要不要一起吃晚饭，接着聊。她看完，回了消息，把手机收起来。
-
-“我告诉他，项目的事明早可以问我。”她说，“我现在想去吃点东西，想跟你一起。”
-
-等电梯时，丹尼尔问她是不是累了。她说是生气，至于在生谁的气，也说不全。他让了个位置，她可以靠着墙，看楼层数字一个个降下来。到了一楼，她伸手捏住他的袖口。
-
-“可以叫我艾玛了。”她说。
-
-他叫了一声。她一直拉着他的袖子，出了门才松开。
+两人走进电梯。下楼时，他叫了一声“艾玛”，像是还有问题要问，接下来却想不出该说什么。她伸手捏住他袖口上方那一点布，一直捏到门开。
 
 ## 03. New Vocabulary
 

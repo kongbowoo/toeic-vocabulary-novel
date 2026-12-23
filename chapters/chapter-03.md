@@ -6,67 +6,9 @@
 
 Friday, 6:15 p.m.
 
-The first week at Global Trade Solutions had passed quickly.
+Emma came by at a quarter past six. She’d put her coat on already. She asked if he wanted coffee, then waited while he closed his mail, as if she’d be there even if he took another minute.
 
-Daniel was beginning to feel comfortable in his new position. He had attended several meetings, reviewed a number of documents, and worked closely with Emma on their international marketing project.
-
-On Friday afternoon, Emma approached his desk.
-
-"Daniel, we're finally done for the week! Would you like to get some coffee?"
-
-"That sounds wonderful. Do you know a good place nearby?"
-
-"There's a café just around the corner. They serve excellent coffee and homemade desserts."
-
-"Perfect. Let's go!"
-
-They walked through the busy streets and entered a small café with a beautiful interior.
-
-A waiter greeted them at the entrance.
-
-"Good evening. Do you have a reservation?"
-
-"No, we don't. Do you have a table for two?"
-
-"Certainly. Please follow me."
-
-The waiter showed them to a table beside the window and handed them two menus.
-
-Daniel looked at the menu carefully.
-
-"What would you recommend?" he asked.
-
-"Our most popular beverage is the caramel latte. We also have a special offer on our homemade cheesecake today."
-
-Emma smiled.
-
-"I'll have a latte and a slice of cheesecake. What about you?"
-
-"I'll have an espresso and a sandwich, please."
-
-The waiter wrote down their orders and returned to the counter.
-
-While they were waiting, Daniel noticed a photograph on Emma's phone.
-
-"Is that your family?"
-
-"Yes. That's my younger brother. He lives in London and works for a financial consulting firm."
-
-"That's interesting. Have you visited him recently?"
-
-"Not for a while. I'm actually planning a business trip to London next month."
-
-"Really? I'll probably be there, too. Our company has several potential clients in the UK."
-
-Emma looked surprised.
-
-"Perhaps we could explore the city together after work."
-
-Daniel smiled.
-
-"I'd like that."
-
-A few minutes later, their drinks and food arrived.
+They got the table by the window at the café around the corner. Emma ordered a caramel latte and took the last slice of cheesecake on offer. Daniel asked for an espresso. Her phone lit up with a picture of her younger brother in London. He was at a railway station holding a cardboard sign with her name on it, though she could have found him in that crowd without it.
 
 Emma asked what he did when he was new to a city. Daniel said he found the oldest building he could get into for free. In his last town it had been the station. For the first three Sundays he’d gone there without buying a ticket. He hadn’t thought of it as a lonely thing to do until he heard himself telling her.
 
@@ -86,79 +28,21 @@ When the waiter asked whether they wanted to pay separately, Daniel said, “Tog
 
 He looked at her. She wasn’t smiling. He tried to remember whether she’d sounded angry and realized that this was already the wrong thing to be listening for.
 
-“I was going to make it clear I’d asked you here,” he said. “I suppose I could just say that.”
+“I wanted to make it clear I was glad you’d asked me,” he said. “I suppose I could just say that.”
 
-“You could.” She put her card on the table. “I came because you asked. Let me pay for mine.”
+“You could.” She put her card on the table. “I asked because I wanted you here. Let me pay for mine.”
 
 Outside, the rain had stopped. At the corner he lifted his hand to say goodnight. Emma kept walking for three steps, then turned and lifted hers. He was still standing there. This time she laughed.
 
-“Next week,” she called. “My idea.”
+“Next week,” she called. “I’ll ask again.”
 
 ## 02. Chinese Translation
 
 星期五，下午6:15。
 
-在环球贸易解决方案公司工作的第一个星期很快就过去了。
+六点一刻，艾玛穿好外套来到他桌边，问他喝不喝咖啡。他关邮箱时，她就在那儿等，仿佛他再花一分钟，她也还是会在。
 
-丹尼尔开始逐渐适应自己的新职位。他参加了几场会议，审阅了一些文件，并与艾玛密切合作，共同推进国际市场营销项目。
-
-星期五下午，艾玛来到了他的办公桌旁。
-
-“丹尼尔，我们终于结束这一周的工作了！想不想一起去喝杯咖啡？”
-
-“听起来不错。你知道附近有什么好地方吗？”
-
-“拐角处有一家咖啡馆。他们的咖啡很棒，自制甜点也很好吃。”
-
-“太好了！我们走吧！”
-
-他们穿过繁忙的街道，走进了一家装修漂亮的小咖啡馆。
-
-一位服务员在门口迎接他们。
-
-“晚上好。请问你们有预约吗？”
-
-“没有。请问有两个人的位置吗？”
-
-“当然有。请跟我来。”
-
-服务员将他们带到靠窗的一张桌子旁，并递给他们两份菜单。
-
-丹尼尔仔细地看着菜单。
-
-“你有什么推荐的吗？”他问道。
-
-“我们最受欢迎的饮品是焦糖拿铁。今天我们自制的芝士蛋糕也有特别优惠。”
-
-艾玛笑着说：
-
-“我要一杯拿铁和一块芝士蛋糕。你呢？”
-
-“请给我一杯浓缩咖啡和一个三明治。”
-
-服务员记下他们的点单，然后回到了柜台。
-
-等待的时候，丹尼尔注意到艾玛手机上的一张照片。
-
-“这是你的家人吗？”
-
-“是的。这是我的弟弟。他住在伦敦，在一家金融咨询公司工作。”
-
-“真有意思。你最近去看过他吗？”
-
-“有一段时间没去了。事实上，我正在计划下个月去伦敦出差。”
-
-“真的吗？我可能也会在那里。我们公司在英国有几个潜在客户。”
-
-艾玛看起来有些惊讶。
-
-“也许下班后我们可以一起去逛逛这座城市。”
-
-丹尼尔微笑着说：
-
-“我很乐意。”
-
-几分钟后，他们的饮料和食物送了上来。
+街角咖啡馆靠窗那桌还空着。艾玛点了焦糖拿铁，要走特价的最后一块芝士蛋糕。丹尼尔点了浓缩咖啡。她手机亮了一下，屏幕上是住在伦敦的弟弟，举着块写有她名字的纸板站在火车站。其实不用那块纸板，她也能从人群里认出他。
 
 艾玛问他，到了陌生的城里，他通常先做什么。丹尼尔说，找一座最老的建筑，还得能免费进去。上一座城里，他找的是车站。头三个周日，他都去了，一张票也没买。这话到了嘴边，他才听出自己那时候有多孤单。
 
@@ -178,13 +62,13 @@ Outside, the rain had stopped. At the corner he lifted his hand to say goodnight
 
 他抬起头。她没笑。他想听出她是不是生气了，转念一想，自己该听的根本不是这个。
 
-“我想让你知道，是我想请你来的。”他说，“其实可以直接说。”
+“我想让你知道，我很高兴你约我来。”他说，“其实可以直接说。”
 
-“是可以。”她把卡放在桌上。“我来，就是因为你问了。我的那份让我付。”
+“是可以。”她把卡放在桌上。“我约你，就是想你来。我的那份让我付。”
 
 雨停了。到了街角，他抬手道别。艾玛往前走了三步才回过身，也举起手。他还在原地。这回她笑了。
 
-“下周还来。”她扬声说，“这回是我约你。”
+“下周还来。”她扬声说，“下回还是我约你。”
 
 ## 03. New Vocabulary
 

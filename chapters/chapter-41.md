@@ -22,7 +22,7 @@ When the mechanic let her squeeze the lever, the pads closed evenly. Then they c
 
 The owner took his hand off the price.
 
-After the girl left, he peeled the price label from the narrow proof and stuck it to a piece of white card. There was room below the wider photograph for the card on its own. He asked the mechanic to check the wording. They changed a line that sounded as if the price included replacement parts. Emma marked both changes on her copy. The owner wanted to hang the proof that morning. When she reminded him that the supplier's paper sample had yet to arrive, he laughed and made a little sign for the empty space: *Photograph coming next week*. The mechanic moved the sign an inch to the left.
+After the girl left, the owner lifted the price label off the narrow proof and put it on a card beneath the wider one. He asked the mechanic what the new card should say about replacement parts. Emma waited while the two of them agreed on the words. She’d send a second proof once the paper sample arrived.
 
 Before Emma left, the owner handed her a sealed envelope. He had found it behind the old display frame while clearing the window. Inside was a copy of her first print agreement with a note from the community association, dated two days before the promotion went live. Someone had underlined the print limit and asked whether a new permission form was needed. The reply was missing.
 
@@ -56,7 +56,7 @@ He opened his coat. An oblong paper bag was tucked under his arm, still warm thr
 
 老板把遮着价格的手移开了。
 
-女孩走后，他揭下窄版的价签，贴到一张白卡纸上。宽版照片底下还有地方，可以把价签单独摆出来。他让师傅看看措辞。两人改掉了一句容易让人误以为报价包含更换零件的话。艾玛把两处改动记在自己的校样上。老板想当天上午就挂起来。她提醒他供应商的纸样还没到，他笑了，给空出来的位置做了张小牌子，上面写着「照片下周到」。师傅把牌子往左挪了一寸。
+女孩走后，老板从窄版上揭下价签，贴到宽版下方的一张卡纸上。他问师傅，零件费用这句怎么写。艾玛等两人自己把措辞说定，答应纸样一到就再出一份校样。
 
 艾玛临走前，老板递给她一个封好的信封。他清理橱窗时，在旧展示框后面发现了它。里面有一份她最初签的印刷协议复印件，还有社区协会的一张便条，日期在推广上线前两天。有人在印量上限下划了线，问要不要再签一份授权书。后面没有回信。
 
@@ -172,11 +172,14 @@ He opened his coat. An oblong paper bag was tucked under his arm, still warm thr
 | proof（第 9 章） | the proofs out of the way |
 | wheel（第 15 章） | by the back wheel |
 | brake pad（第 31 章） | The pads closed evenly |
-| supplier（第 4 章） | the supplier's paper sample |
 | replacement（第 8 章） | wheel needed replacing |
 | frame（第 9 章） | the old display frame |
 | envelope（第 8 章） | about the envelope |
 | label（第 9 章） | the price label |
+
+| 扩展复习词 | 例句片段 |
+|---|---|
+| supplier（第 4 章） | the supplier's paper sample |
 | wording（第 20 章） | to check the wording |
 
 | 补充复习词 | Example | 中文 |

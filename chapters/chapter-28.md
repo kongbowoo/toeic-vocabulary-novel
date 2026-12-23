@@ -4,9 +4,7 @@
 
 ## 01. Story
 
-The shop owner answered Emma's email at eight on Saturday morning. He approved the layout and confirmed that the Saturday hours were correct. Emma sent the approved file to the printer and asked for one copy on matte paper. The printer had a pickup slot at ten fifteen. By eleven, she was at the bicycle shop with the print tucked between two pieces of cardboard.
-
-The owner opened the door with a dust rag in his hand. He had moved the old price card to the counter and cleaned the window twice. When they held the new print against the glass, the wheel stayed visible even when a bus passed. Emma stepped outside to check the hours. The numbers were larger now, and the line about repairs was short enough to read on the way past.
+By eleven on Saturday, the revised matte print was in the bicycle shop window. From the curb Emma could read the larger hours without stopping. She had let the owner take down the old card. Now she watched him go outside to read the new one for himself.
 
 The mechanic arrived while she was still on the pavement. He looked through the glass at the photograph and read the caption. There was no name. He tapped the window where his hand appeared and went in to put on his apron. A few minutes later Emma saw him bring another wheel out from the back room. She wondered how many wheels he had fixed since she took that picture.
 
@@ -22,17 +20,17 @@ Outside, her phone buzzed. Daniel had a late breakfast break and wanted to know 
 
 “Sunday works,” he replied. “Should I book somewhere?”
 
-Emma looked back at the window. A cyclist had stopped to read the hours, one foot still on a pedal. Behind him she could see the mechanic's hand in the picture and, farther back, the mechanic himself reaching for a tool.
+She nearly sent him the name of her usual café. Instead she told him about the fair and its Monday deadline. “If they need an answer tomorrow, I might have to stop and call the mechanic. I’d still like to see you. I wanted you to know which part I can promise.”
 
-“Let's meet at the corner at ten,” she wrote. “We can decide where to go from there.”
+“Ten at the corner,” he wrote. “If you need to make the call, I’ll go in and get us coffee.”
+
+A cyclist stopped to read the hours, one foot still on the pedal. Emma watched him glance from the sign to the mechanic inside. She didn’t send Daniel a picture. She wanted to tell him what the cyclist had done when they were actually standing together.
 
 Before she left, she took one more photograph from the pavement. This time she included the whole window. Back at her desk she put the association's card beside her keyboard, opened a new folder for the inquiry, and left the original file where it was. The card named the organizer on the front. On the back, beneath the email address, there was a small logo for the fair's sponsor. Emma recognized the lettering from a client presentation at the agency: Anderson Retail Group. She put the card with the inquiry rather than with her print receipt. The shop window was the only place the mechanic had agreed to so far.
 
 ## 02. Chinese Translation
 
-周六早上八点，店主回复了艾玛的邮件。他确认了版式，也确认周六的营业时间无误。艾玛把确认后的文件发给印刷店，要求用哑光纸印一份。印刷店安排她十点十五分取件。十一点前，她带着夹在两片硬纸板之间的照片到了自行车店。
-
-店主手里拿着抹布来开门。他已把旧价目牌移到了柜台上，把玻璃擦了两遍。他们把新照片举到窗前，一辆公交车驶过，照片里的车轮依然看得清。艾玛到外面看了看营业时间。数字比原来大了，修车说明也只有一行，走过时就能看完。
+周六十一点前，修订后的哑光印样已经贴进车店橱窗。艾玛从路边走过，不停步也看得清放大后的营业时间。旧价目牌是店主亲手撤下的。她看着他也走到街上，自己读了一遍新牌。
 
 艾玛还站在人行道上，修车师傅就到了。他隔着玻璃看照片，又读了图片说明。上面没有名字。他敲了敲玻璃，正好是照片里那只手的位置，然后进店系上围裙。过了几分钟，艾玛看见他从后屋又搬出一个车轮。她想，从拍那张照片到现在，他已经修了多少个车轮呢？
 
@@ -48,15 +46,17 @@ Before she left, she took one more photograph from the pavement. This time she i
 
 “周日可以。”他回道，“要我找个地方订位吗？”
 
-艾玛回头看向橱窗。一位骑车人停下来看营业时间，一只脚还踩在踏板上。透过玻璃，她看见照片上师傅的手，也看见店里的师傅本人正伸手去拿工具。
+她险些把常去的咖啡馆发给他，最后先说了街市的事，还有周一的期限。「他们明天如果催得急，我可能得停下来给师傅打个电话。我还是想见你，只是想先说清，哪一段我能答应。」
 
-“十点在街角见吧。”她写道，“到时候再决定去哪儿。”
+「十点，街角。」他写道，「你要打电话，我就进去买两杯咖啡。」
+
+一个骑车的人停下来看营业时间，一只脚还踩着踏板。艾玛看他从牌子上抬起眼，去看店里的师傅。她没拍下来发给丹尼尔。她想等两个人真站在一起时，再把这件事说给他听。
 
 离开前，她在人行道上又拍了一张。这次她把整个橱窗都拍了进去。回到书桌前，她把协会的卡片放在键盘旁，新建了一个文件夹来存这次询价的资料，原始文件仍留在原处。卡片正面印着主办方，背面的邮箱下方还有一个很小的赞助商标志。艾玛在公司的客户演示稿里见过那行字：安德森零售集团。她把卡片放进询价资料里，没和印刷收据放在一起。到目前为止，师傅只同意把照片放在店铺橱窗里。
 
 ## 03. New Vocabulary
 
-前 7 个词或词组在正文出现，其余条目补充用图授权、宣传印制和文件交付场景。
+本节词表涵盖正文和补充练习中的主题词。
 
 | No. | Word | IPA | POS | 中文 |
 |---|---|---|---|---|
@@ -169,19 +169,22 @@ Before she left, she took one more photograph from the pavement. This time she i
 | inquiry（第 7 章） | new folder for the inquiry |
 | caption（第 12 章） | read the caption |
 | tape（第 12 章） | the roll of tape |
-| layout（第 12 章） | approved the layout |
 | mock-up（第 17 章） | see a mock-up |
-| slot（第 17 章） | a pickup slot |
 | condition（第 23 章） | on the condition that |
-| repair（第 24 章） | the line about repairs |
 | mechanic（第 24 章） | The mechanic arrived |
-| matte（第 26 章） | on matte paper |
 | pavement（第 26 章） | from the pavement |
 | apron（第 15 章） | put on his apron |
-| cardboard（第 18 章） | two pieces of cardboard |
-| cyclist（第 8 章） | A cyclist had stopped |
 | leaflet（第 11 章） | preparing a leaflet |
 | keyboard（第 17 章） | beside her keyboard |
+
+| 扩展复习词 | 例句片段 |
+|---|---|
+| layout（第 12 章） | approved the layout |
+| slot（第 17 章） | a pickup slot |
+| repair（第 24 章） | the line about repairs |
+| matte（第 26 章） | on matte paper |
+| cardboard（第 18 章） | two pieces of cardboard |
+| cyclist（第 8 章） | A cyclist had stopped |
 
 | 补充复习词 | Example | 中文 |
 |---|---|---|

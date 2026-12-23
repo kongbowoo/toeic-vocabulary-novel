@@ -40,7 +40,9 @@ She laid the knife flat. The bread had torn where he had let go, leaving a thick
 
 “I’d still like to go with you,” she said. “Just tell me which part of Saturday you haven’t given away yet.”
 
-He opened the folder. The meeting was booked until noon. He had been planning to come straight back. He looked at the timetable again and asked if she could meet him there for lunch.
+He opened the folder. The meeting was booked until noon.
+
+It was the first time he’d noticed that he had told her every detail about a Saturday he’d already arranged, as if sharing the details could still make it a plan for both of them. He had been planning to come straight back. He looked at the timetable again and asked if she could meet him there for lunch.
 
 “Ask me tomorrow,” she said. “I have to submit my application before I promise you Saturday.”
 
@@ -92,7 +94,9 @@ After he left, she took her laptop out of its case. Through the floorboards she 
 
 “我还是想和你去。”她说，“你告诉我，周六还有哪一段没许给别人。”
 
-他打开文件夹。会开到中午，他原打算开完就回来。他又看一遍时刻表，问她能不能在那边碰头吃午饭。
+他打开文件夹。会开到中午。
+
+他这才察觉，他把一个已经排好的周六详详细细告诉了她，好像只要讲得够细，就还能算两人一起定的。他原打算开完就回来。他又看一遍时刻表，问她能不能在那边碰头吃午饭。
 
 “明天再问我。”她说，“我得先交申请，再答应你周六的事。”
 

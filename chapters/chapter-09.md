@@ -18,11 +18,9 @@ Daniel almost said they could sort it out after the first delivery. He looked do
 
 David joined them with his laptop. The supplier was ready to start the print run at three. Holding it would put the early shipment at risk, but David called the supplier and asked them to hold the run until the team could verify the label. Then he asked Daniel to record the discrepancy and Emma to obtain written confirmation from the client.
 
-While Emma was on the phone, Daniel read the item code printed beneath the barcode on the sample. The last two digits had been reversed. The code on the proof matched the latest order, and the original artwork confirmed it. The supplier had used the approved design for the carton but an older file for the label. The two label files had almost identical names.
+Daniel compared the item code beneath the barcode with the order. It matched; the units per carton didn’t. Emma came back with the client’s confirmation: ten units, as ordered. If they let the supplier print at three, the first shipment would arrive with someone else’s quantity on the label.
 
-Emma returned with a message from the client. Ten units per carton was correct. Daniel sent the supplier a photograph of the sample, marked the two errors on the proof, and asked for a corrected version. He also asked the supplier to put the revision date in the file name so everyone could tell which version they were reviewing.
-
-At four ten, the corrected proof arrived. Emma read the item code aloud while Daniel checked it against the order. They both confirmed the carton quantity, and Emma approved the proof in writing. David called the supplier again. They could still print the labels that evening and dispatch the first batch the following morning.
+“I’ll ask them to stop the run,” Daniel said. He’d wanted to tell Emma they could let it go. It was harder to say aloud now that he could point to the exact thing they’d be asking the people at the other end to put right. At four ten the corrected proof arrived. They checked the code and quantity together, and Emma approved it in writing.
 
 After David left, Emma stood at the end of the table and turned the empty sample carton in her hands.
 
@@ -58,11 +56,9 @@ At five thirty, Daniel took the print out of his drawer. This time he left the n
 
 戴维带着笔记本电脑进来了。供应商准备三点开印。推迟印刷可能耽误首批货提前发运，但戴维还是打电话请供应商先缓一缓，等团队核对完标签再开印。随后，他请丹尼尔记录不一致之处，请艾玛向客户取得书面确认。
 
-艾玛打电话时，丹尼尔读了样品条形码下方印着的物料编码，发现最后两位数字的顺序颠倒了。校样上的编码与最新订单一致，原始设计稿也印证了这一点。供应商用的是已批准的纸箱设计稿，却搭配了旧版标签。两份标签文件的名字几乎一模一样。
+丹尼尔把条形码下的物料编码跟订单对了一遍。编码没错，每箱件数不对。艾玛带回客户的确认：按订单，每箱十件。要是让供应商三点照印，首批货的标签上就会是另一份订单的件数。
 
-艾玛带着客户的消息回来。每箱十件是对的。丹尼尔把样品照片发给供应商，在校样上标出两处错误，请对方提供修正版本。他还请供应商在文件名里加上修订日期，让大家一眼就能辨认自己审核的是哪一版。
-
-四点十分，修正后的校样发来了。艾玛大声念出物料编码，丹尼尔对照订单核对。两人都确认了每箱件数，随后艾玛书面批准了校样。戴维又给供应商打了个电话。对方当晚还能把标签印出来，第二天一早就能发出第一批货。
+「我去让他们先别印。」丹尼尔说。刚才他还想劝艾玛算了。错误已经能用手指指出来，再说算了，就得让收货的人替他们善后。四点十分，修正校样送到。两人一起核对编码和件数，艾玛书面确认了。
 
 戴维离开后，艾玛站在桌子一头，手里转着那个空的样品纸箱。
 
@@ -190,13 +186,16 @@ At five thirty, Daniel took the print out of his drawer. This time he left the n
 
 | 正文指定复习词 | 原文复现 |
 |---|---|
-| photograph（第 6 章） | Emma’s photograph |
 | delivery（第 5 章） | revised delivery dates |
 | client（第 3 章） | to the client |
 | confirm（第 6 章） | confirmed that only the first batch |
 | supplier（第 4 章） | from the supplier |
 | shipment（第 5 章） | put the early shipment at risk |
 | obtain（第 4 章） | obtain written confirmation |
+
+| 扩展复习词 | 例句片段 |
+|---|---|
+| photograph（第 6 章） | Emma’s photograph |
 | order（第 3 章） | the latest order |
 | revision（第 4 章） | the revision date |
 

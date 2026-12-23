@@ -8,13 +8,11 @@ On Tuesday afternoon, the bicycle shop owner called Emma while she was exporting
 
 Emma looked at the clock. She had put aside the evening for editing and had planned to finish one more folder before then. The shop was ten minutes away. She asked how long they could keep the doorway clear and whether the mechanic would be available. The owner said they could give her half an hour before the next repair pickup. She said she would bring her camera, but she would decide on the delivery date after seeing what the light was like.
 
-At the regional office, Daniel had finished the walkthrough. The client had asked how to tell two samples apart, and he had pointed to a small batch number on the underside of each one. The regional lead jotted down a question about the next shipment. Daniel added the location of the batch number to his handover note and sent it before putting on his coat.
+Daniel left the walkthrough on time. The customer still had a question about the next batch. He gave it to the regional lead with the note she needed and let her answer it. The last time he had done this kind of work he would have stayed until he could send Emma a time he was sure of. At four ten he intended to be on a train.
 
 At the station he found that the four-ten train had been canceled. The next service was already crowded, and the ticket agent suggested a later departure with more seats. Daniel chose it and sent Emma a message while he stood beside the ticket counter. He told her which train he was taking and added that she should go ahead with her evening. He bought a sandwich and had time to eat half of it on the platform before the train came.
 
-At the bicycle shop, the mechanic was raising the roller door. A line of daylight fell across the sill. Emma set a small tripod just inside the door, crouched, and asked him to move the bicycle forward until the front wheel caught the light. He walked it slowly to the mark she had made on the floor. She took two frames, then stepped aside to let a customer collect a repaired bicycle.
-
-On the camera screen, the first frame showed the wheel clearly, but the handlebar crossed the mechanic's face. In the second frame the bicycle was nearly out of view. Emma lowered the tripod and asked him to repeat the movement. This time she kept the doorway in the picture so a reader could see how the wheel entered the light. The mechanic looked at the result and asked if they were done. A customer was due any minute. Emma checked the frame once more and said yes.
+At the shop the mechanic pushed a bicycle into the strip of light along the sill. Emma needed another try after a customer came in to collect a repair. As she crouched by the wheel her phone lit up. Another train. She could read the time. Underneath Daniel had written, *Go ahead with your evening.* Last Thursday she’d waited because she didn’t know whether he still meant to come. She slipped the phone into her bag. The mechanic was already walking the bike back for her.
 
 The owner asked if she could send a file before dinner. Emma offered a preview by Wednesday noon and a finished file by Friday, provided he gave her comments by Thursday morning. He checked the date on the notice and said Friday was fine. She wrote down the two deadlines and asked him to send any changes in one message.
 
@@ -44,13 +42,11 @@ At her door the next morning, a small envelope had arrived with the first printe
 
 艾玛看了眼时间。她把晚上留给了修图，本来还想在那之前处理完另一个文件夹。自行车店离这儿十分钟。她问店门口能空出多久，修车师傅有没有空。老板说，下一个取车的顾客到之前能给她半小时。她说会带相机过来，至于什么时候交图，要先看看现场的光线。
 
-在区域办公室，丹尼尔已经做完了现场讲解。客户问怎么区分两件样品，他指出每件底部都有个小小的批次号。区域负责人记下一条有关下一批货的问题。丹尼尔把批次号的位置补进交接说明，发出去后才穿上外套。
+丹尼尔准点离开了现场评审。客户对下一批货还有个问题。他把问题和所需的说明一并交给区域负责人，由她答复。以前他碰到这种事，会一直坐到能给艾玛一个确切的时间。这一次，四点十分他原打算已经在火车上。
 
 到了车站，他发现四点十分的车取消了。下一班车已经很挤，售票员建议他坐再晚一点、空座更多的一班。丹尼尔选了那班车，站在售票柜台旁给艾玛发消息。他告诉她自己坐哪一班，又说她晚上照自己的安排就好。他买了个三明治，坐在站台上吃掉一半，车才进站。
 
-自行车店里，师傅正拉起卷帘门。一线日光落在门槛上。艾玛在门内架了个小三脚架，蹲下来请师傅把自行车往前推，直到前轮照到光。师傅慢慢推到她在地上做的标记处。她拍了两张，然后让到一边，给来取修好自行车的顾客让路。
-
-相机屏幕上，第一张的车轮很清楚，但车把挡住了师傅的脸。第二张里，自行车已经快出画了。艾玛降低三脚架，请他再推一次。这回，她把门口也留在画面里，让看照片的人能看出车轮是怎么进入光里的。师傅看过照片，问拍完没有。有位顾客随时会来。艾玛又检查了一遍画面，说拍完了。
+到了店里，师傅把车推到门槛那道亮处。一个顾客来取车，艾玛让开，等他走了再蹲到轮子旁。这时手机亮了。她看清了新车次，底下还有一句：「你晚上照自己的安排。」上个周四，她一直等，因为不知道他究竟还来不来。这回她把手机塞回包里。师傅已经替她把车推回了起点。
 
 老板问她能不能晚饭前发一份文件。艾玛答应周三中午前发预览，周五交成品，条件是他在周四上午之前给反馈。老板看了看通知上的日期，说周五可以。她记下两个截止时间，请他把修改意见集中在一条消息里发来。
 
@@ -76,7 +72,7 @@ At her door the next morning, a small envelope had arrived with the first printe
 
 ## 03. New Vocabulary
 
-前 10 个词或词组在正文以原形或屈折形式出现，其余条目补充拍摄安排、维修和交付反馈场景。
+本节词表涵盖正文和补充练习中的主题词。
 
 | No. | Word | IPA | POS | 中文 |
 |---|---|---|---|---|
@@ -187,6 +183,14 @@ At her door the next morning, a small envelope had arrived with the first printe
 | folder（第 17 章） | from a folder |
 | doorway（第 24 章） | through the doorway |
 | mechanic（第 24 章） | whether the mechanic |
+| preview（第 15 章） | a preview by Wednesday noon |
+| deadline（第 2 章） | the two deadlines |
+| leaflet（第 11 章） | the first printed leaflet |
+| wheel（第 15 章） | the front wheel |
+| notice（第 8 章） | the date on the notice |
+
+| 扩展复习词 | 例句片段 |
+|---|---|
 | walkthrough（第 30 章） | finished the walkthrough |
 | batch number（第 27 章） | a small batch number |
 | shipment（第 5 章） | the next shipment |
@@ -197,11 +201,6 @@ At her door the next morning, a small envelope had arrived with the first printe
 | collect（第 18 章） | collect a repaired bicycle |
 | screen（第 25 章） | the camera screen |
 | frame（第 9 章） | the first frame |
-| preview（第 15 章） | a preview by Wednesday noon |
-| deadline（第 2 章） | the two deadlines |
-| leaflet（第 11 章） | the first printed leaflet |
-| wheel（第 15 章） | the front wheel |
-| notice（第 8 章） | the date on the notice |
 
 | 补充复习词 | Example | 中文 |
 |---|---|---|

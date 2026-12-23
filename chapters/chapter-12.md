@@ -56,6 +56,8 @@ He looked at her for a moment without answering. From the stairs, the landlord c
 
 The landlord took out the agreement and asked if she still wanted the flat. Emma asked if she could pay the deposit in two installments. He thought about it and said he would need the second payment before handing over the keys. She wrote the date into the agreement and signed on the tenant’s line.
 
+The second payment would leave her enough in the bank for one month’s rent. She had counted twice on the walk over. Upstairs in the half-light she’d let herself count Daniel as part of the room, but she wrote only her own name.
+
 Daniel waited by the window. When the landlord went downstairs, he opened the bag. The pastries had stuck together. When he pulled them apart, all the apricot jam came off on one. He gave her that one, as he usually did.
 
 “Come and find me after work on Thursday,” she said. “Tell me how long you actually want to go for.”
@@ -115,6 +117,8 @@ He said he would. On his way out, he paused by the windowsill and moved the silv
 他看着她，没马上回答。房东在楼梯上喊，暖气通了，屋里得开着窗再放一会儿。艾玛应了一声。她和丹尼尔一起上楼。到了二楼，他把纸袋递给她，她从底下托住，没让那块湿软的纸破掉。
 
 房东取出合同，问她还要不要租。艾玛问能不能把押金分成两次付。房东想了想，说第二笔得在拿钥匙前付清。她把日期写进合同，在租客一栏签了字。
+
+第二笔付完，卡里够再付一个月的租金。来的路上她算过两遍。在楼上光线还暗的时候，她容许自己把丹尼尔也算进了这间屋。签字时，她只写了自己的名字。
 
 丹尼尔站在窗边等她。等房东下楼，他打开纸袋。两只点心贴在一起，掰开时，一只的杏酱全沾到了另一只上。他照旧把杏酱多的那只给她。
 

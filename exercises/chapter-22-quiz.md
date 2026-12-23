@@ -101,15 +101,15 @@ Please review the following **(1) ____** before your interview. A customer wants
 | Candidate | Time | Format |
 |---|---|---|
 | Emma | 9:30 a.m. | In person |
-| Daniel | 4:00 p.m. | Video |
+| Oliver | 4:00 p.m. | Video |
 
-Emma, please bring a copy of your planning sample. Daniel, the video link is in your invitation. We expect to update candidates early the following week.
+Emma, please bring a copy of your planning sample. Oliver, the video link is in your invitation. We expect to update candidates early the following week.
 
 **13. Which interview is scheduled by video?**
 
 - A. Emma’s
 - B. Both interviews
-- C. Daniel’s
+- C. Oliver’s
 - D. Neither interview
 
 **14. What should Emma bring?**

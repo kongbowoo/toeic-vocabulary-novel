@@ -4,7 +4,7 @@
 
 ## 01. Story
 
-On Thursday evening, Emma warmed two bowls of soup and put one beside Daniel's stool. Their dinner was set for seven. He had been back from the regional office since Wednesday night, but she hadn't seen him since he boarded the train on Monday. She set her camera on the shelf, ready to show him the photographs from the bicycle shop.
+On Thursday evening, Emma warmed two bowls of soup and put one beside Daniel's stool. Their dinner was set for seven. He had been back from the regional office since Wednesday night, but she hadn't seen him since he boarded the train on Monday. Her sister had asked her to come over that evening to help put up a shelf. Emma had said Saturday instead. She wanted enough time after supper to ask Daniel whether he’d have told her about the Monday reviews if she hadn’t asked him outright when he’d said yes.
 
 At six fifty, Daniel called. She could hear voices behind him and the sound of a door opening and closing.
 
@@ -50,7 +50,7 @@ Before he left, Daniel put the remaining crackers in a tin and left it on the ta
 
 ## 02. Chinese Translation
 
-周四晚上，艾玛热了两碗汤，把一碗放在丹尼尔的凳子旁。两人约好七点吃晚饭。丹尼尔周三晚上就从区域办公室回来了，可自从周一他上了火车，她就没见过他。她把相机摆在架子上，准备给他看自行车店里拍的照片。
+周四晚上，艾玛热了两碗汤，把一碗放在丹尼尔的凳子旁。两人约好七点吃晚饭。丹尼尔周三晚上就从区域办公室回来了，可自从周一他上了火车，她就没见过他。姐姐本来约她今晚过去帮忙装搁板，她改到了周六。她想晚饭后还有时间问丹尼尔，要是她没有当面追问他什么时候答应的，周一例会的事他原打算什么时候告诉她。
 
 六点五十分，丹尼尔打来电话。她听见他身后有人说话，还有门开了又关上的声音。
 

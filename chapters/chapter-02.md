@@ -6,47 +6,11 @@
 
 Tuesday, 9:15 a.m.
 
-Daniel arrived at the office earlier than usual. He wanted to make a good impression on his new colleagues.
+Sophie brought the proposal to Daniel’s desk. The company wanted to launch a product in Europe, and he and Emma would have to send a preliminary budget by Friday. He’d been imagining how to ask Emma to lunch. He found it easier, with Sophie there, to ask whether she had a minute to go over the figures.
 
-As he was checking his emails, Sophie Taylor approached his desk.
+“Take the chair with the broken wheel,” Emma said. “It’s the only one that stays where you put it.”
 
-"Good morning, Daniel. How was your first day yesterday?"
-
-"It was great, thank you. Everyone has been very welcoming."
-
-"That's good to hear. I have an important assignment for you."
-
-Daniel looked up with interest.
-
-"Our company is planning to launch a new product in the European market. We need someone to coordinate the marketing campaign and communicate with our overseas partners."
-
-"That sounds exciting. I'd be happy to help."
-
-"Excellent. You'll be working with Emma on this project. She has extensive experience in international marketing."
-
-At that moment, Emma walked into the office carrying a laptop and several documents.
-
-"Good morning! I heard that we're going to be project partners."
-
-Daniel smiled.
-
-"Yes. I hope I won't make too many mistakes."
-
-Emma laughed.
-
-"Don't worry. We'll figure everything out together."
-
-Sophie handed them a project proposal.
-
-"The initial deadline is the end of next month. However, we need to prepare a detailed schedule and submit a preliminary budget by Friday."
-
-Emma carefully reviewed the document.
-
-"Before we begin, I'd like to arrange a meeting with the sales department. We should discuss the target audience, expected demand, and promotional strategy."
-
-"Agreed," Daniel replied. "I'll contact the sales manager and confirm everyone's availability."
-
-"Great. I'll prepare the presentation and organize the relevant information."
+She opened the budget between them. He offered to set up a meeting with Sales; she’d bring the forecast.
 
 When they began dividing their responsibilities, Daniel noticed that the preliminary budget treated the demand estimate as a confirmed order. He had been at the company for one day. He could have left the figure for someone else to question. His old manager used to say, ‘Good catch,’ and then, with the same smile, ask why he hadn’t mentioned it in private. Emma was explaining the next line. He waited until she finished it, then set his pen down so she could see where he’d been looking.
 
@@ -84,47 +48,11 @@ She pulled her chair in. “Good. Then you can tell me which of my other suggest
 
 星期二，上午9:15。
 
-丹尼尔比平时更早来到办公室。他希望给新同事们留下一个好印象。
+索菲把提案带到丹尼尔桌边。公司要在欧洲推出一款产品，他和艾玛得在周五前交一份初步预算。他原来一路在想怎么约她吃午饭。有索菲在场，问她能不能一起过一遍数字倒容易得多。
 
-当他正在查看电子邮件时，索菲·泰勒来到了他的办公桌旁。
+「坐轮子坏了的那把吧。」艾玛说，「只有它放哪儿就在哪儿。」
 
-“早上好，丹尼尔。你昨天的第一天工作怎么样？”
-
-“非常棒，谢谢。大家都非常热情。”
-
-“那就好。我有一项重要任务要交给你。”
-
-丹尼尔感兴趣地抬起头。
-
-“公司正计划在欧洲市场推出一款新产品。我们需要有人协调营销活动，并与海外合作伙伴沟通。”
-
-“听起来很令人兴奋。我很乐意帮忙。”
-
-“太好了。你将和艾玛一起负责这个项目。她在国际市场营销方面拥有丰富的经验。”
-
-就在这时，艾玛拿着一台笔记本电脑和几份文件走进办公室。
-
-“早上好！我听说我们将成为项目搭档了。”
-
-丹尼尔笑了笑。
-
-“是的。希望我不会犯太多错误。”
-
-艾玛笑了起来。
-
-“别担心。我们一起解决所有问题。”
-
-索菲将一份项目提案递给他们。
-
-“初步截止日期是下个月底。不过，我们需要制定一份详细的时间表，并在星期五之前提交一份初步预算。”
-
-艾玛仔细审阅了文件。
-
-“开始之前，我想安排一次与销售部的会议。我们应该讨论目标受众、预期需求和促销策略。”
-
-丹尼尔回答道：“同意。我会联系销售经理，并确认每个人是否有时间参加。”
-
-“很好。我来准备演示文稿，并整理相关信息。”
+她把预算摊在两人中间。他说可以约销售部来开会，她说会带上预测表。
 
 开始分工时，丹尼尔发现初步预算把预估需求列成了已确认的订单。他才上了一天班，大可以等别人来问这个数字。从前的经理总会先笑着说，眼尖啊，再用同一副笑脸问他，下次能不能私下讲。艾玛还在解释下面一行。他等她讲完，把笔放到刚才一直盯着的那个数字旁边。
 

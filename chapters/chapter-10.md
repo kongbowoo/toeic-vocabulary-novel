@@ -18,7 +18,7 @@ Emma laid the print on the countertop and held one corner flat. The shopkeeper t
 
 Daniel looked down. At the far right was a little red boat he had never noticed before. On the left, a man was leaning over the railing, watching it. Taking away either edge meant losing one of them. “Let's keep the whole thing.”
 
-The shopkeeper took a wider oak frame off the shelf. With an ivory mat, she said, it would fit without cutting the photograph. The glass in the display model had a scratch, but she had one unopened frame in the stockroom. She brought it out and unwrapped it so they could inspect the glass together. Daniel held the assembled frame near the window. A band of evening light fell across the water in the picture, almost where the sun had hit the river that Saturday.
+The shopkeeper found a wider oak frame and fitted an ivory mat. The display glass was scratched, so she opened a fresh box. Daniel held the frame to the last of the light. He’d looked at the bridge on his phone every time so far. In the frame it looked like something he could leave out where another person might see it.
 
 “Where will you put it?” Emma asked.
 
@@ -74,7 +74,7 @@ He put the phone down and went looking for a level.
 
 丹尼尔低头一看，最右边有一艘他一直没注意到的红色小船。左边有个人正伏在栏杆上望着船。无论裁哪一边，都会少掉其中一个。“那就整张留着吧。”
 
-店主从货架上取下一个更宽的橡木相框。她说，加一块象牙白卡纸就能装进去，不用裁照片。展示样品的玻璃上有一道划痕，但库房里还有一个没拆封的。她把新相框拿出来拆开，好让大家一起检查玻璃。丹尼尔把装好照片的相框举到窗边。一束傍晚的光正好落在照片的水面上，几乎和那天周六的阳光照在河上的位置一样。
+店主找到一个宽些的橡木框，配了象牙色卡纸。样品玻璃有划痕，她另开了一盒。丹尼尔举起相框，赶上最后一点天光。从前他每次都在自己手机上看这座桥。装起来之后，他想，也许可以把它挂在别人走进屋就看得见的地方。
 
 “你打算摆在哪儿？”艾玛问。
 
@@ -226,8 +226,11 @@ He put the phone down and went looking for a level.
 | display（第 6 章） | taking a display down |
 | photograph（第 6 章） | the photograph in his hand |
 | railing（第 8 章） | leaning over the railing |
-| inspect（第 9 章） | inspect the glass together |
 | receipt（第 3 章） | with the receipt |
+
+| 扩展复习词 | 例句片段 |
+|---|---|
+| inspect（第 9 章） | inspect the glass together |
 | spare（第 9 章） | twenty minutes to spare（这里作动词，固定表达意为“还剩二十分钟”） |
 
 正文指定复习 7 词。下表补充复习 18 词。

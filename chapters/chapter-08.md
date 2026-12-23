@@ -48,7 +48,7 @@ Daniel put the picture in his coat. “Can I hold your hand?”
 
 She remembered the way he had let her go when the doors opened. She slid her hand into his. A cyclist rang a bell behind them. They moved out of the way together, without letting go.
 
-On their way back, Daniel suggested a café near the station. Emma asked if they could stay by the water a little longer. They found a bench, and he showed her the pictures he had taken on the way. In one, her coffee cup was in focus and the whole river was blurred. It was an accident, but she asked him to keep it.
+On their way back, Emma passed him the empty envelope to carry. He put it in the same pocket as the print. She’d been about to ask if he wanted to go to the café, but they could already see the library and its bus stop. She wanted him to be the one to decide whether the walk was over.
 
 At the library, the replacement bus was waiting at the curb. Daniel usually checked the timetable before saying goodbye. This time he watched the driver shut the doors.
 
@@ -102,7 +102,7 @@ At the library, the replacement bus was waiting at the curb. Daniel usually chec
 
 她记得门开时他由着她把手收了回去。这一回她把手放进他掌心。身后有个骑车的人按铃。他们并肩往旁边让了让，手还牵着。
 
-回去时，丹尼尔提议去车站附近的一家咖啡馆。艾玛问能不能在河边再待一会儿。他们找了条长椅坐下，丹尼尔把路上拍的照片给她看。有一张里，她的咖啡杯拍得很清楚，整条河却是模糊的。他是无意间拍成这样的，她却请他留着。
+回去的路上，艾玛把空信封递给他。他放进和照片同一个口袋。她本想问要不要去咖啡馆，可他们已经看得见图书馆和公交站了。她想让他来决定，这一趟到底走完没有。
 
 走回图书馆时，接驳巴士正停在路边。以往，丹尼尔道别前总会先看看时刻表。这次他站在原地，看着司机关上车门。
 

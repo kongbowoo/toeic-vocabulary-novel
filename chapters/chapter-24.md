@@ -6,9 +6,11 @@
 
 At six thirty on Monday, Emma was outside the station bakery before the lights came on. The baker raised the shutter and told her the first tray would be out in ten minutes. Emma checked the departure board through the glass. The seven twelve was on time. She waited.
 
-By Wednesday of the previous week, Daniel had accepted the regional assignment. His manager had given him written authorization for one night of lodging and explained how to claim the cost. He would stay on Tuesday, after making the round trip on Monday. Emma had accepted the local planning role after the manager agreed that the stock team would prepare the Monday reports. Priya would handle urgent calls and record anything that needed Emma's attention. Those details had gone into the trial plan.
+Emma had decided to come while standing in her kitchen with one shoe on. She could stay home and let him buy his own bread. She wanted to see him leave, even though she still didn’t like how he had decided when to go. She put the other shoe on.
 
-Daniel arrived with a small overnight bag. Emma asked why he had packed it for a day trip. He said he was going to leave it in a locker at the regional office for Tuesday. He had checked that the locker was available, but he hadn't thought about what he would eat on the train.
+She had signed the local offer on Wednesday, after the manager agreed that the stock team would prepare the Monday reports. She would start at the end of her temporary assignment. On the first Monday morning of Daniel’s new review schedule, she still had her own handover to finish. Daniel would be back on Wednesday, with one approved night of lodging on Tuesday to cover an early start the next day.
+
+He came into the bakery carrying a small bag to leave at the office until Tuesday. He didn’t ask if she had forgiven him. He asked if she still wanted to walk down to the platform.
 
 “I thought you'd tell me to buy my own bread this week,” he said.
 
@@ -28,11 +30,11 @@ Daniel reached into his pocket and gave her a ticket sleeve with the train time 
 
 He asked for a pen and changed it. Below Thursday he wrote a time, then showed it to her before putting the note back in her hand. For the first time that morning Emma looked beyond the train at the far end of the platform. The sun had reached the roof of the last carriage. She had been so busy looking at the clock that she hadn't noticed the light.
 
-At the agency, Priya had opened the shared log before the first call. She showed Emma where the stock team would enter the report totals. There was a column for outstanding questions and another for the person responsible. Emma added a row for the client she would see on Wednesday. At noon the stock team entered its figures, and Priya checked them against the call notes. She told Emma to go ahead with her afternoon booking.
+At the agency, Priya opened the shared log for a one-afternoon test of the new coverage arrangement before the first call. She showed Emma where the stock team would enter the report totals. There was a column for outstanding questions and another for the person responsible. Emma added a row for the client she would see on Wednesday. At noon the stock team entered its figures, and Priya checked them against the call notes. She told Emma to go ahead with her afternoon booking.
 
 Emma took her camera to a bicycle repair shop on the other side of town. The owner wanted photographs of two mechanics at work. Before opening her case, she asked where they would like to stand. One mechanic looked up and pointed to the doorway. The light there was better, he said, even on a cloudy day.
 
-Just before she left, her phone lit up. Daniel had sent a picture of an empty paper bag on his new desk. He wrote that the first morning had gone well and asked what she had photographed.
+Just before she left, her phone lit up. Daniel had sent a picture of an empty paper bag on his new desk. He wrote that the first Monday review had gone well and asked what she had photographed.
 
 Emma sent him a picture of the doorway. In the picture, the mechanic was still deciding where to put his hands.
 
@@ -44,9 +46,11 @@ She almost sent a second frame. In it the mechanic's face was out of shot, but t
 
 周一六点半，车站旁的面包店还没亮灯，艾玛已经等在门外。面包师拉起卷帘门，说头一盘十分钟后就出炉。艾玛隔着玻璃看了眼发车显示屏。七点十二分那班车正点。她留了下来。
 
-上周三之前，丹尼尔已经接受了外地派驻。他的经理书面批准了一晚住宿，也说明了如何报销。周一当天往返，周二他会住在那边。艾玛则在经理同意由库存团队准备周一报表后，接受了本地规划岗。普丽娅负责接紧急来电，并记下需要艾玛处理的事项。这些细节都写进了试行方案。
+艾玛是在自家厨房里决定来的。她当时只穿好一只鞋。她可以留在家里，让丹尼尔自己买面包。她还是想送他上车，尽管到现在也不喜欢他决定出发时间的方式。她穿上了另一只鞋。
 
-丹尼尔提着小过夜包赶来。艾玛问他，当天就回来，怎么还收拾了这个包。他说要把包留在区域办公室的储物柜里，周二用。他已经确认有柜子可用，却没想过在火车上吃什么。
+周三，经理同意由库存团队准备周一的报表，她答应接下本地岗位，等临时工作结束就到任。今天是丹尼尔头一次主持周一例会，她自己也还有交接要做。丹尼尔周三回来。周二有一晚获批住宿，以便次日早起到岗。
+
+丹尼尔拎着一只小包走进面包店，打算先留在北边办公室，周二再用。他没问她消气了没有，只问她还愿不愿意一起走到站台。
 
 “我以为你这周会让我自己买面包。”他说。
 
@@ -66,11 +70,11 @@ She almost sent a second frame. In it the mechanic's face was out of shot, but t
 
 他借了支笔改了日期，又在周四下面写了个时间，给她看过，才把便条放回她手里。那天早上，艾玛第一次越过眼前的火车，望向站台远端。阳光已经照在最后一节车厢的顶上。她一直顾着看时间，竟没留意天已经亮了。
 
-在公司，头一个电话还没来，普丽娅就打开了共享记录。她指给艾玛看库存团队要在哪儿填写报表合计。有一栏记待处理问题，另一栏写负责人。艾玛给周三要见的客户加了一行。中午，库存团队填上数据，普丽娅对照通话记录核查了一遍，让艾玛放心去赴下午的拍摄约。
+在公司，头一个电话还没来，普丽娅就打开了共享记录，先用一个下午试试新的代班安排。她指给艾玛看库存团队要在哪儿填写报表合计。有一栏记待处理问题，另一栏写负责人。艾玛给周三要见的客户加了一行。中午，库存团队填上数据，普丽娅对照通话记录核查了一遍，让艾玛放心去赴下午的拍摄约。
 
 艾玛带着相机去了城另一头的自行车维修店。店主想拍两位维修技师工作的样子。打开相机包前，她先问他们想站在哪儿。一位技师抬头指向门口，说那儿光线好，就算阴天也一样。
 
-临走时，她的手机亮了。丹尼尔发来一张照片，新办公桌上放着空纸袋。他说第一个上午很顺利，问她拍了些什么。
+临走时，她的手机亮了。丹尼尔发来一张照片，新办公桌上放着空纸袋。他说头一次周一例会很顺利，问她拍了些什么。
 
 艾玛给他发了张门口的照片。画面里，技师还在想手该放哪儿。
 
@@ -80,7 +84,7 @@ She almost sent a second frame. In it the mechanic's face was out of shot, but t
 
 ## 03. New Vocabulary
 
-前 14 词出自正文，后 31 词补充入岗、办公与工作跟进场景。
+本节词表涵盖正文与补充练习的主题用语。
 
 | No. | Word | IPA | POS | 中文 |
 |---|---|---|---|---|
@@ -189,14 +193,17 @@ She almost sent a second frame. In it the mechanic's face was out of shot, but t
 | shutter（第 10 章） | raised the shutter |
 | tray（第 11 章） | the first tray |
 | departure（第 8 章） | the departure board |
+| stock（第 23 章） | the stock team |
+| platform（第 8 章） | to the platform |
+| outstanding（第 5 章） | outstanding questions |
+
+| 补充复习词 | 例句片段 |
+|---|---|
 | assignment（第 2 章） | the regional assignment |
 | lodging（第 20 章） | one night of lodging |
 | claim（第 18 章） | claim the cost |
 | urgent（第 4 章） | urgent calls |
-| stock（第 23 章） | the stock team |
 | trial（第 23 章） | the trial plan |
-| platform（第 8 章） | to the platform |
-| outstanding（第 5 章） | outstanding questions |
 
 正文指定复习 11 词，下表补充复习 14 词。
 
@@ -271,7 +278,7 @@ She almost sent a second frame. In it the mechanic's face was out of shot, but t
 
 ### by + 过去时间，配合过去完成时
 
-*By Wednesday of the previous week, Daniel had accepted the regional assignment.* **by Wednesday** 说明过去的截止点。**had accepted** 表示在那时之前已经接受。拓展：*By noon, the team had entered the figures.*（到中午，团队已经录入了数据。）
+*She had signed the local offer on Wednesday.* **had signed** 表示相对于周一送站，签约在此前已经完成。**on Wednesday** 给出签约日期。拓展：*By noon, the team had entered the figures.*（到中午，团队已经录入了数据。）
 
 ### before + 从句或动名词
 

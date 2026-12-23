@@ -4,13 +4,13 @@
 
 ## 01. Story
 
-The following Tuesday, Emma and Daniel both received interview invitations. Emma's was for Thursday morning at the agency. Daniel's was for Thursday afternoon by video. While they waited for the lift, he asked whether she wanted to practice together. She said yes, then asked if he would let her finish every answer before offering advice.
+On Tuesday Emma received an invitation to interview for the local planning role. There was a line asking if she needed anything to take part. She nearly left it blank, then asked to see the shift pattern before she came.
 
-That evening, they sat in her kitchen with their applications turned face down. Daniel asked about the reduced order. Emma explained the forecast so quickly that he had to ask which number the client had actually seen. On her second attempt she started with the old number, gave the new one, and stopped. He waited. She realized that she had left enough room for another question.
+That evening Daniel helped her practice over the phone. She asked him to let her finish each answer before he offered advice. The first time she lost track halfway through. He waited for her to find the sentence again. She realized she’d been listening harder for him to jump in than for the thing she actually meant to say.
 
 “What would you do differently?” he asked.
 
-“I'd put the reason for the change next to the figure,” she said. “Then the person taking the call wouldn't have to look through the notes.”
+“I’d put the reason for the change next to the figure,” she said. “Then the person taking the call wouldn’t have to look through the notes.”
 
 On Thursday, the planning manager asked almost exactly that question. The other interviewer, from human resources, had a copy of Emma's work sample. Emma could see a small tick beside Priya's name. She started to give the answer she had rehearsed, but the manager moved her pen to another row.
 
@@ -26,47 +26,29 @@ The manager made a note. Then she asked what would happen if a client meeting fe
 
 They didn't settle the schedule. The manager said she needed to check how often the team met clients on Mondays. The interviewer explained that candidates would get an update early the following week. On her way out, Emma noticed that she had folded the corner of her sample into a small triangle.
 
-Daniel's interview ended just before five. Emma was already outside, waiting under the narrow awning above the office door. He came out carrying his coat over one arm. She asked if they had agreed to his travel arrangements.
+After the interview she called Daniel from under the awning. He was at the northern office and could only hear her when he kept very still. She told him about the question regarding the plan. When she got to the part where she’d asked the panel for more information, he said, “I’d have tried to answer it.”
 
-“They asked what I would do if a client wanted me there on a fourth day,” he said.
+“That’s what I did last time,” she said. She’d been thinking about the marks she’d lost for forgetting the training time. On this occasion, they had given her a chance to ask for the missing number before anyone scored her answer.
 
-“What did you say?”
+Daniel told her the manager wanted someone named for Monday’s review by Sunday evening. If he said yes, he would have to be at his desk in the north early on Mondays. He wanted to take the client through a whole set of deliveries, from the first mistake to the last receipt. In his old role he’d lost sight of most orders as soon as he sent the confirmation.
 
-“That I'd find out what they actually needed. I might be able to solve it on the phone.” He shifted his coat to the other arm. “And I asked them how often it had happened in the last month. They couldn't tell me.”
+“Can you wait until we’ve talked?” she asked.
 
-Emma heard a bus come around the corner. Neither of them walked toward the stop. Daniel asked how her interview had gone, and she told him about the question concerning the plan. She unfolded the corner of the paper while she talked, but the crease stayed.
+“Yes.”
 
-“Did you have an answer?” he asked.
+“You can still take it afterward. I just want to hear it while there’s a decision to make.”
 
-“I asked another question first.”
-
-He smiled. “That sounds like an answer.”
-
-They went to buy bread for dinner. The bakery had one small loaf left. Emma asked the baker to cut it into two equal halves. He put each half in a separate bag. The crust cracked under the knife. A few crumbs fell onto the counter.
-
-“If they make you an offer, will you take it?” Emma asked.
-
-Daniel was still holding his change. “I want to.”
-
-He answered so quickly that Emma was still thinking about butter. She had already pictured which shelf it was on.
-
-The baker slid the second bag across the counter. Daniel picked it up and followed her to the door.
-
-“Can we talk about it when I know how many days they want me there?” he asked.
-
-Emma folded down the corner of her bag where it had started to open. “Before you answer them?”
-
-“Before I answer them,” he said.
+A bus stopped in front of the awning. She stepped back to let two people out. Daniel was still on the line when the doors closed. They agreed to talk on Sunday, after she’d had time to read the shift pattern the panel had given her.
 
 ## 02. Chinese Translation
 
-下周二，艾玛和丹尼尔都收到了面试邀请。艾玛周四上午到公司面试，丹尼尔周四下午参加视频面试。等电梯时，他问她要不要一起练习。她说好，又请他等她每个答案都说完，再给意见。
+周二，艾玛收到了本地计划岗位的面试邀请。表上有一栏，问参加面试是否需要什么安排。她险些空着没填，想了想，请对方在面试前让她看一眼班次安排。
 
-那天晚上，他们坐在她家的厨房里，把申请材料扣在桌上。丹尼尔问起缩减的订单。艾玛把预测讲得太快，他只好追问客户实际看到的是哪个数字。第二遍，她先给出旧数字，再说新数字，然后停住。他等了一下。她这才意识到，自己给对方留出了追问的余地。
+晚上丹尼尔在电话里陪她练习。她请他等每道题答完再给意见。头一遍她讲到一半断了。丹尼尔等她把那句话找回来。艾玛才察觉，刚才一大半心思都在听他什么时候会插嘴，反倒没听清自己到底想说什么。
 
-“再来一次的话，你会有什么不同做法？”他问。
+“下次你会改什么？”他问。
 
-“我会把变动原因写在数字旁边。”她说，“这样接电话的人就不用翻一堆备注了。”
+“把改数字的理由写在数字旁边。”她说，“这样接客户电话的人就不用再翻交接笔记。”
 
 周四，规划经理问了几乎一模一样的问题。另一位面试官来自人力资源部，手里拿着艾玛的工作样例。艾玛看得见，普丽娅的名字旁打了个小勾。她刚要给出练习过的回答，经理却把笔移到了另一行。
 
@@ -82,41 +64,23 @@ Emma folded down the corner of her bag where it had started to open. “Before y
 
 时间没有当场定下来。经理说她需要查查团队周一见客户有多频繁。面试官说明，候选人下周初会收到新的消息。离开时，艾玛才发现自己已把样例的一角折成了个小三角。
 
-丹尼尔的面试快到五点才结束。艾玛已经在楼外，等在公司门口窄窄的遮雨篷下。他把外套搭在一边胳膊上走了出来。她问，差旅安排谈妥了吗？
+走出面试室，艾玛站在门口的窄雨棚下给丹尼尔打了电话。他人在北边办公室，得站着不动才能听清。她讲到考官问计划出了错怎么办，又讲到自己反过来问了考官一个问题。他说：“换我，大概就直接答了。”
 
-“他们问，如果客户要我第四天也到场，我会怎么办。”他说。
+“上一次我就是那么答的。”她想到了忘记算培训工时丢掉的分。这一次，在有人给她的答案打分之前，她先有机会问那个缺了的数字。
 
-“你怎么说的？”
+丹尼尔说，经理要在周日晚上前定下周一例会由谁负责。要是他答应，以后周一一早就得在北边的办公桌前。他想从第一处差错一直跟到最后一笔收货，真正跟完一个客户的整批交付。在原来那个岗位上，确认邮件一发，大半订单后来怎么样，他就再也不知道了。
 
-“我会先弄清楚他们真正需要什么。也许打个电话就能解决。”他把外套换到另一边胳膊上，“我还问他们，上个月这种事发生过多少次。他们答不上来。”
+“能等我们谈过再答应吗？”她问。
 
-艾玛听见一辆巴士拐过街角。两人都没往车站走。丹尼尔问她面试怎么样，她便说起关于计划的那道题。她边说边把纸角展平，折痕还在。
+“能。”
 
-“那你答上了吗？”他问。
+“谈完你还是可以接。我只是想在还有得商量时听你说。”
 
-“我先问了个问题。”
-
-他笑了。“听着已经像个回答了。”
-
-他们去买晚饭吃的面包。店里只剩一个小面包。艾玛请面包师将它切成一样大的两半。师傅把两半分开装袋。刀刚压下去，脆皮就裂了，几块碎屑掉在柜台上。
-
-“要是他们真给你那个岗位，你会去吗？”艾玛问。
-
-丹尼尔手里还捏着找回来的零钱。“我想去。”
-
-他答得太快，艾玛还在想黄油的事。她连黄油放在冰箱哪一层都想到了。
-
-面包师把第二只纸袋推过来。丹尼尔接过袋子，跟她走到门边。
-
-“等我弄清楚他们要我去几天，我们再谈，好吗？”
-
-艾玛把快滑开的一边袋口重新折好。“在你答复他们之前？”
-
-“在我答复之前。”他说。
+公交车在雨棚前停下。她往后让了让，让两个人下车。关门时，丹尼尔还没挂电话。他们约好周日再谈，那时她也有空看完面试组给她的班次表。
 
 ## 03. New Vocabulary
 
-前 17 词出自正文，后 28 词补充面试问答、评估与岗位协商场景。
+本节词表涵盖正文与补充练习的主题用语。
 
 | No. | Word | IPA | POS | 中文 |
 |---|---|---|---|---|
@@ -222,17 +186,20 @@ Emma folded down the corner of her bag where it had started to open. “Before y
 
 | 正文复习词 | 原文复现 |
 |---|---|
-| interview（第 19 章） | interview invitations |
-| application（第 19 章） | their applications |
-| practice（第 14 章） | practice together |
-| forecast（第 6 章） | explained the forecast |
 | figure（第 14 章） | next to the figure |
 | row（第 14 章） | another row |
 | warehouse（第 5 章） | ask the warehouse |
 | capacity（第 5 章） | its daily capacity |
 | candidate（第 19 章） | candidates would get |
-| crease（第 8 章） | the crease stayed |
 | scratch（第 10 章） | from scratch |
+
+| 补充复习词 | 例句片段 |
+|---|---|
+| interview（第 19 章） | interview invitations |
+| application（第 19 章） | their applications |
+| practice（第 14 章） | practice together |
+| forecast（第 6 章） | explained the forecast |
+| crease（第 8 章） | the crease stayed |
 
 正文指定复习 11 词，下表补充复习 14 词。
 

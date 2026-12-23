@@ -4,9 +4,7 @@
 
 ## 01. Story
 
-On Friday morning Emma sent the bicycle shop the finished file. She had brightened the doorway on Thursday and kept the short caption the owner had approved. Before attaching the image, she checked that the file name matched the one in her delivery note. She also included a smaller copy for the owner to review on his phone, with a line explaining which file the printer should use.
-
-At two the owner texted a photograph of the notice taped to the glass inside the door. The text was straight, but a strip of blue tape covered the last digit of the phone number. When Emma stopped by on her way to the river, he was already peeling the tape back. He lifted the sheet out of its holder and slid it in again from the top. From the pavement Emma could read the number without moving closer.
+On Friday morning Emma delivered the finished file with the agreed caption. By the time she stopped by, the owner had moved a strip of blue tape off the last digit of the phone number. Standing outside, Emma could read it without moving closer. Before she went in, she took out her phone and asked Daniel if he still wanted to walk. She’d finished early and wanted to be the person who asked this time.
 
 A customer came in with a bicycle that clicked whenever he turned the front wheel. He pointed to the notice and asked when he could get the bike back. The assistant explained that the shop could inspect it that afternoon and call with an estimate. If he approved the work and the part was in stock, they could probably finish on Saturday. She put a tag on the bicycle and wrote his phone number on the intake form. Emma watched until the customer put his copy in his bag.
 
@@ -18,7 +16,7 @@ Daniel arrived with two cups from the café, one in each hand. Emma gave him the
 
 “They asked for more.” She took the print back and slipped it into her folder. “I said I’d send the terms after I see the list.”
 
-Daniel told her that the regional lead had signed off on the two sample entries. The customer had chosen the finish that was already in stock, and the lead had sent the order confirmation herself. On Monday, Daniel would go over how they could divide the next two reviews. His manager had asked him to bring an outline. He had written down what could be handled remotely and what needed someone at the branch.
+He was about to tell her what his manager wanted for Monday. Instead he asked how she felt about being asked to do more. Emma had been waiting all day for someone to ask her that. “Pleased,” she said. “And a little afraid I’ll say yes to more than I want to do.” She left the folder closed while she told him why.
 
 They took the reopened path beside the river. At the first bend a wooden board gave the distance to the next bridge. Emma read it and asked if he wanted to go that far. There was time before dinner, and she had left her laptop at home. Daniel stopped at a bench to put his empty cup in a bin. When he caught up, she was watching a small boat wait for another one to pass.
 
@@ -32,9 +30,7 @@ At the bridge they took the ramp down to the other side. Daniel carried her fold
 
 ## 02. Chinese Translation
 
-周五早上，艾玛把成品文件发给了自行车店。周四她调亮了门口，沿用了店主批准的短说明。添加附件前，她核对了文件名，确认与交付说明一致。她还附了一份方便店主在手机上看的小图，并用一行字写明哪份文件供印刷使用。
-
-下午两点，店主发来一张照片，通知已经贴在店门内侧的玻璃上。字摆得很正，但蓝胶带挡住了电话号码的最后一位。艾玛去河边的路上顺道进店时，他已经在撕胶带了。他从展示架里抽出那张纸，又从上方滑了进去。艾玛站在人行道上，不用走近就能看清号码。
+周五早上，艾玛把成品和定好的短说明发给了店主。她到店时，老板刚把挡住电话号码末位的蓝胶带移开。她站在外头，不用走近就看得清。进门前，她掏出手机，问丹尼尔还想不想去走走。活儿提前做完了，这一回她想先开口。
 
 一位顾客推车进门，说一转前轮车就咔嗒响。他指着通知问什么时候能取车。店员解释，店里下午可以先检查，再打电话给他估价。如果他同意维修，零件又有现货，周六大概能修好。她给车挂上标签，把他的电话号码写在收车单上。艾玛一直看到顾客把自己的那一份放进包里。
 
@@ -46,7 +42,7 @@ At the bridge they took the ramp down to the other side. Daniel carried her fold
 
 “他们还想再拍。”她把通知拿回来，放进文件夹。“我说先看清单，再把条款发过去。”
 
-丹尼尔告诉她，区域负责人已正式确认两项样品的库存记录。客户选了有现货的饰面，负责人自己发出了订单确认。周一，丹尼尔会和团队商量接下来两次评审怎么分工。经理让他带一份提纲。他已记下哪些工作可以远程处理，哪些需要有人去分部。
+他正要说经理周一还要什么，话到嘴边却问，她呢，店里又来找她，她是什么感觉。艾玛等了一天，倒是头一回有人这么问她。“高兴，”她说，“又有点怕一高兴就多答应几件。”她没打开文件夹，只讲给他听，自己怕的到底是哪几件。
 
 两人沿着重新开放的河边步道走。在第一个转弯处，一块木牌写着到下一座桥的距离。艾玛看完，问他想不想走到那儿。离晚饭还有时间，她也没带电脑。丹尼尔在长椅旁停下，把空杯扔进垃圾箱。追上她时，她正看着一条小船等另一条船先过。
 
@@ -60,7 +56,7 @@ At the bridge they took the ramp down to the other side. Daniel carried her fold
 
 ## 03. New Vocabulary
 
-前 11 个词或词组在正文以原形或屈折形式出现，其余条目补充文件交付、维修登记、项目提案和工作分配场景。
+本节词表涵盖正文和补充练习中的主题词。
 
 | No. | Word | IPA | POS | 中文 |
 |---|---|---|---|---|
@@ -168,18 +164,21 @@ At the bridge they took the ramp down to the other side. Daniel carried her fold
 
 | 正文复习词 | 原文复现 |
 |---|---|
-| caption（第 12 章） | the short caption |
-| brighten（第 32 章） | brightened the doorway |
 | doorway（第 24 章） | across the doorway |
-| notice（第 8 章） | the notice taped |
 | tape（第 12 章） | a strip of blue tape |
-| pavement（第 26 章） | From the pavement |
 | estimate（第 4 章） | call with an estimate |
 | stock（第 23 章） | the part was in stock |
 | spare（第 9 章） | a spare print |
 | proposal（第 13 章） | put together a proposal |
 | cyclist（第 8 章） | a cyclist was waiting |
 | folder（第 17 章） | into her folder |
+
+| 扩展复习词 | 例句片段 |
+|---|---|
+| caption（第 12 章） | the short caption |
+| brighten（第 32 章） | brightened the doorway |
+| notice（第 8 章） | the notice taped |
+| pavement（第 26 章） | From the pavement |
 | regional lead（第 30 章） | the regional lead |
 | finish（第 32 章） | the finish that was already |
 | outline（第 5 章） | bring an outline |

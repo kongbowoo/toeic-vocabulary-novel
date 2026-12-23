@@ -30,6 +30,8 @@ Emma drew her folder closer against her knees. She had been picturing a date whe
 
 “Thank you for telling me before the email goes round,” she said.
 
+She meant it. She also wished he had come down while there was still a decision between them. Both thoughts fitted in the time it took him to lean forward and wipe a drop of rain off the bench. She let him hear the first one. She would need longer to work out how to say the second.
+
 Daniel nodded. He started to get up, then sat again. “Can I ask you about Saturday now?”
 
 “You can.”
@@ -75,6 +77,8 @@ Back upstairs, the official announcement was waiting in her inbox. It gave Danie
 艾玛把文件夹往膝头收了收。她一直在想，哪天能把备用钥匙放到他手心里。现在也还是能给。只是意思变了。
 
 “谢谢你在群发邮件之前告诉我。”她说。
+
+这声谢谢是真心的。她也想过，要是他在决定之前下来找她，就好了。他弯下腰，把长椅上一滴雨抹掉。短短那一会儿，她把两件事都想了一遍。第二件现在还不知道怎么开口。
 
 丹尼尔点点头。他已经要站起来，又坐了回去。“现在能问你周六的事了吗？”
 

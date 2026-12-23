@@ -10,39 +10,15 @@ Daniel Carter could see himself in the glass doors of Global Trade Solutions. He
 
 At his old agency he’d known who came in first and which chair made the noise everyone blamed on the floor. Here he did not even know which side of the reception desk to stand on. He stopped on the side without a pen.
 
-After graduating from university, Daniel had worked for a small marketing agency for three years. Last month, he received an attractive job offer from Global Trade Solutions, an international company specializing in import and export services.
-
-He had carefully reviewed the employment contract before accepting the position.
-
-"Good morning. How may I help you?" a receptionist asked with a friendly smile.
-
-"Good morning. My name is Daniel Carter. I have an appointment with Ms. Taylor from the Human Resources Department."
-
-"Certainly. Please complete this registration form and take a seat in the waiting area. She will be with you shortly."
+He’d worked three years at a small marketing agency before accepting the offer. He had read the employment contract twice and could have explained what the company did in his sleep. The receptionist asked him to complete a registration form for his appointment with Ms. Taylor. He got as far as the address.
 
 He’d practiced saying his name on the train. Nobody had warned him that, on a day when he was trying so hard to remember everything, his own address might be the first thing to go. He recovered the house number just as the receptionist reached for a second form.
 
-A few minutes later, a woman approached him.
+Sophie Taylor from Human Resources collected him herself. She stopped by the marketing printer, where a woman was lining up a stack of papers against the side of the machine.
 
-"Hello, Daniel. I'm Sophie Taylor, the HR manager. Welcome to Global Trade Solutions."
+“Emma Wilson,” Sophie said. “You’ll be working with her and the international sales team.”
 
-"Thank you. I'm very pleased to be here."
-
-Sophie showed him around the office and introduced him to several colleagues.
-
-"This is our marketing department. You'll be working closely with the international sales team."
-
-Daniel nodded and looked around.
-
-At the end of the hallway, a young woman was organizing some documents beside a printer.
-
-"Daniel, I'd like you to meet Emma Wilson. She's one of our most experienced marketing specialists."
-
-Emma turned around and smiled.
-
-"Nice to meet you, Daniel. Welcome aboard!"
-
-"Nice to meet you, too."
+Emma moved the stack to her other arm before shaking his hand. “First day? You’ve got the right floor. I didn’t.”
 
 He had meant to say something after that. On the train, the conversation he’d rehearsed had gone at least one line further. Then the printer spat out an extra page. He reached for it on the same impulse that made him hold doors for people who were still half a street away.
 
@@ -62,39 +38,15 @@ He followed her. By the time she turned around to see if he’d kept up, he’d 
 
 在原来的公司，他知道谁最早到，也知道哪把椅子一坐就响，大家还总怪地板。在这里，光是前台该站哪一边，他就拿不准。他停在了没有笔的那边。
 
-大学毕业后，丹尼尔曾在一家小型营销机构工作了三年。上个月，他收到环球贸易解决方案公司发来的一份很有吸引力的工作邀请。这是一家专门从事进出口服务的国际公司。
-
-在接受这个职位之前，他仔细审阅了劳动合同。
-
-“早上好，请问有什么可以帮您？”一位面带友好笑容的前台接待员问道。
-
-“早上好。我叫丹尼尔·卡特。我和人力资源部的泰勒女士有一个预约。”
-
-“当然可以。请填写这份登记表，然后在等候区就座。她马上就来。”
+接受这份工作前，他在一家小营销机构做了三年。劳动合同读过两遍，公司做什么，他做梦都说得出来。前台请他填一份登记表，好去见泰勒女士。他填到地址那一栏，停住了。
 
 来的路上，他在火车里练过怎么报自己的姓名。谁能想到，今天这么怕忘事，头一件忘的竟是自家门牌。前台刚伸手去拿第二张表，他才想起来。
 
-几分钟后，一位女士向他走来。
+人力资源部的索菲·泰勒亲自来接他。走到营销部的打印机旁，她停了下来。一个女人正借着机器的侧面，把一摞纸磕齐。
 
-“你好，丹尼尔。我是索菲·泰勒，人力资源经理。欢迎加入环球贸易解决方案公司。”
+「艾玛·威尔逊。」索菲说，「你会和她还有国际销售团队一起工作。」
 
-“谢谢。我很高兴来到这里。”
-
-索菲带他参观办公室，并向他介绍了几位同事。
-
-“这里是我们的市场营销部。你将与国际销售团队密切合作。”
-
-丹尼尔点了点头，环顾四周。
-
-走廊尽头，一位年轻女士正在打印机旁整理文件。
-
-“丹尼尔，我想向你介绍艾玛·威尔逊。她是我们经验最丰富的市场营销专员之一。”
-
-艾玛转过身，微笑着说道：
-
-“很高兴认识你，丹尼尔。欢迎加入我们！”
-
-“我也很高兴认识你。”
+艾玛把纸换到另一只胳膊上，伸手和他握了握。「第一天？你倒是上对楼层了。我当初就没上对。」
 
 他本来还有一句话。至少在火车上排演时，对话比这多了一句。打印机忽然吐出一张纸。他顺手去接，就像他常常替人扶门，哪怕人家还隔着半条街。
 

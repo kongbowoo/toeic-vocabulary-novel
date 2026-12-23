@@ -8,9 +8,7 @@ Late on Monday morning, the bicycle shop owner sent the list he had promised. Th
 
 She called and asked which photographs the shop needed first. The owner chose three: a brake check, a puncture repair, and a bicycle ready for collection. The other three could wait until the shop had seen the first batch. Emma suggested treating those as an optional second phase. The owner asked her to come by after lunch with some reference prints so they could agree on what each image should show.
 
-At the shop, the owner cleared one end of the counter. Emma laid three prints down in a row. In the first, a cloth lay against a chain. In the second, the mechanic held a wheel level with the worktop and pointed to the brake. The third showed a bearing beside a tool tray. The owner tapped the picture in the middle. He liked the close view but asked whether the collection photograph could leave room for a short caption. He said customers often asked where to collect a finished bicycle. They could make this image do more than advertise the service.
-
-Emma took out a pencil. She noted the place where they'd put the notice, the size of the picture, and which wording the owner would supply. The website needed a wider crop, but they could use the same original image. She would deliver three finished images and a version of each for the website. The fee would cover one review round. If they wanted another shoot or added one of the optional services, she would quote for the additional work before starting it.
+At the counter the owner tapped the picture of the mechanic checking a brake. He wanted something just as close for that service, and space for a line of directions in the picture of the bicycle waiting for collection. Emma agreed to three finished pictures, with a website version of each and one round of review. Six could wait. She wrote down a fee she could live with if the shop never commissioned the other three.
 
 At the agency, Daniel had brought his outline to the staffing meeting. He had divided the next two reviews into questions about figures, which could be handled by video, and a product demonstration that needed a sample and a person in the room. The manager agreed that the regional lead could run the demonstration while Daniel joined remotely for the figures. Daniel asked her to confirm that she had time to prepare. He did not book a train while he waited for her answer.
 
@@ -38,9 +36,7 @@ Emma typed *Please don’t call yet* and sent it before she could add anything. 
 
 她打电话问店里最先需要哪几张照片。老板选了三个题材：检查刹车、补胎，以及一辆待领取的自行车。其余三个等店里看过第一批照片再定。艾玛建议把它们列为可选的第二阶段。老板请她午饭后带几张参考照片来店里，一起确定每张图要表现什么。
 
-在店里，老板腾出了柜台的一端。艾玛把三张照片排成一行。第一张里，一块抹布贴着链条。第二张里，师傅把车轮举到与工作台齐平，指向刹车。第三张拍的是工具托盘旁的轴承。店主点了点中间那张。他喜欢这种近景，但问拍待取车的那张照片能不能留出位置加一句简短说明。他说顾客常问修好的自行车在哪儿取。这张图除了可以宣传服务，还能指路。
-
-艾玛拿出铅笔，记下通知要放的位置、照片的尺寸，以及哪些文字由老板提供。网站需要更宽的裁切比例，但可以用同一张原图。她会交付三张成品，每张另附一个网站版本。费用包含一轮审阅。如果店里要再拍一次，或者增加某项可选服务，她会在开始额外工作前先报价。
+柜台边，店主点了点那张检查刹车的图。他想把这项服务也拍这么近，待取车的那张则要给指路的文字留个位子。艾玛答应先交三张成品，每张另附网站版本，含一轮审阅。六张的事以后再说。她写下这三张的价格，哪怕店里再也不找她拍余下三张，这个数她也肯接。
 
 在公司，丹尼尔带着提纲参加了人员安排会议。他把接下来的两次评审拆成两类事项：数据问题可以开视频会解决，产品演示则需要实物样品和一位现场人员。经理同意让区域负责人主持现场演示，丹尼尔远程参会负责数据。他请区域负责人确认有没有时间准备。等她答复时，他没有订车票。
 
@@ -64,7 +60,7 @@ Emma typed *Please don’t call yet* and sent it before she could add anything. 
 
 ## 03. New Vocabulary
 
-前 9 个词或词组在正文以原形或屈折形式出现，其余条目补充分阶段报价、拍摄准备和评审安排。
+本节词表涵盖正文和补充练习中的主题词。
 
 | No. | Word | IPA | POS | 中文 |
 |---|---|---|---|---|
@@ -166,11 +162,6 @@ Emma typed *Please don’t call yet* and sent it before she could add anything. 
 | quantity（第 9 章） | the quantity and fee blank |
 | batch（第 9 章） | the first batch |
 | mechanic（第 24 章） | if the mechanic had to stop |
-| counter（第 3 章） | one end of the counter |
-| wheel（第 15 章） | held a wheel |
-| caption（第 12 章） | a short caption |
-| wording（第 20 章） | which wording the owner |
-| crop（第 12 章） | a wider crop |
 | outline（第 5 章） | brought his outline |
 | review（第 1 章） | the next two reviews |
 | demonstration（第 25 章） | a product demonstration |
@@ -180,6 +171,14 @@ Emma typed *Please don’t call yet* and sent it before she could add anything. 
 | margin（第 4 章） | in the margin |
 | roller door（第 31 章） | open the roller door |
 | approval（第 4 章） | waiting for approval |
+
+| 扩展复习词 | 例句片段 |
+|---|---|
+| counter（第 3 章） | one end of the counter |
+| wheel（第 15 章） | held a wheel |
+| caption（第 12 章） | a short caption |
+| wording（第 20 章） | which wording the owner |
+| crop（第 12 章） | a wider crop |
 
 | 补充复习词 | Example | 中文 |
 |---|---|---|
