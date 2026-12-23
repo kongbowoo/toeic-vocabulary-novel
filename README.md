@@ -1,5 +1,7 @@
 # Love Beyond the Office
 
+[Read online and take quizzes](https://kongbowoo.github.io/toeic-vocabulary-novel/)
+
 [简体中文](README.zh-CN.md)
 
 A bilingual workplace romance for intermediate English learners targeting TOEIC 750. The project plans 60 chapters and 2,500 distinct headwords, with expressions tracked separately. This is an independent TOEIC learning project.

@@ -1,5 +1,7 @@
 # 办公室之外的爱情
 
+[在线阅读与练习](https://kongbowoo.github.io/toeic-vocabulary-novel/)
+
 [English](README.md)
 
 面向 TOEIC 750、中级英语学习者的原创双语职场爱情小说。计划 60 章、2,500 个独立词头，搭配另计。
