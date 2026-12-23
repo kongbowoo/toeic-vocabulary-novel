@@ -12,7 +12,9 @@ Ten minutes later, he found her standing outside the library. She was looking at
 
 “You were supposed to be at the bridge,” he said.
 
-“I was. Then I thought you might need a hand with the coffee.”
+“I was. Then you sent me a time instead of saying ‘I’m on my way.’ I thought I’d save you the last part of the walk.” She took a folded bus ticket out of her pocket. “I’d bought this in case you didn’t come. I nearly used it.”
+
+He wanted to say of course he’d come. At five to nine he hadn’t been able to find a way around the closed path. What he said instead was, “Thank you for telling me.”
 
 He gave her one of the cups. “I took a shortcut that added two streets.”
 
@@ -36,7 +38,15 @@ Emma took a small envelope out of her coat pocket. Inside was the print she had 
 
 “The one from last week and the one I get to see with you today.”
 
-Emma folded the empty envelope along its original crease. For a moment he thought she hadn't heard him. Then she slid her hand into his. He kept the photograph in his other hand. Neither of them moved until a cyclist rang a bell behind them and they had to make room.
+Emma folded the empty envelope along its original crease. “What I wanted to say last Saturday was that I’d like to see you when there isn’t a festival, or a client, or any excuse at all.”
+
+Daniel put the picture in his coat. “Can I hold your hand?”
+
+“You did at the office.”
+
+“You did. For two floors.”
+
+She remembered the way he had let her go when the doors opened. She slid her hand into his. A cyclist rang a bell behind them. They moved out of the way together, without letting go.
 
 On their way back, Daniel suggested a café near the station. Emma asked if they could stay by the water a little longer. They found a bench, and he showed her the pictures he had taken on the way. In one, her coffee cup was in focus and the whole river was blurred. It was an accident, but she asked him to keep it.
 
@@ -56,7 +66,9 @@ At the library, the replacement bus was waiting at the curb. Daniel usually chec
 
 “你不是该在桥上吗？”他说。
 
-“我刚才在。我想你可能需要有人帮你拿咖啡。”
+“我刚才在。后来你发来的是个具体时间，没光说一句‘在路上’。我想来接你，省你走最后一段。”她从口袋里抽出一张折过的车票。“本来买了这张，以防你不来。差点就用了。”
+
+他原想说，我当然会来。可八点五十五那会儿，他自己也没找到绕过封闭路段的办法。最后他说的是：“谢谢你跟我说。”
 
 他递了一杯给她。“我抄了条近路，结果多走了两条街。”
 
@@ -80,7 +92,15 @@ At the library, the replacement bus was waiting at the curb. Daniel usually chec
 
 “上周的那座，还有今天能和你一起看的这座。”
 
-艾玛沿着原来的折痕折好空信封。丹尼尔一时以为她没听见。接着，她的手轻轻滑进他掌心。他另一只手还拿着照片。两人都没动，直到身后有个骑车的人按铃，他们才让开路。
+艾玛沿着原来的折痕折好空信封。“上个周六我想说的是，就算没有文化节，没有客户，没什么名目，我也想见你。”
+
+丹尼尔把照片收进外套。“我能牵你的手吗？”
+
+“在公司不是牵过吗？”
+
+“那是你牵我。就两层楼。”
+
+她记得门开时他由着她把手收了回去。这一回她把手放进他掌心。身后有个骑车的人按铃。他们并肩往旁边让了让，手还牵着。
 
 回去时，丹尼尔提议去车站附近的一家咖啡馆。艾玛问能不能在河边再待一会儿。他们找了条长椅坐下，丹尼尔把路上拍的照片给她看。有一张里，她的咖啡杯拍得很清楚，整条河却是模糊的。他是无意间拍成这样的，她却请他留着。
 

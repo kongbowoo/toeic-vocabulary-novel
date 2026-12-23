@@ -50,35 +50,25 @@ Daniel looked at the photograph, then at Emma. "You notice details that most peo
 
 "That's because I enjoy taking my time."
 
-They continued through the exhibition and joined a photography workshop. The instructor demonstrated how to configure the camera settings and compose a balanced picture. Daniel discovered that taking a good photograph required more patience than he had expected. The instructor encouraged each participant to experiment with different angles and lighting conditions. Daniel took several practice shots, while Emma helped him notice small details in the background. They compared their pictures and laughed at a few amusing mistakes.
+The workshop instructor asked everyone to find something that changed when they stood on the other side of it. Daniel walked away from a queue of people pointing their cameras at the old station and took a picture of a woman counting out change for the last person at her stall. It came out blurred. Emma asked him why he’d waited until the customer turned to go.
 
-Later, they listened to a local musician perform near the river. The spectators applauded enthusiastically, and Emma took several pictures.
+“Because that’s when the woman at the stall smiled,” he said.
 
-When the performance ended, Daniel proposed walking along the riverbank.
+Emma looked again. He’d noticed the moment the woman thought nobody was looking, the moment Emma usually waited for herself. She wanted to tell him that. Instead she asked if he’d come down to the river with her after the music.
 
-"Thank you for inviting me," he said. "I needed a day away from spreadsheets and project schedules."
+When the last song ended, the crowd made its way up the bank. Emma and Daniel walked toward the bridge. There was a blue mark on the railing where someone had painted over a scratch. Each time a boat passed, the rail shook under her elbows.
 
-"Me too. It's nice to spend time together without discussing work."
+“Have you been enjoying yourself?” he asked.
 
-They stopped at a small bridge and watched the boats pass below. Daniel wanted to tell Emma how much he enjoyed her company, but he hesitated.
+“Yes.” She could have left it there. “I wasn’t sure you’d come. I asked you to a festival so you could say yes without saying yes to anything else.”
 
-Emma noticed his silence.
+He leaned beside her. “What else did you want to ask?”
 
-"Is everything all right?"
+Her phone began to ring. It was her sister, waiting where Emma had promised to meet her. Emma put the phone away after the call and checked the time. She had to leave now. She looked at Daniel and saw him already taking a step back to let her pass.
 
-"Yes. I was just thinking that this has been a wonderful afternoon."
+“I want to ask again when neither of us has to go,” she said. She showed him the picture of the bridge she’d taken before the music. “I’ll send you this tonight. You can answer that, if you want.”
 
-She smiled. "I feel the same way."
-
-Before they said goodbye, Emma showed him one of the photographs she had taken. It captured the afternoon sunlight reflecting on the water.
-
-"Would you like a copy?" she asked.
-
-"Definitely. It's a beautiful picture."
-
-"I'll send it to you tonight."
-
-Daniel walked home feeling lighter than he had in weeks. At the crossing, he looked back. Emma had returned to the bridge. The festival lights were coming on, and she was bracing her camera against the rail for one last exposure.
+At the crossing, Daniel looked back. Emma was halfway up the bank. She raised the phone she was still holding, then put it in her coat and hurried toward the festival gate.
 
 That night she sent him the first bridge photograph. A second message arrived before he could reply. “I found the exhibition form again. This time I put my name on it.”
 
@@ -130,35 +120,25 @@ That night she sent him the first bridge photograph. A second message arrived be
 
 “因为我喜欢慢慢欣赏。”
 
-他们继续参观展览，并参加了一场摄影工作坊。讲师演示了如何调整相机设置，以及如何构图，使画面更加平衡。丹尼尔这才发现，拍出一张好照片需要的耐心比他原先想象的更多。讲师鼓励每位参与者尝试不同的拍摄角度和光线条件。丹尼尔拍了几张练习照片，艾玛则帮他留意背景中的细节。他们比较了各自的照片，并为几处有趣的小失误笑了起来。
+工作坊里，老师请每个人挑一样东西，换个方向看，看它有什么变化。一群人举着相机对准老车站，丹尼尔从队伍里走开，去拍一个正给最后一位顾客找零钱的摊主。照片是糊的。艾玛问他，为什么非等到顾客转身才拍。
 
-之后，他们在河边聆听一位当地音乐家的演奏。观众热烈鼓掌，艾玛拍了几张照片。
+“那时候摊主才笑。”他说。
 
-演出结束后，丹尼尔提议沿着河岸散步。
+艾玛又看了一眼。他看见的是人家以为没人留意的那个瞬间。她自己平时也在等这样的瞬间。她想告诉他，开口却问，音乐结束以后，要不要陪她去河边。
 
-“谢谢你邀请我。”他说，“我确实需要一天时间，暂时远离电子表格和项目进度表。”
+最后一首曲子奏完，人群朝堤岸上走。艾玛和丹尼尔去了桥上。栏杆上一道划痕被蓝漆盖过。他们靠在那里，每过一条船，艾玛都觉得肘下微微一颤。
 
-“我也是。不谈工作的相处时光真不错。”
+“今天还开心吗？”他问。
 
-他们在一座小桥旁停下来，看着船只从桥下经过。丹尼尔想告诉艾玛，自己有多么享受与她相处的时光，却又有些犹豫。
+“开心。”她本可以就说到这里。“我原来怕你不来。约你逛文化节，你答应了也只是答应来逛文化节。”
 
-艾玛注意到了他的沉默。
+他也靠上栏杆。“你还想问什么？”
 
-“怎么了？一切都好吗？”
+她的手机响了。妹妹等在她们说好的地方。挂断后艾玛看了眼时间，现在就得走了。她抬眼看丹尼尔，见他已经退开一步，让出路来。
 
-“没事。我只是在想，今天下午过得真愉快。”
+“等我们两个都不用赶着走，我想再问一遍。”她翻出听音乐前拍的那张桥照给他看。“晚上发给你。你想回的话，可以回那条。”
 
-她笑了。“我也有同样的感觉。”
-
-分别之前，艾玛给他看了自己拍的一张照片。照片捕捉到了午后阳光映照在水面上的景象。
-
-“你想要一份照片吗？”她问。
-
-“当然。这张照片很漂亮。”
-
-“我今晚发给你。”
-
-丹尼尔走在回家的路上，好几个星期没这么轻松了。到了路口，他回头一看，艾玛又走回了桥上。节庆的灯一盏盏亮了起来，她把相机抵在栏杆上，想再拍最后一张。
+到路口时，丹尼尔回头看了一眼。艾玛已经走到堤岸半腰。她举了举还攥着的手机，塞进外套，朝节庆入口快步走去。
 
 那晚，她把第一张桥的照片发给他。他还没来得及回，第二条消息就到了：“我又找到了那张参展报名表。这回我把名字填上了。”
 

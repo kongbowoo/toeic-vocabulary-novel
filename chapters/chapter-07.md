@@ -10,7 +10,7 @@ He opened the photograph and enlarged the corner where the boats were passing un
 
 He began a reply. *Thank you for sending this.* It was the sort of acknowledgment he might send to a supplier. He left the draft open and went to wash his coffee cup. When he came back, there was a new email in his work inbox, marked *Urgent*. David had forwarded a voicemail from the client. The client wanted to know whether the revised delivery schedule could be ready by Monday noon.
 
-David had copied Emma on the email. *No need to respond tonight*, he had added. *I'll call the client on Monday to clarify which dates they need first.* It was a sensible follow-up. Still, Daniel found himself wondering how often David and Emma had worked through weekends together on their old projects. At the office, David could tell from the look on her face when to give her another minute to think. Daniel had only just begun to notice these things.
+David had copied Emma. *No need to respond tonight*, he’d written. Daniel nearly forwarded the email to her anyway, just to have a reason to write. He pictured her seeing the subject line and putting the phone down. In the afternoon she had offered him one conversation nobody at the office needed to read. He had almost turned it back into a conversation the office could be copied on.
 
 At 12:04, Daniel returned to his personal inbox. He deleted the first line of his draft. *The bridge looks exactly the way I remember it. I think I wanted to stay there a little longer.* He read the sentence once more and sent it before he could change his mind.
 
@@ -18,9 +18,13 @@ Across town, Emma was checking the print under her desk lamp. She had just turne
 
 Daniel reached for his phone. *Would it be all right if I called?*
 
-Emma pressed the call button herself. For a moment Daniel could hear her rain as well as his. Then she asked him whether he'd been worried about David's message. He said he had, though the delivery dates weren't the part he'd been thinking about. There was a short pause.
+Emma pressed the call button herself. For a moment Daniel could hear her rain as well as his. Then she asked why he had stepped away so quickly on the bridge.
 
-“David and I used to work late a lot,” she said. “When he came back, I wasn't sure whether he'd expect things to go back to the way they were. But today, when we were at the bridge, I didn't think about work once.”
+“I thought you were looking for a way to leave,” he said.
+
+“I was looking for a way to finish what I’d started saying.” She let that sit between them. “My sister got an apology and the last piece of cake. You got a photograph. I think I owe you the rest of the sentence.”
+
+He pressed the damp rim of the cup against his palm. The rain had turned to a trickle on the sill. He could have asked her to say it now. But he remembered what she’d asked for, time when neither of them had to leave.
 
 Daniel pulled a chair up to the window. “Would you go back there with me next Saturday?”
 
@@ -40,7 +44,7 @@ After they hung up, Daniel put his phone down beside the clean cup. The rain had
 
 他开始写回信。“谢谢你发来照片。”这口气像极了他给供应商回的收件确认。他把草稿留在屏幕上，去洗咖啡杯。回来时，工作邮箱里多了一封标着“紧急”的邮件。戴维转发了一条客户的语音留言。客户想知道，修改后的交付时间表能否在周一中午前准备好。
 
-戴维也抄送了艾玛。他补了一句：“今晚不用回复。我周一给客户打电话，问清楚他们最想先确认哪些日期。”这安排很妥当，可丹尼尔还是忍不住想，以前做项目时，戴维和艾玛有多少个周末是一起忙过去的。在办公室里，戴维看一眼艾玛的表情，就知道什么时候该多给她一点思考时间。丹尼尔也才刚开始留意到这些细节。
+戴维也抄送了艾玛，补了句“今晚不用回复”。丹尼尔差点还是把邮件转给她，只为有个开口的由头。他想象她瞥见主题，又把手机放回去。下午她给了他一次谁也不用抄送的谈话机会，他险些又把话题转回公司邮箱。
 
 凌晨零点零四分，丹尼尔回到私人邮箱。他删掉了草稿的第一行，重新写道：“这座桥跟我记得的一模一样。那时我其实还想多待一会儿。”他又读了一遍，趁自己还没改主意，把邮件发了出去。
 
@@ -48,9 +52,13 @@ After they hung up, Daniel put his phone down beside the clean cup. The rain had
 
 丹尼尔拿起手机。“我可以打给你吗？”
 
-艾玛自己先按下了通话键。有那么一瞬，丹尼尔听见两处的雨声叠在一起。接着，艾玛问他是不是在担心戴维那条消息。他说是有点担心，却也说自己想的并非交付日期。电话里安静了片刻。
+艾玛先按下了通话键。有那么一瞬，丹尼尔听见两处的雨声叠在一起。接着她问，他那时在桥上为什么退得那么快。
 
-“我跟戴维以前经常一起加班，”她说，“他回来的时候，我也不知道他是不是希望一切都回到从前。可今天站在桥上的时候，我一次也没想起工作的事。”
+“我以为你在找机会走。”他说。
+
+“我是在想怎么把那句话说完。”她停了一会儿。“我跟我妹道了歉，把最后一块蛋糕也给了她。给你的是张照片。还欠你半句话。”
+
+他把还湿着的杯沿按在掌心。窗台上的雨声已经细了。他差一点请她现在就说，又想起她当时要的，是谁也不用急着走的一段时间。
 
 丹尼尔把椅子拉到窗前。“下周六，你愿意跟我再去一次吗？”
 
