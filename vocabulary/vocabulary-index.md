@@ -1,6 +1,6 @@
 # 词汇索引
 
-1785 个独立重点词条（按词头去重，不等于已掌握）。章节列为首次列入重点词表，而非首次在正文出现。
+1825 个独立重点词条（按词头去重，不等于已掌握）。章节列为首次列入重点词表，而非首次在正文出现。
 
 | Word | IPA | POS | 中文 | Chapter |
 |---|---|---|---|---|
@@ -1806,3 +1806,43 @@
 | reflective surface | rɪˈflektɪv ˈsɜːrfɪs | n. | 反光表面 | 41 |
 | glass pane | ɡlæs peɪn | n. | 一块窗玻璃 | 41 |
 | deferment | dɪˈfɜːrmənt | n. | 延期 | 41 |
+| flower stall | ˈflaʊər stɔːl | n. | 花摊 | 43 |
+| scoping meeting | ˈskoʊpɪŋ ˈmiːtɪŋ | n. | 确定范围的会议 | 43 |
+| unpaid time | ʌnˈpeɪd taɪm | n. | 无薪时间 | 43 |
+| fare allowance | fer əˈlaʊəns | n. | 车费补助 | 43 |
+| ferry timetable | ˈferi ˈtaɪmteɪbl | n. | 渡船时刻表 | 43 |
+| boarding gate | ˈbɔːrdɪŋ ɡeɪt | n. | 登乘口 | 43 |
+| station exit | ˈsteɪʃn ˈeɡzɪt | n. | 车站出口 | 43 |
+| ticket barrier | ˈtɪkɪt ˈbæriər | n. | 检票闸 | 43 |
+| paper sack | ˈpeɪpər sæk | n. | 纸口袋 | 43 |
+| split open | splɪt ˈoʊpən | phr. | 裂开 | 43 |
+| tear in half | ter ɪn hæf | phr. | 撕成两半 | 43 |
+| dark edge | dɑːrk edʒ | n. | 深色边缘 | 43 |
+| unpacking | ʌnˈpækɪŋ | n. | 拆箱；整理行李 | 43 |
+| rattle | ˈrætl | v. | 咔嗒作响 | 43 |
+| site visit | saɪt ˈvɪzɪt | n. | 现场考察 | 43 |
+| permission record | pərˈmɪʃn ˈrekərd | n. | 授权记录 | 43 |
+| fee estimate | fiː ˈestɪmət | n. | 费用估算 | 43 |
+| out-of-pocket | ˌaʊt əv ˈpɑːkɪt | adj. | 自掏腰包的 | 43 |
+| travel budget | ˈtrævəl ˈbʌdʒɪt | n. | 差旅预算 | 43 |
+| walk-up fare | ˈwɔːk ʌp fer | n. | 现场购票票价 | 43 |
+| overnight stay | ˌoʊvərˈnaɪt steɪ | n. | 留宿 | 43 |
+| changeable fare | ˈtʃeɪndʒəbl fer | n. | 可改签票价 | 43 |
+| time off | taɪm ɔːf | n. | 休假时间 | 43 |
+| on-site | ˌɑːnˈsaɪt | adj./adv. | 现场的；在现场 | 43 |
+| crossing time | ˈkrɔːsɪŋ taɪm | n. | 过渡航行时间 | 43 |
+| travel reimbursement | ˈtrævəl ˌriːɪmˈbɜːrsmənt | n. | 差旅报销 | 43 |
+| compensate | ˈkɑːmpənseɪt | v. | 补偿；支付报酬 | 43 |
+| preliminary discussion | prɪˈlɪməneri dɪˈskʌʃn | n. | 初步讨论 | 43 |
+| prospective commission | prəˈspektɪv kəˈmɪʃn | n. | 潜在委托 | 43 |
+| sample selection | ˈsæmpl sɪˈlekʃn | n. | 样品选择 | 43 |
+| image usage | ˈɪmɪdʒ ˈjuːsɪdʒ | n. | 图像用途 | 43 |
+| store visit | stɔːr ˈvɪzɪt | n. | 访店 | 43 |
+| opening routine | ˈoʊpənɪŋ ruːˈtiːn | n. | 开门营业流程 | 43 |
+| travel dates | ˈtrævəl deɪts | n. | 出行日期 | 43 |
+| signage | ˈsaɪnɪdʒ | n. | 标识；标牌 | 43 |
+| return leg | rɪˈtɜːrn leɡ | n. | 返程路段 | 43 |
+| latest departure | ˈleɪtɪst dɪˈpɑːrtʃər | n. | 最晚班次 | 43 |
+| boarding queue | ˈbɔːrdɪŋ kjuː | n. | 登乘队伍 | 43 |
+| site access | saɪt ˈækses | n. | 现场进入权限 | 43 |
+| booking fee | ˈbʊkɪŋ fiː | n. | 预订费 | 43 |

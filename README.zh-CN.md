@@ -54,6 +54,7 @@
 - [40 — 桥的另一边](chapters/chapter-40.md)
 - [41 — 空着的展示框](chapters/chapter-41.md)
 - [42 — 玻璃之下](chapters/chapter-42.md)
+- [43 — 花摊旁的半小时](chapters/chapter-43.md)
 
 ## 学习资源
 

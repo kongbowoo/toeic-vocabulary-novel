@@ -32,7 +32,7 @@ He pressed the button. While they waited, she remembered that the later train wo
 
 “Thursday,” she said. “I’d like to see you Thursday.”
 
-He held out his hand when the light changed. At the far curb she let go to take out her phone. The buyer’s address was on a slip in her pocket. She left it there, opened the message to Daniel and wrote down the hour they’d just agreed on. When he saw her doing it, he told her which door he’d wait by.
+He held out his hand when the light changed. At the far curb she let go to take out her phone. The buyer’s address was on a slip in her pocket. She left it there, opened the message to Daniel and wrote down the half hour they’d just agreed on. When he saw her doing it, he told her which door he’d wait by.
 
 ## 02. Chinese Translation
 
@@ -255,4 +255,4 @@ He held out his hand when the light changed. At the far curb she let go to take 
 - 用本章搭配写一条向采购员回复的简短工作消息。
 - 完成[本章练习](../exercises/chapter-42-quiz.md)。
 
-[← 上一章](chapter-41.md) · [章节目录](../README.zh-CN.md#章节) · [本章练习](../exercises/chapter-42-quiz.md) · [本章答案](../answers/answer-key.md#chapter-42) · [词汇索引](../vocabulary/vocabulary-index.md) · [学习进度](../study/progress.md)
+[← 上一章](chapter-41.md) · [章节目录](../README.zh-CN.md#章节) · [本章练习](../exercises/chapter-42-quiz.md) · [本章答案](../answers/answer-key.md#chapter-42) · [词汇索引](../vocabulary/vocabulary-index.md) · [学习进度](../study/progress.md) · [下一章 →](chapter-43.md)

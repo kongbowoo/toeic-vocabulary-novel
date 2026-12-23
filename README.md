@@ -52,6 +52,7 @@ Emma and Daniel meet while working on the same client project. A bicycle shop ph
 - [40 — The Other Side of the Bridge](chapters/chapter-40.md)
 - [41 — The Empty Frame](chapters/chapter-41.md)
 - [42 — Under the Glass](chapters/chapter-42.md)
+- [43 — Half an Hour by the Flower Stall](chapters/chapter-43.md)
 
 ## Study resources
 
