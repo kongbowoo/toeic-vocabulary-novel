@@ -122,35 +122,25 @@ She paused.
 
 "We were quite close at one time, but things didn't work out."
 
-Daniel wasn't sure how to respond.
+Daniel had spent half the afternoon wondering if David had ever waited for Emma at the bottom of the stairs. Now that she had told him what had happened, he could finally ask the question he’d been avoiding. He found that he didn’t want to know the answer as much as he’d wanted to know whether he was allowed to ask.
 
-Emma closed her laptop.
+“I’ve been wishing he hadn’t come back,” he said. “I thought if I said that, you’d hear it as a complaint about him.”
 
-"David is a capable manager, and his contribution will be valuable. But that doesn't mean everything has to return to the way it was."
+“I did notice you’d started calling me Wilson.” Emma closed her laptop. “You only do that when somebody else is in the room. This afternoon you did it when it was just me.”
 
-She looked directly into Daniel's eyes.
+He looked down at the laptop lid. “I didn’t think you’d notice.”
 
-"Some things are better left in the past."
+“I notice how you say my name.”
 
-For the first time that day, Daniel felt relaxed.
+He could hear the ventilation shutting down at the far end of the office. Emma took her phone out. There was a message from David asking if she wanted to carry on talking over dinner. She read it once, replied, and put the phone away.
 
-"Would you like something to eat?"
+“I told him he can ask me about the project in the morning,” she said. “I’m going to get something to eat. I’d like you to come.”
 
-"Definitely. I'm starving."
+At the elevator Daniel asked if she was tired. She said she was angry, although she didn’t entirely know at whom. He made room for her to stand with her back to the wall, where she could watch the numbers go down. On the ground floor she reached out and caught the cuff of his coat.
 
-They switched off their computers and headed toward the elevator.
+“You can say Emma again,” she said.
 
-As the doors closed, Emma gently touched his arm.
-
-"Daniel, I'm really glad we have this opportunity to work together."
-
-He smiled.
-
-"So am I."
-
-The project was becoming increasingly complicated, and David's arrival had introduced an unexpected challenge.
-
-But Daniel was beginning to understand that trust, like a successful business partnership, required patience, communication, and commitment.
+He did. She held on to his sleeve all the way to the street.
 
 ## 02. Chinese Translation
 
@@ -272,35 +262,25 @@ But Daniel was beginning to understand that trust, like a successful business pa
 
 “我们曾经关系很亲密，但后来没能继续走下去。”
 
-丹尼尔不知道该如何回答。
+丹尼尔用了半个下午想一件事：戴维以前有没有也在楼梯口等过艾玛。现在她把过去的事说了，他总算可以问那个绕了许久的问题。可等真能开口，他才发现，比起答案，他更想知道自己有没有资格问。
 
-艾玛合上了笔记本电脑。
+“我一直希望他没回来。”他说，“又怕一开口，你就以为我在说他不好。”
 
-“戴维是一位有能力的经理，他的贡献会很有价值。但这并不意味着一切都必须回到过去的样子。”
+“我倒是发现，你改叫我威尔逊了。”艾玛合上电脑。“平时只有别人在场你才这么叫。今天下午就我一个，你也这么叫。”
 
-她直视着丹尼尔的眼睛。
+他低头看着合上的电脑。“我以为你听不出来。”
 
-“有些事情，还是留在过去比较好。”
+“你怎么叫我，我听得出来。”
 
-这是丹尼尔当天第一次感到放松。
+办公室那头，通风设备停下来了。艾玛拿出手机，戴维问她要不要一起吃晚饭，接着聊。她看完，回了消息，把手机收起来。
 
-“想去吃点东西吗？”
+“我告诉他，项目的事明早可以问我。”她说，“我现在想去吃点东西，想跟你一起。”
 
-“当然。我快饿坏了。”
+等电梯时，丹尼尔问她是不是累了。她说是生气，至于在生谁的气，也说不全。他让了个位置，她可以靠着墙，看楼层数字一个个降下来。到了一楼，她伸手捏住他的袖口。
 
-他们关掉电脑，朝电梯走去。
+“可以叫我艾玛了。”她说。
 
-电梯门关闭时，艾玛轻轻碰了一下他的手臂。
-
-“丹尼尔，我真的很高兴我们有机会一起工作。”
-
-他微笑着回答：
-
-“我也是。”
-
-项目变得越来越复杂，而戴维的到来又带来了意想不到的挑战。
-
-但丹尼尔开始明白，信任就像成功的商务合作关系一样，需要耐心、沟通和承诺。
+他叫了一声。她一直拉着他的袖子，出了门才松开。
 
 ## 03. New Vocabulary
 

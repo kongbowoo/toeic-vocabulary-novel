@@ -100,35 +100,23 @@ For a moment, Emma stopped typing.
 
 "I'm glad, too."
 
-There was a brief silence between them.
+For a few seconds the only sound was a cleaner’s cart in the corridor. Daniel nearly opened the quotation again. He knew how to sit across from her with a problem between them. He was less sure what to do when she’d put her pen down.
 
-Outside the window, the city lights were beginning to illuminate the streets.
+“Would you like to have dinner?” he asked.
 
-"Would you like to have dinner?" Daniel asked.
+Emma checked her schedule. Then she laid her phone face down. “I’m free. What are you asking me?”
 
-Emma checked her schedule.
+“Dinner.”
 
-"I have no other commitments this evening."
+“I heard you.” She ran a finger over a nick in the desk. “After the café, I said I’d ask next time. I nearly did, yesterday. Then you sent me three messages and they were all about the client.”
 
-"Is that a yes?"
+He remembered the unsent fourth message. *Did you get home before the rain?* He’d deleted it because the weather struck him as a poor excuse to ask where she was.
 
-She smiled.
+“I’d like to have dinner with you,” he said. “I’d still ask if the client had said yes.”
 
-"On one condition."
+She picked up her coat. “All right. One condition. No budgets, quotations or profit margins.”
 
-"What's that?"
-
-"No discussion of budgets, quotations, or profit margins during dinner."
-
-Daniel laughed.
-
-"Agreed."
-
-As they left the office together, Daniel realized that the day's difficulties had brought them closer.
-
-The client had not yet accepted their proposal. The negotiation was far from over, and the outcome remained uncertain.
-
-But for the first time, Daniel felt that whatever challenges lay ahead, he would not have to face them alone.
+At the elevator he pressed the button, and she slipped her hand into his for the time it took the numbers above the doors to go from four to two. On one, she took it back. He didn’t reach for it again. When the doors opened, she stepped inside first and stood close enough for the sleeve of her coat to brush his.
 
 ## 02. Chinese Translation
 
@@ -228,35 +216,23 @@ But for the first time, Daniel felt that whatever challenges lay ahead, he would
 
 “我也很高兴。”
 
-两人之间出现了短暂的沉默。
+有几秒钟，只听见清洁车从走廊滚过去。丹尼尔差点又打开报价单。隔着一件待解决的事和她坐在一起，他知道该怎么坐。等她把笔放下，他反倒不自在了。
 
-窗外，城市的灯光开始照亮街道。
+“要一起吃晚饭吗？”他问。
 
-“你愿意一起吃晚饭吗？”丹尼尔问道。
+艾玛看了眼日程，把手机扣过来。“我有空。你想问我什么？”
 
-艾玛查看了一下自己的日程。
+“吃晚饭。”
 
-“我今晚没有其他安排。”
+“我听见了。”她用手指摸了摸桌上的一道缺口。“咖啡馆那回，我说下次我来约。昨天差一点就开口了。后来你发了三条消息，每一条都在说客户。”
 
-“那就是答应了？”
+他记起没发出去的第四条：「下雨前到家了吗？」拿天气当借口问她在哪儿，在他看来实在蹩脚，就删了。
 
-她笑了。
+“我想和你一起吃晚饭。”他说，“就算客户已经答应了，我还是会问你。”
 
-“有一个条件。”
+她拿起外套。“好。一个条件。晚饭不上预算、报价和利润率。”
 
-“什么条件？”
-
-“晚餐期间不许讨论预算、报价或者利润率。”
-
-丹尼尔笑了起来。
-
-“一言为定。”
-
-当他们一起离开办公室时，丹尼尔意识到，这一天的困难让他们更加亲近了。
-
-客户尚未接受他们的提案。谈判还远未结束，结果仍然不确定。
-
-但丹尼尔第一次感到，无论未来有什么挑战，他都不必独自面对。
+到了电梯口，他按亮按钮。楼层数字从四跳到二的那一会儿，艾玛把手放进了他的手里。到一时，她抽了回去。他没再去牵。门开了，她先进去，站得很近，外套袖子擦着他的。
 
 ## 03. New Vocabulary
 

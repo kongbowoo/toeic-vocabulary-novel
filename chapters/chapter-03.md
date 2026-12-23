@@ -68,33 +68,31 @@ Daniel smiled.
 
 A few minutes later, their drinks and food arrived.
 
-They talked about traveling, music, and their favorite restaurants. Daniel discovered that Emma loved visiting art galleries, while he preferred exploring historical sites.
+Emma asked what he did when he was new to a city. Daniel said he found the oldest building he could get into for free. In his last town it had been the station. For the first three Sundays he’d gone there without buying a ticket. He hadn’t thought of it as a lonely thing to do until he heard himself telling her.
 
-When they finished their coffee, Daniel asked for the bill.
+“What did you do there?”
 
-"Would you like to pay separately or together?" the waiter asked.
+“Watched people recognize each other.”
 
-"Together, please," Daniel replied.
+She folded the paper sleeve from her spoon into a narrower and narrower strip. “My sister does this thing when I pick her up. She spots me early and pretends she hasn’t, so she can see how long I’ll wave.”
 
-He checked the receipt and noticed that the café had applied a discount to their order.
+“Do you stop?”
 
-"That's a nice surprise," he said.
+“Never.”
 
-Emma laughed.
+When the waiter asked whether they wanted to pay separately, Daniel said, “Together,” and reached for the receipt. There was a discount underneath the total. He had been about to point it out when he saw Emma open her own purse.
 
-"Maybe we should come here again next week."
+“Were you going to ask?” she said.
 
-Daniel looked at her and smiled.
+He looked at her. She wasn’t smiling. He tried to remember whether she’d sounded angry and realized that this was already the wrong thing to be listening for.
 
-"Definitely."
+“I was going to make it clear I’d asked you here,” he said. “I suppose I could just say that.”
 
-As they left the café, the rain had stopped. The streets were shining under the evening lights.
+“You could.” She put her card on the table. “I came because you asked. Let me pay for mine.”
 
-For the first time that week, Daniel wasn't thinking about deadlines, budgets, or business proposals.
+Outside, the rain had stopped. At the corner he lifted his hand to say goodnight. Emma kept walking for three steps, then turned and lifted hers. He was still standing there. This time she laughed.
 
-He was thinking about Emma.
-
-And he was already looking forward to seeing her again.
+“Next week,” she called. “My idea.”
 
 ## 02. Chinese Translation
 
@@ -162,33 +160,31 @@ And he was already looking forward to seeing her again.
 
 几分钟后，他们的饮料和食物送了上来。
 
-他们聊起了旅行、音乐以及各自喜欢的餐厅。丹尼尔发现艾玛喜欢参观艺术画廊，而他更喜欢探索历史遗迹。
+艾玛问他，到了陌生的城里，他通常先做什么。丹尼尔说，找一座最老的建筑，还得能免费进去。上一座城里，他找的是车站。头三个周日，他都去了，一张票也没买。这话到了嘴边，他才听出自己那时候有多孤单。
 
-喝完咖啡后，丹尼尔请服务员拿来账单。
+“去那儿做什么？”
 
-“请问你们要分开付款还是一起付款？”服务员问道。
+“看人接站，看他们隔着人群认出对方。”
 
-“一起付吧。”丹尼尔回答。
+她把勺子外头的纸套折了又折，折成细细的一条。“我去接我妹，她早看见我了也装没看见，就想看我能挥多久。”
 
-他查看了一下收据，发现咖啡馆给他们的订单打了折扣。
+“你会停吗？”
 
-“真是个惊喜。”他说。
+“从来不。”
 
-艾玛笑了起来。
+服务员来问分开付还是一起付。丹尼尔说一起，伸手拿过账单。最下面列了一笔折扣。他正要指给艾玛看，才发现她已经打开了钱包。
 
-“也许我们下周应该再来一次。”
+“你刚才打算先问我吗？”她说。
 
-丹尼尔看着她，微笑着回答：
+他抬起头。她没笑。他想听出她是不是生气了，转念一想，自己该听的根本不是这个。
 
-“当然。”
+“我想让你知道，是我想请你来的。”他说，“其实可以直接说。”
 
-当他们离开咖啡馆时，雨已经停了。街道在夜晚的灯光下闪闪发亮。
+“是可以。”她把卡放在桌上。“我来，就是因为你问了。我的那份让我付。”
 
-这是丹尼尔本周第一次不再想着截止日期、预算或者商务提案。
+雨停了。到了街角，他抬手道别。艾玛往前走了三步才回过身，也举起手。他还在原地。这回她笑了。
 
-他想的是艾玛。
-
-而且，他已经开始期待下一次见到她了。
+“下周还来。”她扬声说，“这回是我约你。”
 
 ## 03. New Vocabulary
 
